@@ -19,6 +19,8 @@ data class Charge(
     val quote: Quote,
 ) {
     val at: LocalDateTime get() = passes.first().at
+    /** No se paga: lo cubre un cobro anterior. */
+    val covered: Boolean get() = Note.FREE_LATERAL in quote.notes || Note.NO_TAG_FLAT in quote.notes && quote.amount == 0.0
     val code: String get() = passes.map { it.gantry.code }.filter { it.isNotEmpty() }.distinct().joinToString("–")
 }
 
@@ -35,6 +37,7 @@ class TripPricer(private val catalog: Catalog) {
     fun price(passes: List<Pass>, payer: Payer, geometric: Boolean = false): TripCost {
         val charges = mutableListOf<Charge>()
         val lastAtPlaza = HashMap<String, LocalDateTime>()
+        val freeLaterals = HashMap<String, ArrayDeque<LocalDateTime>>() // un paso gratis por cada troncal pagado
         var avo = mutableListOf<Pass>()
 
         fun closeAvo() {
@@ -54,7 +57,16 @@ class TripPricer(private val catalog: Catalog) {
             val charged = lastAtPlaza[g.plaza]
             if (charged != null && Duration.between(charged, p.at) < SAME_PLAZA) continue
             lastAtPlaza[g.plaza] = p.at
-            val quote = tariffs.quote(g.concession, g.tariff, p.at, payer)
+            var quote = tariffs.quote(g.concession, g.tariff, p.at, payer)
+            val rule = tariffs.periodAt(g.concession, p.at.toLocalDate())?.freeLateral?.takeIf { payer.hasTag || it.withoutTag }
+            if (rule != null) {
+                val pending = freeLaterals.getOrPut(g.concession!!) { ArrayDeque() }
+                pending.removeAll { Duration.between(it, p.at) > Duration.ofHours(rule.hours) }
+                if (g.tariff in rule.after) pending.addLast(p.at)
+                else if (g.tariff in rule.on && pending.removeFirstOrNull() != null) {
+                    quote = Quote(0.0, Tier.BASE, quote.notes - Note.NO_TAG_SURCHARGE_UNKNOWN + Note.FREE_LATERAL)
+                }
+            }
             val name = catalog.concessionById[g.concession]?.name
             charges += Charge(listOf(p), name, g.name.ifEmpty { fallbackName(g) }, quote)
         }

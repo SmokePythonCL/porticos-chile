@@ -4,7 +4,7 @@ Cuánto vas a pagar de TAG y peajes antes de salir, y cuánto llevas mientras ma
 
 <img src="docs/img/ruta.png" width="260" alt="Ruta de Santiago a Valparaíso con 5.400 pesos en peajes, el costo según la hora de salida y el detalle de cada cobro"> <img src="docs/img/mapa.png" width="260" alt="Mapa con la ruta y sus dos peajes marcados">
 
-- **Antes de salir:** busca un destino o comparte un lugar desde Google Maps o Waze. Ves el total, cada pórtico con su hora y tarifa, el costo según la hora de salida y una alternativa que evita peajes.
+- **Antes de salir:** busca un destino o comparte un lugar desde Google Maps. Ves el total, cada pórtico con su hora y tarifa, el costo según la hora de salida y una alternativa que evita peajes.
 - **Mientras manejas:** una burbuja sobre tu app de mapas suma cada pórtico al cruzarlo.
 - **Desde Google Maps (opcional):** la burbuja se abre sola al iniciar un viaje, o con el precio al pedir indicaciones en auto.
 - **Después:** los cobros quedan por mes y se exportan a CSV.
@@ -38,7 +38,7 @@ Las dos opciones de Google Maps vienen apagadas. La de indicaciones solo ve esa 
 - Los montos son una referencia. Manda la boleta de la concesionaria.
 - Con vías paralelas a menos de 25 m, el GPS puede confundir la caletera con la autopista.
 - Sin ruta calculada, un corte de GPS en un túnel puede dejar cobros fuera; la burbuja lo avisa. Con ruta, se deducen y quedan como estimados.
-- El peaje lateral gratis tras pagar un troncal (Ruta 68, Ruta 5 Sur, Ruta 57) no se descuenta.
+- El peaje lateral gratis tras pagar un troncal se descuenta dentro del mismo viaje donde encontré la regla publicada: Ruta 68, Ruta 57 y los tramos Santiago–Talca, Talca–Chillán y Collipulli–Temuco de Ruta 5 Sur.
 - Si Google cambia la pantalla de Maps, la burbuja deja de mostrar el total por adelantado, pero sigue contando en vivo.
 
 ## Compilar
@@ -58,4 +58,4 @@ Cómo se arman y actualizan las tarifas: [AGENTS.md](AGENTS.md).
 - Tarifas: concesionarias y [MOP Concesiones](https://concesiones.mop.gob.cl/peajes-y-porticos/). Cada archivo de `data/tariffs/` cita su documento.
 - Mapa: [OpenFreeMap](https://openfreemap.org/) con MapLibre.
 
-Proyecto independiente. No está afiliado al MOP, a las concesionarias, a Google ni a Waze; sus nombres se usan solo para identificar autopistas y apps.
+Proyecto independiente. No está afiliado al MOP, a las concesionarias ni a Google; sus nombres se usan solo para identificar autopistas y apps.

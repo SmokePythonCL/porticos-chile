@@ -1,6 +1,6 @@
 # Pórticos Chile
 
-App Android (Kotlin + Compose) que calcula el costo de TAG y peajes de una ruta en Chile y los detecta en vivo con una burbuja sobre Google Maps/Waze.
+App Android (Kotlin + Compose) que calcula el costo de TAG y peajes de una ruta en Chile y los detecta en vivo con una burbuja sobre Google Maps.
 
 ## Reglas
 - **No inventar tarifas ni horarios.** Cada valor cita su fuente oficial. Si falta, la app lo dice.
@@ -17,8 +17,9 @@ App Android (Kotlin + Compose) que calcula el costo de TAG y peajes de una ruta 
 ## Agregar un tarifario nuevo
 1. Urbanas: agregar el PDF a `DOCS` en `tools/parse_tariffs.py` y verificar sus columnas a la vista.
 2. Interurbanas: crear `data/tariffs/interurbanas/<vigente-desde>.json`. La punta va en `peaks` (fin de semana, temporada, fin de semana largo) o `slots` (por día); si falta el horario, la app lo avisa sola.
-3. Sin TAG: recargo en `no_tag_*` del tarifario y forma de pago en `data/no_tag.json`.
-4. Correr `build_catalog.py`. Los períodos anteriores se conservan: la app elige por fecha.
+3. Lateral gratis tras un troncal: `free_lateral` del tarifario, solo si la concesionaria lo publica.
+4. Sin TAG: recargo en `no_tag_*` del tarifario y forma de pago en `data/no_tag.json`.
+5. Correr `build_catalog.py`. Los períodos anteriores se conservan: la app elige por fecha.
 
 ## Captura desde Google Maps
 - `capture/DirectionsScreen.kt` lee la pantalla por identificadores, no por textos. Si Maps cambia, se arregla ahí y se actualiza su test.

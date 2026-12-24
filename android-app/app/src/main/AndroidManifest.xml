@@ -32,7 +32,7 @@
             </intent-filter>
         </activity>
 
-        <!-- Actividad de Diálogo Rápido al Compartir desde Google Maps o Waze -->
+        <!-- Actividad de Diálogo Rápido al Compartir desde Google Maps -->
         <activity
             android:name=".sharing.QuickShareTollActivity"
             android:label="Calcular peajes"

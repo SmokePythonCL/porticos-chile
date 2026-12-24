@@ -146,7 +146,7 @@ fun TollMap(
     LaunchedEffect(style, locationGranted) {
         val m = map ?: return@LaunchedEffect
         val s = style?.takeIf { it.isFullyLoaded } ?: return@LaunchedEffect
-        if (locationGranted) showLocation(context, m, s)
+        if (locationGranted) showLocation(context, m, s, center = option == null) // con ruta, manda su encuadre
     }
 
     LaunchedEffect(map, recenter) {
@@ -196,10 +196,10 @@ private fun draw(style: Style, gantries: List<Gantry>, option: RouteOption?, pri
 }
 
 @Suppress("MissingPermission")
-private fun showLocation(context: Context, map: MapLibreMap, style: Style) {
+private fun showLocation(context: Context, map: MapLibreMap, style: Style, center: Boolean) {
     if (!context.hasLocationPermission()) return
     val c = map.locationComponent
-    val first = !c.isLocationComponentActivated && lastCamera == null
+    val first = center && !c.isLocationComponentActivated && lastCamera == null
     c.activateLocationComponent(LocationComponentActivationOptions.builder(context, style).useDefaultLocationEngine(true).build())
     c.isLocationComponentEnabled = true
     c.renderMode = RenderMode.COMPASS

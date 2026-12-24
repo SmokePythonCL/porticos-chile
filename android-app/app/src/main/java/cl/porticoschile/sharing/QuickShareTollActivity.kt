@@ -42,7 +42,7 @@ import cl.porticoschile.ui.rememberTripStarter
 import cl.porticoschile.ui.route.TotalCost
 import cl.porticoschile.ui.theme.PorticosTheme
 
-/** Hoja que aparece sobre Google Maps o Waze al compartir un lugar. */
+/** Hoja que aparece sobre Google Maps al compartir un lugar. */
 class QuickShareTollActivity : ComponentActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)

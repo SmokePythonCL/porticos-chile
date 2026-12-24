@@ -18,8 +18,8 @@ LINK = {"motorway_link", "primary", "secondary", "trunk", "trunk_link"}
 # Asignaciones revisadas una a una (id de nodo OSM -> concesión/punto)
 EXPLICIT = {
     "ruta-68/troncal": [243646585, 5508725661, 9651968599, 9651968600, 6613063427, 6613063432, 9668288305, 9668288306],
-    "ruta-68/lateral": [282392436, 303739936, 303743015, 4273727995, 256284942, 276093010, 294489553, 9721386231,
-                        9721386232, 254521764, 294493344],
+    "ruta-68/lateral": [282392436, 303739936, 303743015, 4273727995, 256284942, 254521764, 294493344],
+    "ruta-68/troncal-sur": [276093010, 294489553, 9721386231, 9721386232],
     "santiago-talca/troncal": [4249905414, 4503134946, 5008518142, 5008518144, 4896317049, 5463432177, 9438229387,
                                10282781463, 268896769, 1551964055, 10282827208, 10282827909],
     "santiago-talca/rio-maipo": [13743054369, 13743054399],
@@ -139,6 +139,9 @@ def load_concessions():
                         tar[key]["peakHoursUnknown"] = True
                 per = {"from": c.get("valid_from", d["valid_from"]), "to": c.get("valid_to", d["valid_to"]), "source": c["source"], "tariffs": tar}
                 per.update({k: c[j] for k, j in NO_TAG.items() if c.get(j)})
+                if free := c.get("free_lateral"):
+                    assert set(free["after"] + free["on"]) <= set(tar), f"{cid}: lateral gratis sobre un punto que no existe"
+                    per["freeLateral"] = {"hours": free["hours"], "after": free["after"], "on": free["on"], "withoutTag": free.get("without_tag", False)}
                 add(cid, c["name"], per)
             continue
         cid = d["concession"]

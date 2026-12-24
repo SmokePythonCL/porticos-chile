@@ -19,7 +19,7 @@ data class ParsedDestination(
 
 object GoogleMapsUrlParser {
 
-    private val MAPS_HOSTS = listOf("goo.gl", "google.com", "google.cl", "waze.com", "openstreetmap.org", "osm.org")
+    private val MAPS_HOSTS = listOf("goo.gl", "google.com", "google.cl", "openstreetmap.org", "osm.org")
     private val URL_REGEX = Regex("https?://[^\\s<>\"]+")
     private val AT_COORDS_REGEX = Regex("@(-?\\d+\\.\\d+),(-?\\d+\\.\\d+)")
     private val DATA_COORDS_REGEX = Regex("!3d(-?\\d+\\.\\d+)!4d(-?\\d+\\.\\d+)")
@@ -29,7 +29,7 @@ object GoogleMapsUrlParser {
 
     /**
      * Extrae y resuelve las coordenadas de destino a partir de cualquier texto compartido
-     * desde Google Maps, Waze, un navegador o un URI geo.
+     * desde Google Maps, un navegador o un URI geo.
      */
     suspend fun parseSharedText(
         sharedText: String,

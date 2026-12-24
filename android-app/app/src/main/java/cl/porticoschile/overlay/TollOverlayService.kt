@@ -30,6 +30,7 @@ import cl.porticoschile.data.TollCatalog
 import cl.porticoschile.data.UserPreferences
 import cl.porticoschile.data.charges
 import cl.porticoschile.data.clp
+import cl.porticoschile.data.label
 import cl.porticoschile.location.GpsTracker
 import cl.porticoschile.location.hasLocationPermission
 import cl.porticoschile.trip.PlannedTrip
@@ -152,7 +153,7 @@ class TollOverlayService : Service() {
         tone?.startTone(ToneGenerator.TONE_PROP_BEEP2, 180)
         ContextCompat.getSystemService(this, Vibrator::class.java)
             ?.vibrate(VibrationEffect.createOneShot(160, VibrationEffect.DEFAULT_AMPLITUDE))
-        say(last.quote.amount?.let { "${it.roundToInt()} pesos" } ?: "Peaje sin tarifa confirmada")
+        say(if (last.covered) "Peaje ${last.label().lowercase()}" else last.quote.amount?.let { "${it.roundToInt()} pesos" } ?: "Peaje sin tarifa confirmada")
         notifyTrip()
         notifyCar(last)
     }
@@ -183,7 +184,7 @@ class TollOverlayService : Service() {
 
     /** Aviso emergente: también se muestra en Android Auto sobre Google Maps. */
     private fun notifyCar(charge: Charge) {
-        val amount = charge.quote.amount?.let { "+${clp(it)}" } ?: "Sin tarifa confirmada"
+        val amount = if (charge.covered || charge.quote.amount == null) charge.label() else "+${charge.label()}"
         getSystemService(NotificationManager::class.java).notify(
             NOTIFICATION_CROSSING,
             NotificationCompat.Builder(this, CHANNEL_CROSSING)

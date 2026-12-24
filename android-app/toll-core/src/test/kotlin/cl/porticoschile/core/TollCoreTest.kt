@@ -456,4 +456,43 @@ class TollCoreTest {
         val cost = TripPricer(catalog).price(listOf(Pass(g, quietTuesday, inferred = true)), car)
         assertTrue(Note.ESTIMATED in cost.notes)
     }
+
+    // --- Lateral gratis ---
+
+    private fun at(concession: String, tariff: String) = catalog.gantries.first { it.concession == concession && it.tariff == tariff }
+
+    private fun amounts(payer: Payer, vararg stops: Triple<String, String, Long>) = TripPricer(catalog)
+        .price(stops.map { (c, t, minutes) -> Pass(at(c, t), quietTuesday.plusMinutes(minutes)) }, payer).charges.map { it.quote.amount }
+
+    @Test fun `el lateral es gratis despues del troncal y no antes`() {
+        assertEquals(listOf(2700.0, 0.0), amounts(car, Triple("ruta-68", "troncal", 0), Triple("ruta-68", "lateral", 40)))
+        assertEquals(listOf(1100.0, 2700.0), amounts(car, Triple("ruta-68", "lateral", 0), Triple("ruta-68", "troncal", 40)))
+    }
+
+    @Test fun `cada troncal da un solo lateral`() {
+        val pricer = TripPricer(catalog)
+        val laterals = catalog.gantries.filter { it.concession == "santiago-talca" && it.tariff == "lateral" }.distinctBy { it.plaza }.take(2)
+        val passes = listOf(Pass(at("santiago-talca", "troncal"), quietTuesday)) + laterals.mapIndexed { i, g -> Pass(g, quietTuesday.plusMinutes(20L * (i + 1))) }
+        assertEquals(listOf(3800.0, 0.0, 900.0), pricer.price(passes, car).charges.map { it.quote.amount })
+    }
+
+    @Test fun `el plazo depende de la concesion`() {
+        assertEquals(listOf(3800.0, 0.0), amounts(car, Triple("santiago-talca", "troncal", 0), Triple("santiago-talca", "lateral", 6 * 60)))
+        assertEquals(listOf(3800.0, 900.0), amounts(car, Triple("santiago-talca", "troncal", 0), Triple("santiago-talca", "lateral", 6 * 60 + 1)))
+        assertEquals(listOf(3300.0, 0.0), amounts(car, Triple("talca-chillan", "troncal", 0), Triple("talca-chillan", "lateral", 11 * 60)))
+    }
+
+    @Test fun `no pasa de una concesion a otra ni donde no esta publicado`() {
+        assertEquals(listOf(3800.0, 800.0), amounts(car, Triple("santiago-talca", "troncal", 0), Triple("talca-chillan", "lateral", 30)))
+        assertEquals(listOf(3400.0, 800.0), amounts(car, Triple("chillan-collipulli", "troncal", 0), Triple("chillan-collipulli", "lateral", 30)))
+    }
+
+    @Test fun `sin tag se pierde salvo donde se paga en efectivo`() {
+        val noTag = Payer(hasTag = false)
+        assertEquals(listOf(3375.0, 1375.0), amounts(noTag, Triple("ruta-68", "troncal", 0), Triple("ruta-68", "lateral", 40)))
+        assertEquals(0.0, amounts(noTag, Triple("collipulli-temuco", "troncal", 0), Triple("collipulli-temuco", "lateral", 40))[1]!!, 0.0)
+    }
+
+    @Test fun `el troncal sur se paga y tambien da un lateral`() =
+        assertEquals(listOf(2700.0, 1100.0, 0.0), amounts(car, Triple("ruta-68", "troncal", 0), Triple("ruta-68", "troncal-sur", 40), Triple("ruta-68", "lateral", 50)))
 }

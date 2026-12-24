@@ -14,7 +14,14 @@
      "trailer": [8600, 12900]
     },
     "lateral": {
-     "name": "Lateral / Troncal Sur",
+     "name": "Lateral",
+     "car": [1100],
+     "moto": [300],
+     "heavy": [1900],
+     "trailer": [3500]
+    },
+    "troncal-sur": {
+     "name": "Troncal Sur",
      "car": [1100],
      "moto": [300],
      "heavy": [1900],
@@ -30,6 +37,11 @@
      {"on": "eve", "from": "17:00", "to": "24:00"},
      {"on": "long", "from": "00:00", "to": "24:00"}
     ]
+   },
+   "free_lateral": {
+    "hours": 12,
+    "after": ["troncal", "troncal-sur"],
+    "on": ["lateral"]
    }
   },
   "santiago-talca": {
@@ -76,7 +88,12 @@
      "no_tag_factor": 1.25
     }
    },
-   "no_tag_round": 1
+   "no_tag_round": 1,
+   "free_lateral": {
+    "hours": 6,
+    "after": ["troncal", "rio-maipo", "gabriela", "tocornal"],
+    "on": ["lateral"]
+   }
   },
   "talca-chillan": {
    "name": "Ruta 5 Sur · Talca–Chillán",
@@ -98,7 +115,12 @@
      "trailer": [2600]
     }
    },
-   "no_tag_round": 100
+   "no_tag_round": 100,
+   "free_lateral": {
+    "hours": 12,
+    "after": ["troncal"],
+    "on": ["lateral"]
+   }
   },
   "chillan-collipulli": {
    "name": "Ruta 5 Sur · Chillán–Collipulli",
@@ -122,7 +144,7 @@
   },
   "collipulli-temuco": {
    "name": "Ruta 5 Sur · Collipulli–Temuco",
-   "source": "https://concesiones.mop.gob.cl/uploads/sites/4/2026/01/COLLIPULLI-TEMUCO.pdf",
+   "source": "https://www.rutaaraucania.cl/tarifas/",
    "points": {
     "troncal": {
      "name": "Troncal",
@@ -138,6 +160,12 @@
      "heavy": [1600],
      "trailer": [2800]
     }
+   },
+   "free_lateral": {
+    "hours": 12,
+    "after": ["troncal"],
+    "on": ["lateral"],
+    "without_tag": true
    }
   },
   "temuco-rio-bueno": {
@@ -756,7 +784,12 @@
     }
    },
    "valid_from": "2026-02-01",
-   "valid_to": "2027-01-31"
+   "valid_to": "2027-01-31",
+   "free_lateral": {
+    "hours": 12,
+    "after": ["chacabuco", "las-canteras", "san-jose"],
+    "on": ["lateral"]
+   }
   },
   "variante-melipilla": {
    "name": "Variante Melipilla",

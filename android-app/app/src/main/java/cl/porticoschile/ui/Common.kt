@@ -20,6 +20,7 @@ import cl.porticoschile.core.Note
 import cl.porticoschile.core.Tier
 import cl.porticoschile.core.TripCost
 import cl.porticoschile.data.clp
+import cl.porticoschile.data.label
 import cl.porticoschile.ui.theme.LocalTariffColors
 import java.time.format.DateTimeFormatter
 
@@ -55,8 +56,7 @@ fun ChargeRow(charge: Charge, modifier: Modifier = Modifier) {
         }
         Column(horizontalAlignment = Alignment.End, verticalArrangement = Arrangement.spacedBy(4.dp)) {
             val amount = charge.quote.amount
-            val covered = amount == 0.0 && Note.NO_TAG_FLAT in charge.quote.notes
-            Text(if (covered) "Incluido" else amount?.let(::clp) ?: "Sin tarifa", style = MaterialTheme.typography.titleMedium)
+            Text(charge.label(), style = MaterialTheme.typography.titleMedium)
             if (amount != null && charge.quote.tier != Tier.BASE) TierBadge(charge.quote.tier)
         }
     }
@@ -71,6 +71,7 @@ fun TripCost.warnings(): List<String> = buildList {
     if (Note.ESTIMATED in notes) add("Monto estimado: ${names(Note.ESTIMATED)}.")
     if (Note.NO_TAG_SURCHARGE_UNKNOWN in notes) add("Sin TAG pagarás más. No tengo el recargo de: ${names(Note.NO_TAG_SURCHARGE_UNKNOWN)}.")
     if (Note.NO_TAG_FLAT in notes) add("Sin TAG se cobra un valor único por día o por pasada en: ${names(Note.NO_TAG_FLAT)}.")
+    if (Note.FREE_LATERAL in notes) add("Lateral gratis por pagar antes un troncal en: ${names(Note.FREE_LATERAL)}. Pierdes el beneficio si tienes deuda de TAG o pagas de distinta forma en cada peaje.")
     if (dailyFees > 0) add("Incluye ${clp(dailyFees)} de cargo diario por circular sin TAG.")
 }
 
