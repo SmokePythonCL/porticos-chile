@@ -17,8 +17,8 @@ import kotlinx.coroutines.delay
 import kotlinx.coroutines.launch
 
 /**
- * Abre la burbuja cuando Google Maps empieza a navegar. El manifiesto pide solo notificaciones en curso, así que Android
- * no le entrega mensajes ni avisos de otras apps. Sirve también con la Protección avanzada, que impide usar accesibilidad.
+ * Abre la burbuja cuando Google Maps empieza a navegar. El manifiesto bloquea conversaciones y silenciosas; del resto
+ * se mira qué app la envía y, si no es Google Maps, se descarta sin leer su contenido. Sirve también con la Protección avanzada, que impide usar accesibilidad.
  */
 class NavigationListener : NotificationListenerService() {
     private val scope = CoroutineScope(Dispatchers.Main + SupervisorJob())

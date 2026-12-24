@@ -91,7 +91,8 @@ fun CaptureSetting() {
         text = {
             Column(Modifier.verticalScroll(rememberScrollState()), Arrangement.spacedBy(12.dp)) {
                 Text("Google Maps muestra una notificación mientras navega. Con acceso a notificaciones, la app la detecta y abre la burbuja.")
-                Text("Solo recibe notificaciones en curso, como navegación o música. Android no le entrega tus mensajes. Usa las de Google Maps e ignora el resto.")
+                Text("Android también le entrega avisos de otras apps, como correo o bancos. La app los descarta sin leer su contenido, y no guarda ni envía ninguno. Las conversaciones y las notificaciones silenciosas quedan bloqueadas.")
+                Text("En la pantalla siguiente activa el acceso y revisa que Notificaciones esté marcado.")
                 Text("Si Android dice que el ajuste está restringido, abre la información de la app, toca el menú de tres puntos y elige Permitir ajustes restringidos.")
             }
         },

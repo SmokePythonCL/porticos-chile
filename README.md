@@ -31,7 +31,7 @@ No hay servidor propio, cuentas ni estadísticas. Tus gastos, tu vehículo y tus
 | OSRM y Valhalla | Los puntos de partida y destino |
 | OpenFreeMap | La zona del mapa que miras |
 
-Las dos opciones de Google Maps vienen apagadas. La de indicaciones solo ve esa app: lee el destino y la distancia, y no los guarda. La de viajes recibe solo notificaciones en curso, nunca mensajes, y usa únicamente las de Google Maps.
+Las dos opciones de Google Maps vienen apagadas. La de indicaciones solo ve esa app: lee el destino y la distancia, y no los guarda. La de viajes tiene acceso a notificaciones: Android le bloquea las conversaciones, pero le entrega avisos de otras apps. La app los descarta sin leer su contenido; no guarda ni envía ninguno.
 
 ## Límites conocidos
 

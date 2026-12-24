@@ -98,7 +98,8 @@
                 android:resource="@xml/maps_capture" />
         </service>
 
-        <!-- Abre la burbuja al iniciar un viaje en Google Maps. Android solo le entrega notificaciones en curso -->
+        <!-- Abre la burbuja al iniciar un viaje en Google Maps. Android clasifica esa notificación como "alerting", no como
+             "ongoing": sin ese tipo no llega. Conversaciones y silenciosas quedan bloqueadas y no se pueden activar -->
         <service
             android:name=".capture.NavigationListener"
             android:exported="true"
@@ -109,10 +110,10 @@
             </intent-filter>
             <meta-data
                 android:name="android.service.notification.default_filter_types"
-                android:value="ongoing" />
+                android:value="ongoing|alerting" />
             <meta-data
                 android:name="android.service.notification.disabled_filter_types"
-                android:value="conversations|alerting|silent" />
+                android:value="conversations|silent" />
         </service>
 
         <!-- Servicio de Android Auto (CarAppService) -->
