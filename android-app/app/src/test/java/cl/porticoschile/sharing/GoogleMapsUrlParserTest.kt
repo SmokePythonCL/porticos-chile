@@ -64,7 +64,7 @@ class GoogleMapsUrlParserTest {
 
     @Test
     fun `solo consulta enlaces de mapas`() {
-        listOf("https://maps.app.goo.gl/abc", "https://www.google.com/maps", "https://waze.com/ul").forEach { assertTrue(it, GoogleMapsUrlParser.isMapsHost(it)) }
+        listOf("https://maps.app.goo.gl/abc", "https://www.google.com/maps").forEach { assertTrue(it, GoogleMapsUrlParser.isMapsHost(it)) }
         listOf("http://192.168.1.1/", "http://localhost:8080", "https://evilgoogle.com/", "https://google.com.evil.cl/", "https://google.com@10.0.0.1/")
             .forEach { assertFalse(it, GoogleMapsUrlParser.isMapsHost(it)) }
     }

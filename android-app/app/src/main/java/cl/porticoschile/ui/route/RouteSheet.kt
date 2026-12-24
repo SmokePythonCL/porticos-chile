@@ -19,7 +19,6 @@ import androidx.compose.material3.Button
 import androidx.compose.material3.CircularProgressIndicator
 import androidx.compose.material3.DropdownMenu
 import androidx.compose.material3.DropdownMenuItem
-import androidx.compose.material3.FilledTonalButton
 import androidx.compose.material3.FilterChip
 import androidx.compose.material3.HorizontalDivider
 import androidx.compose.material3.Icon
@@ -55,7 +54,6 @@ import cl.porticoschile.ui.RouteOption
 import cl.porticoschile.ui.SearchTarget
 import cl.porticoschile.ui.Warnings
 import cl.porticoschile.ui.googleMapsLinks
-import cl.porticoschile.ui.wazeLinks
 
 @Composable
 fun RouteSheet(vm: MainViewModel, state: MapState, onStart: (List<String>) -> Unit) {
@@ -84,8 +82,7 @@ fun RouteSheet(vm: MainViewModel, state: MapState, onStart: (List<String>) -> Un
                     FavoriteMenu(vm)
                 }
                 Row(Modifier.padding(top = 12.dp), horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-                    Button({ onStart(googleMapsLinks(destination, option.avoidsTolls)) }, Modifier.weight(1f)) { Text("Google Maps", textAlign = TextAlign.Center) }
-                    FilledTonalButton({ onStart(wazeLinks(destination)) }, Modifier.weight(1f)) { Text("Waze") }
+                    Button({ onStart(googleMapsLinks(destination, option.avoidsTolls)) }, Modifier.weight(1f)) { Text("Ir con Google Maps", textAlign = TextAlign.Center) }
                 }
                 TextButton({ vm.openSearch(SearchTarget.ORIGIN) }, contentPadding = PaddingValues(horizontal = 0.dp)) {
                     Text("Desde ${state.origin?.name ?: "mi ubicación"}", maxLines = 1, overflow = TextOverflow.Ellipsis)
@@ -100,7 +97,7 @@ fun RouteSheet(vm: MainViewModel, state: MapState, onStart: (List<String>) -> Un
             }
             if (option.avoidsTolls) item {
                 Text(
-                    "Google Maps se abre evitando peajes y puede elegir otro camino. En Waze actívalo en Ajustes, Navegación, Evitar peajes.",
+                    "Google Maps se abre evitando peajes y puede elegir otro camino.",
                     Modifier.padding(vertical = 8.dp), style = MaterialTheme.typography.bodyMedium, color = MaterialTheme.colorScheme.onSurfaceVariant,
                 )
             }

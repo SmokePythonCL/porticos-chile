@@ -60,7 +60,7 @@ fun rememberTripStarter(): (LongArray?, List<String>) -> Unit {
     if (explain) AlertDialog(
         onDismissRequest = { explain = false; finish(start = false) },
         title = { Text("Mostrar sobre otras apps") },
-        text = { Text("La burbuja aparece encima de Google Maps o Waze. Activa el permiso para Pórticos Chile en la pantalla siguiente.") },
+        text = { Text("La burbuja aparece encima de Google Maps. Activa el permiso para Pórticos Chile en la pantalla siguiente.") },
         confirmButton = {
             TextButton({
                 explain = false
@@ -89,8 +89,6 @@ fun googleMapsLinks(to: Place, avoidTolls: Boolean = false) = listOf(
     "google.navigation:q=${to.lat},${to.lon}" + if (avoidTolls) "&avoid=t" else "",
     "https://www.google.com/maps/dir/?api=1&destination=${to.lat},${to.lon}" + if (avoidTolls) "&avoid=tolls" else "",
 )
-
-fun wazeLinks(to: Place) = listOf("waze://?ll=${to.lat},${to.lon}&navigate=yes", "https://waze.com/ul?ll=${to.lat},${to.lon}&navigate=yes")
 
 private fun Context.open(uris: List<String>) {
     for (uri in uris) try {

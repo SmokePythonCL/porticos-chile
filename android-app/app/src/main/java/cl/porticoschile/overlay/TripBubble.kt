@@ -29,10 +29,10 @@ import androidx.compose.ui.unit.dp
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import cl.porticoschile.data.charges
 import cl.porticoschile.data.clp
+import cl.porticoschile.data.label
 import cl.porticoschile.trip.PlannedCost
 import cl.porticoschile.trip.TripMonitor
 import cl.porticoschile.trip.TripState
-import kotlin.math.roundToInt
 
 @Composable
 fun TripBubble(onReset: () -> Unit, onClose: () -> Unit) {
@@ -76,7 +76,7 @@ private fun status(trip: TripState): String {
     val charge = trip.justCharged
     val planned = trip.planned
     return when {
-        charge != null -> charge.quote.amount?.let { "+${clp(it)}" } ?: "Sin tarifa"
+        charge != null -> if (charge.covered || charge.quote.amount == null) charge.label() else "+${charge.label()}"
         ahead?.camera != null -> "Radar a ${ahead.meters.toInt()} m" + (ahead.camera?.maxSpeed?.let { ", máx. $it" } ?: "")
         trip.calculating -> "Peajes de la ruta"
         ahead?.gantry != null -> "Pórtico a ${ahead.meters.toInt()} m"
@@ -113,7 +113,7 @@ private fun Expanded(trip: TripState, onCollapse: () -> Unit, onReset: () -> Uni
                     listOfNotNull(c.concession, c.code.ifEmpty { null }).joinToString(" ").ifEmpty { c.title },
                     Modifier.weight(1f), style = MaterialTheme.typography.bodyMedium, maxLines = 1, overflow = TextOverflow.Ellipsis,
                 )
-                Text(c.quote.amount?.let { clp(it.roundToInt()) } ?: "Sin tarifa", style = MaterialTheme.typography.labelLarge)
+                Text(c.label(), style = MaterialTheme.typography.labelLarge)
             }
         }
         trip.notice?.let { Text(it, Modifier.padding(top = 8.dp), style = MaterialTheme.typography.bodySmall, color = muted) }

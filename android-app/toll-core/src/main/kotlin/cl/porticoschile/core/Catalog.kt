@@ -32,6 +32,16 @@ data class Concession(val id: String, val name: String, val periods: List<Period
 @Serializable
 data class NoTagPayment(val `when`: String, val url: String)
 
+/** Pagar un peaje de [after] da un paso gratis por uno de [on] durante [hours] horas. */
+@Serializable
+data class FreeLateral(
+    val hours: Long,
+    val after: Set<String>,
+    val on: Set<String>,
+    /** Rige también sin TAG; si no, exige TAG habilitado. */
+    val withoutTag: Boolean = false,
+)
+
 @Serializable
 data class ClassPrices(val car: Double, val moto: Double, val heavy: Double, val trailer: Double) {
     fun of(vehicle: VehicleClass) = when (vehicle) {
@@ -55,6 +65,7 @@ data class Period(
     /** Reemplaza a las tarifas: un valor único por día o por pasada, sin importar cuántos pórticos se crucen. */
     val noTagDay: ClassPrices? = null,
     val noTagPass: ClassPrices? = null,
+    val freeLateral: FreeLateral? = null,
     val tariffs: Map<String, Tariff>,
 )
 

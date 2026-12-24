@@ -23,6 +23,8 @@ enum class Note {
     NO_TAG_SURCHARGE_UNKNOWN,
     /** Sin TAG: la concesión cobra un valor único por día o por pasada, no por pórtico. */
     NO_TAG_FLAT,
+    /** Lateral sin costo por haber pagado antes un troncal de la misma concesión. */
+    FREE_LATERAL,
 }
 
 data class Quote(val amount: Double?, val tier: Tier, val notes: Set<Note>)
