@@ -1,9 +1,12 @@
 package cl.porticoschile.ui.settings
 
 import android.Manifest
+import android.content.Context
 import android.content.Intent
 import android.net.Uri
+import android.os.Build
 import android.provider.Settings
+import android.security.advancedprotection.AdvancedProtectionManager
 import androidx.activity.compose.rememberLauncherForActivityResult
 import androidx.activity.result.contract.ActivityResultContracts
 import androidx.compose.foundation.layout.Arrangement
@@ -28,18 +31,28 @@ import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.unit.dp
 import androidx.lifecycle.compose.LifecycleResumeEffect
 import cl.porticoschile.capture.MapsCaptureService
+import cl.porticoschile.capture.NavigationListener
 import cl.porticoschile.location.hasLocationPermission
 
-/** Interruptor de la captura desde Google Maps. Android obliga a activarla en sus propios ajustes. */
+/** Con la Protección avanzada, Android 17 reserva la accesibilidad para herramientas verificadas. */
+private fun accessibilityBlocked(context: Context): Boolean =
+    Build.VERSION.SDK_INT >= 37 && context.getSystemService(AdvancedProtectionManager::class.java)?.isAdvancedProtectionEnabled == true
+
+/** Las dos formas de abrir la burbuja desde Google Maps. Android obliga a activarlas en sus propios ajustes. */
 @Composable
 fun CaptureSetting() {
     val context = LocalContext.current
     var enabled by remember { mutableStateOf(MapsCaptureService.isEnabled(context)) }
     var location by remember { mutableStateOf(context.hasLocationPermission()) }
     var overlay by remember { mutableStateOf(Settings.canDrawOverlays(context)) }
+    var trips by remember { mutableStateOf(NavigationListener.isEnabled(context)) }
+    var blocked by remember { mutableStateOf(accessibilityBlocked(context)) }
+    var explainTrips by rememberSaveable { mutableStateOf(false) }
     var explain by rememberSaveable { mutableStateOf(false) }
     LifecycleResumeEffect(Unit) { // se vuelve desde los ajustes de Android
         enabled = MapsCaptureService.isEnabled(context)
+        trips = NavigationListener.isEnabled(context)
+        blocked = accessibilityBlocked(context)
         location = context.hasLocationPermission()
         overlay = Settings.canDrawOverlays(context)
         onPauseOrDispose {}
@@ -47,19 +60,44 @@ fun CaptureSetting() {
     val askLocation = rememberLauncherForActivityResult(ActivityResultContracts.RequestMultiplePermissions()) { location = context.hasLocationPermission() }
 
     ListItem(
-        headlineContent = { Text("Mostrar peajes al pedir indicaciones") },
-        supportingContent = { Text("La burbuja se abre sola con el precio cuando buscas una ruta en auto") },
-        trailingContent = { Switch(enabled, null) },
-        modifier = Modifier.toggleable(enabled, role = Role.Switch) {
+        headlineContent = { Text("Abrir la burbuja al iniciar un viaje") },
+        supportingContent = { Text("Cuenta los pórticos desde que tocas Iniciar en Google Maps") },
+        trailingContent = { Switch(trips, null) },
+        modifier = Modifier.toggleable(trips, role = Role.Switch) { if (trips) context.openTripAccess() else explainTrips = true },
+    )
+    ListItem(
+        headlineContent = { Text("Mostrar el precio al pedir indicaciones") },
+        supportingContent = {
+            Text(
+                if (blocked) "No disponible: la Protección avanzada de tu teléfono no permite este acceso. Para ver el precio antes de salir, comparte el lugar desde Google Maps"
+                else "La burbuja se abre sola con el total cuando buscas una ruta en auto",
+            )
+        },
+        trailingContent = { Switch(enabled, null, enabled = !blocked) },
+        modifier = Modifier.toggleable(enabled, enabled = !blocked, role = Role.Switch) {
             if (enabled) context.startActivity(Intent(Settings.ACTION_ACCESSIBILITY_SETTINGS)) else explain = true
         },
     )
-    if (enabled && !location) Missing("Falta el permiso de ubicación precisa") {
+    if ((enabled || trips) && !location) Missing("Falta el permiso de ubicación precisa") {
         askLocation.launch(arrayOf(Manifest.permission.ACCESS_FINE_LOCATION, Manifest.permission.ACCESS_COARSE_LOCATION))
     }
-    if (enabled && !overlay) Missing("Falta el permiso para mostrarse sobre otras apps") {
+    if ((enabled || trips) && !overlay) Missing("Falta el permiso para mostrarse sobre otras apps") {
         context.startActivity(Intent(Settings.ACTION_MANAGE_OVERLAY_PERMISSION, Uri.parse("package:${context.packageName}")))
     }
+
+    if (explainTrips) AlertDialog(
+        onDismissRequest = { explainTrips = false },
+        title = { Text("Saber cuándo inicias un viaje") },
+        text = {
+            Column(Modifier.verticalScroll(rememberScrollState()), Arrangement.spacedBy(12.dp)) {
+                Text("Google Maps muestra una notificación mientras navega. Con acceso a notificaciones, la app la detecta y abre la burbuja.")
+                Text("Solo recibe notificaciones en curso, como navegación o música. Android no le entrega tus mensajes. Usa las de Google Maps e ignora el resto.")
+                Text("Si Android dice que el ajuste está restringido, abre la información de la app, toca el menú de tres puntos y elige Permitir ajustes restringidos.")
+            }
+        },
+        confirmButton = { TextButton({ explainTrips = false; context.openTripAccess() }) { Text("Continuar") } },
+        dismissButton = { TextButton({ explainTrips = false }) { Text("Ahora no") } },
+    )
 
     if (explain) AlertDialog(
         onDismissRequest = { explain = false },
@@ -78,6 +116,13 @@ fun CaptureSetting() {
         dismissButton = { TextButton({ explain = false }) { Text("Ahora no") } },
     )
 }
+
+private fun Context.openTripAccess() = startActivity(
+    if (Build.VERSION.SDK_INT >= 30) {
+        Intent(Settings.ACTION_NOTIFICATION_LISTENER_DETAIL_SETTINGS)
+            .putExtra(Settings.EXTRA_NOTIFICATION_LISTENER_COMPONENT_NAME, NavigationListener.component(this).flattenToString())
+    } else Intent(Settings.ACTION_NOTIFICATION_LISTENER_SETTINGS),
+)
 
 @Composable
 private fun Missing(text: String, onFix: () -> Unit) =

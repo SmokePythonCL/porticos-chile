@@ -6,7 +6,7 @@ Cuánto vas a pagar de TAG y peajes antes de salir, y cuánto llevas mientras ma
 
 - **Antes de salir:** busca un destino o comparte un lugar desde Google Maps o Waze. Ves el total, cada pórtico con su hora y tarifa, el costo según la hora de salida y una alternativa que evita peajes.
 - **Mientras manejas:** una burbuja sobre tu app de mapas suma cada pórtico al cruzarlo.
-- **Desde Google Maps (opcional):** al pedir indicaciones en auto, la burbuja se abre sola con el precio.
+- **Desde Google Maps (opcional):** la burbuja se abre sola al iniciar un viaje, o con el precio al pedir indicaciones en auto.
 - **Después:** los cobros quedan por mes y se exportan a CSV.
 
 Las tarifas salen de los tarifarios oficiales. Cuando falta una o un horario no está publicado, la app lo dice en vez de inventarlo.
@@ -17,7 +17,9 @@ Las tarifas salen de los tarifarios oficiales. Cuando falta una o un horario no 
 2. Ábrelo y permite instalar desde esa fuente.
 3. Para recibir las versiones nuevas, agrega este repo en [Obtainium](https://obtainium.imranr.dev/).
 
-La captura desde Google Maps usa un permiso de accesibilidad. En apps instaladas fuera de Play, Android puede bloquearlo: abre la información de la app, menú de tres puntos, **Permitir ajustes restringidos**.
+Abrir la burbuja desde Google Maps usa acceso a notificaciones (al iniciar un viaje) o accesibilidad (al pedir indicaciones). En apps instaladas fuera de Play, Android puede bloquearlos: abre la información de la app, menú de tres puntos, **Permitir ajustes restringidos**.
+
+Con la **Protección avanzada** de Android no se puede instalar ni actualizar un APK de fuera de Play, y en Android 17 tampoco usar el permiso de accesibilidad.
 
 ## Privacidad
 
@@ -29,7 +31,7 @@ No hay servidor propio, cuentas ni estadísticas. Tus gastos, tu vehículo y tus
 | OSRM y Valhalla | Los puntos de partida y destino |
 | OpenFreeMap | La zona del mapa que miras |
 
-La captura desde Google Maps viene apagada. Solo ve esa app, lee el destino y la distancia de la pantalla de indicaciones y no guarda lo que lee.
+Las dos opciones de Google Maps vienen apagadas. La de indicaciones solo ve esa app: lee el destino y la distancia, y no los guarda. La de viajes recibe solo notificaciones en curso, nunca mensajes, y usa únicamente las de Google Maps.
 
 ## Límites conocidos
 

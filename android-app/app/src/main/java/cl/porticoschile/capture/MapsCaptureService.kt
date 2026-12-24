@@ -5,38 +5,27 @@ import android.content.ComponentName
 import android.content.Context
 import android.os.SystemClock
 import android.provider.Settings
-import android.util.Log
 import android.view.accessibility.AccessibilityEvent
 import android.view.accessibility.AccessibilityNodeInfo
-import androidx.compose.foundation.layout.padding
-import androidx.compose.material3.Text
-import androidx.compose.ui.Modifier
-import androidx.compose.ui.unit.dp
 import cl.porticoschile.core.LatLon
 import cl.porticoschile.core.distanceMeters
 import cl.porticoschile.data.UserPreferences
 import cl.porticoschile.location.currentLocation
-import cl.porticoschile.location.hasLocationPermission
 import cl.porticoschile.network.Route
 import cl.porticoschile.network.RoutingException
 import cl.porticoschile.network.RoutingService
-import cl.porticoschile.overlay.BubbleSurface
-import cl.porticoschile.overlay.OverlayWindow
 import cl.porticoschile.overlay.TollOverlayService
 import cl.porticoschile.trip.TripMonitor
 import cl.porticoschile.ui.TripCalculator
-import cl.porticoschile.ui.theme.PorticosTheme
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.Job
 import kotlinx.coroutines.SupervisorJob
 import kotlinx.coroutines.cancel
 import kotlinx.coroutines.delay
-import kotlinx.coroutines.flow.first
 import kotlinx.coroutines.flow.update
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext
-import kotlinx.coroutines.withTimeoutOrNull
 
 /**
  * Cuando pides indicaciones en Google Maps, abre la burbuja con los peajes de esa ruta. Solo recibe eventos de Google Maps
@@ -88,7 +77,7 @@ class MapsCaptureService : AccessibilityService() {
     }
 
     private suspend fun readScreen() {
-        val root = rootInActiveWindow?.takeIf { it.packageName == MAPS } ?: return
+        val root = rootInActiveWindow?.takeIf { it.packageName == GOOGLE_MAPS } ?: return
         val node = Node(root)
         // Recorrer la pantalla consulta a la otra app elemento por elemento: fuera del hilo principal
         val (screen, directions) = withContext(Dispatchers.Default) { DirectionsReader.screen(node) to DirectionsReader.read(node) }
@@ -162,23 +151,10 @@ class MapsCaptureService : AccessibilityService() {
             }
     }
 
-    /**
-     * Android solo deja usar el GPS a una app en segundo plano si tiene una ventana a la vista. Por eso primero se muestra
-     * un aviso y recién entonces se inicia el servicio de la burbuja.
-     */
     private suspend fun ensureBubble(): Boolean {
         if (TripMonitor.current.value.running) return true
-        if (!hasLocationPermission() || !Settings.canDrawOverlays(this)) return false
-        val notice = OverlayWindow(this)
-        notice.show { PorticosTheme { BubbleSurface { Text("Calculando peajes", Modifier.padding(horizontal = 20.dp, vertical = 16.dp)) } } }
-        return try {
-            delay(400) // que alcance a dibujarse
-            opened = TollOverlayService.start(this) && withTimeoutOrNull(3_000) { TripMonitor.current.first { it.running } } != null
-            if (!opened) Log.w(TAG, "Android no permitió iniciar la burbuja")
-            opened
-        } finally {
-            notice.close()
-        }
+        opened = openBubble(this, "Calculando peajes")
+        return opened
     }
 
     /** Se abrió sola y no hubo viaje: se cierra sola. */
@@ -214,10 +190,8 @@ class MapsCaptureService : AccessibilityService() {
     }
 
     companion object {
-        private const val TAG = "MapsCapture"
         private const val IDLE_HOME_MS = 20_000L
         private const val IDLE_OTHER_MS = 180_000L
-        private const val MAPS = "com.google.android.apps.maps"
 
         fun isEnabled(context: Context): Boolean {
             val me = ComponentName(context, MapsCaptureService::class.java)
