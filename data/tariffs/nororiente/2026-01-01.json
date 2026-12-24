@@ -1,0 +1,364 @@
+{
+ "concession": "nororiente",
+ "valid_from": "2026-01-01",
+ "valid_to": "2026-12-31",
+ "source": "https://concesiones.mop.gob.cl/uploads/sites/4/2026/11/ACCESO-NORORIENTE.pdf",
+ "no_tag_factor": null,
+ "note": "Horario tomado del aviso 2027 de la concesionaria",
+ "gantries": [
+  {
+   "code": "P60",
+   "direction": "P-O",
+   "rates": {
+    "light": [
+     4116,
+     6173,
+     null
+    ],
+    "heavy": [
+     7408,
+     11112,
+     null
+    ],
+    "trailer": [
+     13170,
+     19755,
+     null
+    ],
+    "moto": [
+     1235,
+     1852,
+     null
+    ]
+   },
+   "slots": {
+    "weekday": [
+     [
+      "07:00",
+      "09:00",
+      "TBP"
+     ],
+     [
+      "19:00",
+      "21:00",
+      "TBP"
+     ]
+    ],
+    "saturday": [
+     [
+      "08:00",
+      "10:00",
+      "TBP"
+     ],
+     [
+      "17:00",
+      "21:00",
+      "TBP"
+     ]
+    ],
+    "sunday": [
+     [
+      "08:00",
+      "10:00",
+      "TBP"
+     ]
+    ]
+   }
+  },
+  {
+   "code": "P61",
+   "direction": "O-P",
+   "rates": {
+    "light": [
+     4116,
+     6173,
+     null
+    ],
+    "heavy": [
+     7408,
+     11112,
+     null
+    ],
+    "trailer": [
+     13170,
+     19755,
+     null
+    ],
+    "moto": [
+     1235,
+     1852,
+     null
+    ]
+   },
+   "slots": {
+    "weekday": [
+     [
+      "07:00",
+      "09:00",
+      "TBP"
+     ],
+     [
+      "19:00",
+      "21:00",
+      "TBP"
+     ]
+    ],
+    "saturday": [
+     [
+      "08:00",
+      "10:00",
+      "TBP"
+     ],
+     [
+      "17:00",
+      "21:00",
+      "TBP"
+     ]
+    ],
+    "sunday": [
+     [
+      "08:00",
+      "10:00",
+      "TBP"
+     ]
+    ]
+   }
+  },
+  {
+   "code": "P64",
+   "direction": "O-P",
+   "rates": {
+    "light": [
+     4116,
+     6173,
+     null
+    ],
+    "heavy": [
+     7408,
+     11112,
+     null
+    ],
+    "trailer": [
+     13170,
+     19755,
+     null
+    ],
+    "moto": [
+     1235,
+     1852,
+     null
+    ]
+   },
+   "slots": {
+    "weekday": [
+     [
+      "07:00",
+      "09:00",
+      "TBP"
+     ],
+     [
+      "19:00",
+      "21:00",
+      "TBP"
+     ]
+    ],
+    "saturday": [
+     [
+      "08:00",
+      "10:00",
+      "TBP"
+     ],
+     [
+      "17:00",
+      "21:00",
+      "TBP"
+     ]
+    ],
+    "sunday": [
+     [
+      "08:00",
+      "10:00",
+      "TBP"
+     ]
+    ]
+   }
+  },
+  {
+   "code": "P65",
+   "direction": "P-O",
+   "rates": {
+    "light": [
+     4116,
+     6173,
+     null
+    ],
+    "heavy": [
+     7408,
+     11112,
+     null
+    ],
+    "trailer": [
+     13170,
+     19755,
+     null
+    ],
+    "moto": [
+     1235,
+     1852,
+     null
+    ]
+   },
+   "slots": {
+    "weekday": [
+     [
+      "07:00",
+      "09:00",
+      "TBP"
+     ],
+     [
+      "19:00",
+      "21:00",
+      "TBP"
+     ]
+    ],
+    "saturday": [
+     [
+      "08:00",
+      "10:00",
+      "TBP"
+     ],
+     [
+      "17:00",
+      "21:00",
+      "TBP"
+     ]
+    ],
+    "sunday": [
+     [
+      "08:00",
+      "10:00",
+      "TBP"
+     ]
+    ]
+   }
+  },
+  {
+   "code": "P62",
+   "direction": "O-P",
+   "rates": {
+    "light": [
+     2744,
+     4116,
+     null
+    ],
+    "heavy": [
+     4939,
+     7408,
+     null
+    ],
+    "trailer": [
+     8780,
+     13170,
+     null
+    ],
+    "moto": [
+     823,
+     1235,
+     null
+    ]
+   },
+   "slots": {
+    "weekday": [
+     [
+      "07:00",
+      "09:00",
+      "TBP"
+     ],
+     [
+      "19:00",
+      "21:00",
+      "TBP"
+     ]
+    ],
+    "saturday": [
+     [
+      "08:00",
+      "10:00",
+      "TBP"
+     ],
+     [
+      "17:00",
+      "21:00",
+      "TBP"
+     ]
+    ],
+    "sunday": [
+     [
+      "08:00",
+      "10:00",
+      "TBP"
+     ]
+    ]
+   }
+  },
+  {
+   "code": "P63",
+   "direction": "P-O",
+   "rates": {
+    "light": [
+     2744,
+     4116,
+     null
+    ],
+    "heavy": [
+     4939,
+     7408,
+     null
+    ],
+    "trailer": [
+     8780,
+     13170,
+     null
+    ],
+    "moto": [
+     823,
+     1235,
+     null
+    ]
+   },
+   "slots": {
+    "weekday": [
+     [
+      "07:00",
+      "09:00",
+      "TBP"
+     ],
+     [
+      "19:00",
+      "21:00",
+      "TBP"
+     ]
+    ],
+    "saturday": [
+     [
+      "08:00",
+      "10:00",
+      "TBP"
+     ],
+     [
+      "17:00",
+      "21:00",
+      "TBP"
+     ]
+    ],
+    "sunday": [
+     [
+      "08:00",
+      "10:00",
+      "TBP"
+     ]
+    ]
+   }
+  }
+ ]
+}

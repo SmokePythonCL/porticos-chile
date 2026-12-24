@@ -1,0 +1,382 @@
+{
+ "valid_from": "2027-01-01",
+ "valid_to": "2027-12-31",
+ "concessions": {
+  "ruta-78": {
+   "name": "Ruta 78 · Autopista del Sol",
+   "source": "https://www.autopistaruta78.cl/tarifas",
+   "note": "\"Primer día feriado\" del fin de semana largo se interpreta como el primer día del conjunto.",
+   "points": {
+    "T1|E": {
+     "name": "Américo Vespucio",
+     "car": [760.0, 1140.0],
+     "moto": [228.0, 456.0],
+     "heavy": [1520.0, 3040.0],
+     "trailer": [2660.0, 5320.0]
+    },
+    "T1|W": {
+     "name": "Américo Vespucio",
+     "car": [760.0, 1140.0],
+     "moto": [228.0, 456.0],
+     "heavy": [1520.0, 3040.0],
+     "trailer": [2660.0, 5320.0]
+    },
+    "T2|E": {
+     "name": "Rinconada",
+     "car": [349.0, 523.5],
+     "moto": [104.7, 209.4],
+     "heavy": [698.0, 1396.0],
+     "trailer": [1221.5, 2443.0]
+    },
+    "T2|W": {
+     "name": "Rinconada",
+     "car": [349.0, 523.5],
+     "moto": [104.7, 209.4],
+     "heavy": [698.0, 1396.0],
+     "trailer": [1221.5, 2443.0]
+    },
+    "T3|E": {
+     "name": "Padre Hurtado",
+     "car": [238.0, 357.0],
+     "moto": [71.4, 142.8],
+     "heavy": [476.0, 952.0],
+     "trailer": [833.0, 1666.0]
+    },
+    "T3|W": {
+     "name": "Padre Hurtado",
+     "car": [238.0, 357.0],
+     "moto": [71.4, 142.8],
+     "heavy": [476.0, 952.0],
+     "trailer": [833.0, 1666.0]
+    },
+    "T4|E": {
+     "name": "Malloco",
+     "car": [238.0, 357.0],
+     "moto": [71.4, 142.8],
+     "heavy": [476.0, 952.0],
+     "trailer": [833.0, 1666.0]
+    },
+    "T4|W": {
+     "name": "Malloco",
+     "car": [238.0, 357.0],
+     "moto": [71.4, 142.8],
+     "heavy": [476.0, 952.0],
+     "trailer": [833.0, 1666.0]
+    },
+    "T6|E": {
+     "name": "Talagante",
+     "car": [397.0, 595.5],
+     "moto": [119.1, 238.2],
+     "heavy": [794.0, 1588.0],
+     "trailer": [1389.5, 2779.0]
+    },
+    "T6|W": {
+     "name": "Talagante",
+     "car": [397.0, 595.5],
+     "moto": [119.1, 238.2],
+     "heavy": [794.0, 1588.0],
+     "trailer": [1389.5, 2779.0]
+    },
+    "T7|E": {
+     "name": "El Paico",
+     "car": [397.0, 595.5],
+     "moto": [119.1, 238.2],
+     "heavy": [794.0, 1588.0],
+     "trailer": [1389.5, 2779.0]
+    },
+    "T7|W": {
+     "name": "El Paico",
+     "car": [397.0, 595.5],
+     "moto": [119.1, 238.2],
+     "heavy": [794.0, 1588.0],
+     "trailer": [1389.5, 2779.0]
+    },
+    "T8|E": {
+     "name": "Pomaire",
+     "car": [634.0, 951.0],
+     "moto": [190.2, 380.4],
+     "heavy": [1268.0, 2536.0],
+     "trailer": [2219.0, 4438.0]
+    },
+    "T8|W": {
+     "name": "Pomaire",
+     "car": [634.0, 951.0],
+     "moto": [190.2, 380.4],
+     "heavy": [1268.0, 2536.0],
+     "trailer": [2219.0, 4438.0]
+    },
+    "T10|E": {
+     "name": "Puangue",
+     "car": [1229.0, 1843.5],
+     "moto": [368.7, 737.4],
+     "heavy": [2458.0, 4916.0],
+     "trailer": [4301.5, 8603.0]
+    },
+    "T10|W": {
+     "name": "Puangue",
+     "car": [1229.0, 1843.5],
+     "moto": [368.7, 737.4],
+     "heavy": [2458.0, 4916.0],
+     "trailer": [4301.5, 8603.0]
+    }
+   },
+   "no_tag_factor": 1.25,
+   "peaks": {
+    "E": [
+     {"on": "sunday", "from": "18:00", "to": "22:00", "season": ["12-20", "03-10"]},
+     {"on": "last", "from": "18:00", "to": "22:00"}
+    ],
+    "W": [
+     {"on": "friday", "from": "18:00", "to": "22:00", "season": ["12-20", "03-10"]},
+     {"on": "saturday", "from": "10:00", "to": "13:00", "season": ["12-20", "03-10"]},
+     {"on": "eve", "from": "18:00", "to": "22:00"},
+     {"on": "first", "from": "10:00", "to": "13:00"}
+    ]
+   }
+  },
+  "santiago-los-vilos": {
+   "name": "Ruta 5 Norte · Santiago–Los Vilos",
+   "source": "https://www.nuevaaconcagua.cl/wp-content/uploads/sites/13/2026/12/Grafica-Tarifario-Nueva-Aconcagua-2027.pdf",
+   "points": {
+    "lo-marcoleta": {
+     "name": "Lo Marcoleta",
+     "car": [190, 380],
+     "moto": [57, 114],
+     "heavy": [342, 684],
+     "trailer": [608, 1216]
+    },
+    "buenaventura": {
+     "name": "Buenaventura",
+     "car": [229, 458],
+     "moto": [68.7, 137.4],
+     "heavy": [412.2, 824.4],
+     "trailer": [732.8, 1465.6]
+    },
+    "la-montana": {
+     "name": "La Montaña",
+     "car": [416, 832],
+     "moto": [124.8, 249.6],
+     "heavy": [748.8, 1497.6],
+     "trailer": [1331.2, 2662.4]
+    },
+    "lo-pinto": {
+     "name": "Lo Pinto",
+     "car": [510, 1020],
+     "moto": [153, 306],
+     "heavy": [918, 1836],
+     "trailer": [1632, 3264]
+    },
+    "lampa": {
+     "name": "Lampa",
+     "car": [900],
+     "moto": [300],
+     "heavy": [1700],
+     "trailer": [3000]
+    },
+    "las-vegas": {
+     "name": "Las Vegas",
+     "car": [3100],
+     "moto": [900],
+     "heavy": [5500],
+     "trailer": [9800]
+    },
+    "pichidangui": {
+     "name": "Pichidangui",
+     "car": [3100],
+     "moto": [900],
+     "heavy": [5500],
+     "trailer": [9800]
+    },
+    "el-melon": {
+     "name": "Túnel El Melón",
+     "car": [3100],
+     "moto": [900],
+     "heavy": [5500],
+     "trailer": [9800]
+    }
+   },
+   "no_tag_factor": 1.25,
+   "slots": {
+    "lo-marcoleta": {
+     "monday": [
+      ["07:15", "10:00", "TBP"],
+      ["17:15", "20:00", "TBP"]
+     ],
+     "tuesday": [
+      ["07:15", "09:00", "TBP"],
+      ["17:45", "20:00", "TBP"]
+     ],
+     "wednesday": [
+      ["07:15", "09:00", "TBP"],
+      ["17:45", "20:00", "TBP"]
+     ],
+     "thursday": [
+      ["07:15", "09:00", "TBP"],
+      ["17:45", "20:00", "TBP"]
+     ],
+     "friday": [
+      ["07:15", "10:00", "TBP"],
+      ["16:45", "20:45", "TBP"]
+     ],
+     "saturday": [
+      ["09:15", "15:45", "TBP"]
+     ],
+     "holiday": [
+      ["09:15", "15:45", "TBP"]
+     ],
+     "sunday": [
+      ["17:15", "22:00", "TBP"]
+     ]
+    },
+    "buenaventura": {
+     "monday": [
+      ["07:15", "10:00", "TBP"],
+      ["17:15", "20:00", "TBP"]
+     ],
+     "tuesday": [
+      ["07:15", "09:00", "TBP"],
+      ["17:45", "20:00", "TBP"]
+     ],
+     "wednesday": [
+      ["07:15", "09:00", "TBP"],
+      ["17:45", "20:00", "TBP"]
+     ],
+     "thursday": [
+      ["07:15", "09:00", "TBP"],
+      ["17:45", "20:00", "TBP"]
+     ],
+     "friday": [
+      ["07:15", "10:00", "TBP"],
+      ["16:45", "20:45", "TBP"]
+     ],
+     "saturday": [
+      ["09:15", "15:45", "TBP"]
+     ],
+     "holiday": [
+      ["09:15", "15:45", "TBP"]
+     ],
+     "sunday": [
+      ["17:15", "22:00", "TBP"]
+     ]
+    },
+    "la-montana": {
+     "monday": [
+      ["07:15", "10:00", "TBP"],
+      ["17:15", "20:00", "TBP"]
+     ],
+     "tuesday": [
+      ["07:15", "09:00", "TBP"],
+      ["17:45", "20:00", "TBP"]
+     ],
+     "wednesday": [
+      ["07:15", "09:00", "TBP"],
+      ["17:45", "20:00", "TBP"]
+     ],
+     "thursday": [
+      ["07:15", "09:00", "TBP"],
+      ["17:45", "20:00", "TBP"]
+     ],
+     "friday": [
+      ["07:15", "10:00", "TBP"],
+      ["16:45", "20:45", "TBP"]
+     ],
+     "saturday": [
+      ["09:15", "15:45", "TBP"]
+     ],
+     "holiday": [
+      ["09:15", "15:45", "TBP"]
+     ],
+     "sunday": [
+      ["17:15", "22:00", "TBP"]
+     ]
+    },
+    "lo-pinto": {
+     "monday": [
+      ["07:15", "10:00", "TBP"],
+      ["17:15", "20:00", "TBP"]
+     ],
+     "tuesday": [
+      ["07:15", "09:00", "TBP"],
+      ["17:45", "20:00", "TBP"]
+     ],
+     "wednesday": [
+      ["07:15", "09:00", "TBP"],
+      ["17:45", "20:00", "TBP"]
+     ],
+     "thursday": [
+      ["07:15", "09:00", "TBP"],
+      ["17:45", "20:00", "TBP"]
+     ],
+     "friday": [
+      ["07:15", "10:00", "TBP"],
+      ["16:45", "20:45", "TBP"]
+     ],
+     "saturday": [
+      ["09:15", "15:45", "TBP"]
+     ],
+     "holiday": [
+      ["09:15", "15:45", "TBP"]
+     ],
+     "sunday": [
+      ["17:15", "22:00", "TBP"]
+     ]
+    }
+   }
+  },
+  "litoral-central": {
+   "name": "Red Vial Litoral Central",
+   "source": "https://www.litoralcentral.cl/wp-content/uploads/2026/12/LC_Aviso_Tarifas_2027.pdf",
+   "points": {
+    "las-cruces": {
+     "name": "Las Cruces",
+     "car": [900],
+     "moto": [250],
+     "heavy": [1750],
+     "trailer": [2650]
+    },
+    "f-90|E": {
+     "name": "Troncal F-90",
+     "car": [2050, 3050],
+     "moto": [600, 900],
+     "heavy": [4050, 8150],
+     "trailer": [6100, 12200]
+    },
+    "f-90|W": {
+     "name": "Troncal F-90",
+     "car": [2050, 3050],
+     "moto": [600, 900],
+     "heavy": [4050, 8150],
+     "trailer": [6100, 12200]
+    },
+    "f-94": {
+     "name": "Troncal F-94",
+     "car": [4300],
+     "moto": [1300],
+     "heavy": [8650],
+     "trailer": [12950]
+    },
+    "f-962-g": {
+     "name": "Troncal F-962-G",
+     "car": [1350],
+     "moto": [400],
+     "heavy": [2750],
+     "trailer": [4100]
+    }
+   },
+   "valid_from": "2027-01-10",
+   "peaks": {
+    "W": [
+     {"on": "friday", "from": "18:00", "to": "22:00", "season": ["12-20", "03-05"], "skipLong": true},
+     {"on": "saturday", "from": "11:00", "to": "14:00", "season": ["12-20", "03-05"], "skipLong": true},
+     {"on": "eve", "from": "18:00", "to": "22:00"},
+     {"on": "first", "from": "11:00", "to": "14:00"}
+    ],
+    "E": [
+     {"on": "sunday", "from": "17:00", "to": "21:00", "season": ["12-20", "03-05"], "skipLong": true},
+     {"on": "last", "from": "17:00", "to": "21:00"},
+     {"on": "sunday", "from": "17:00", "to": "19:00", "season": ["03-06", "12-19"], "skipLong": true}
+    ]
+   }
+  }
+ }
+}

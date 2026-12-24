@@ -1,0 +1,29 @@
+name: Tarifarios
+on:
+  schedule:
+    - cron: '0 12 * * 1' # lunes 9:00 en Chile (verano)
+  workflow_dispatch:
+permissions:
+  contents: read
+  issues: write
+jobs:
+  revisar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Comparar fuentes y avisar en un issue
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TITLE: Cambió un tarifario oficial
+        run: |
+          code=0
+          python3 tools/check_sources.py > report.md || code=$?
+          cat report.md
+          [ "$code" = 0 ] && exit 0
+          # Un error del script no es un aviso de tarifas: que falle la tarea
+          grep -q '^Cambiaron fuentes' report.md || exit "$code"
+          printf '\nDespués de cargar los cambios: `python3 tools/check_sources.py --update`\n' >> report.md
+          open=$(gh issue list --state open --search "\"$TITLE\" in:title" --json number --jq '.[0].number // empty')
+          if [ -n "$open" ]; then gh issue edit "$open" --body-file report.md
+          else gh issue create --title "$TITLE" --body-file report.md; fi

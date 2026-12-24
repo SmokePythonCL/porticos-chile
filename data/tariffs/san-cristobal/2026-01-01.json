@@ -1,0 +1,58 @@
+{
+ "concession": "san-cristobal",
+ "valid_from": "2026-01-01",
+ "valid_to": "2026-12-31",
+ "source": "https://www.tunelsancristobal.cl/Content/TSC/pdfs/TSC_Tarifas2026-2.pdf",
+ "no_tag_factor": 5.6,
+ "gantries": [
+  {
+   "code": "PC101",
+   "direction": "N-S",
+   "rates": {
+    "light": [565, 904, 1131],
+    "heavy": [1696, 2713, 3392],
+    "trailer": [2826, 4522, 5653]
+   },
+   "slots": {
+    "weekday": [
+     ["07:00", "07:30", "TBP"],
+     ["07:30", "10:00", "TS"],
+     ["10:00", "11:00", "TBP"],
+     ["15:30", "17:30", "TBP"],
+     ["17:30", "20:30", "TS"]
+    ],
+    "saturday": [
+     ["10:00", "14:00", "TBP"]
+    ],
+    "holiday": [
+     ["10:00", "14:00", "TBP"]
+    ]
+   }
+  },
+  {
+   "code": "PC102",
+   "direction": "S-N",
+   "rates": {
+    "light": [452, 678, null],
+    "heavy": [1357, 2035, null],
+    "trailer": [2261, 3392, null]
+   },
+   "slots": {
+    "weekday": [
+     ["07:00", "10:00", "TBP"],
+     ["17:30", "20:30", "TBP"]
+    ],
+    "saturday": [
+     ["10:00", "14:00", "TBP"]
+    ],
+    "sunday": [
+     ["17:00", "21:00", "TBP"]
+    ],
+    "holiday": [
+     ["10:00", "14:00", "TBP"]
+    ]
+   }
+  }
+ ],
+ "no_tag_round": 1
+}

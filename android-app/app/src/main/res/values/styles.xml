@@ -1,0 +1,9 @@
+<resources>
+    <style name="Theme.Porticos" parent="@android:style/Theme.Material.Light.NoActionBar" />
+
+    <!-- Deja ver la app de mapas detrás de la hoja -->
+    <style name="Theme.Porticos.Translucent" parent="Theme.Porticos">
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:windowIsTranslucent">true</item>
+    </style>
+</resources>

@@ -1,0 +1,1064 @@
+{
+ "valid_from": "2026-01-01",
+ "valid_to": "2026-12-31",
+ "concessions": {
+  "ruta-68": {
+   "name": "Ruta 68",
+   "source": "https://www.rutapass.cl/static/assets/files/tarifas-2026-ruta-68.pdf",
+   "points": {
+    "troncal": {
+     "name": "Troncal",
+     "car": [2700, 4000],
+     "moto": [800, 1200],
+     "heavy": [4800, 7200],
+     "trailer": [8600, 12900]
+    },
+    "lateral": {
+     "name": "Lateral / Troncal Sur",
+     "car": [1100],
+     "moto": [300],
+     "heavy": [1900],
+     "trailer": [3500]
+    }
+   },
+   "no_tag_factor": 1.25,
+   "peaks": {
+    "troncal": [
+     {"on": "friday", "from": "17:00", "to": "24:00"},
+     {"on": "saturday", "from": "00:00", "to": "24:00"},
+     {"on": "sunday", "from": "00:00", "to": "24:00"},
+     {"on": "eve", "from": "17:00", "to": "24:00"},
+     {"on": "long", "from": "00:00", "to": "24:00"}
+    ]
+   }
+  },
+  "santiago-talca": {
+   "name": "Ruta 5 Sur · Santiago–Talca",
+   "source": "https://rutamaipo.cl/tarifas/",
+   "points": {
+    "troncal": {
+     "name": "Troncal",
+     "car": [3800],
+     "moto": [1100],
+     "heavy": [6900],
+     "trailer": [12200],
+     "no_tag_factor": 1.25
+    },
+    "lateral": {
+     "name": "Lateral",
+     "car": [900],
+     "moto": [300],
+     "heavy": [1600],
+     "trailer": [2900]
+    },
+    "rio-maipo": {
+     "name": "Troncal Río Maipo",
+     "car": [621],
+     "moto": [186],
+     "heavy": [1117],
+     "trailer": [1986],
+     "no_tag_factor": 1.25
+    },
+    "gabriela": {
+     "name": "Gabriela",
+     "car": [621],
+     "moto": [186],
+     "heavy": [1117],
+     "trailer": [1986],
+     "no_tag_factor": 1.25
+    },
+    "tocornal": {
+     "name": "Tocornal",
+     "car": [207],
+     "moto": [62],
+     "heavy": [372],
+     "trailer": [662],
+     "no_tag_factor": 1.25
+    }
+   },
+   "no_tag_round": 1
+  },
+  "talca-chillan": {
+   "name": "Ruta 5 Sur · Talca–Chillán",
+   "source": "https://www.survias.cl/tarifas/",
+   "points": {
+    "troncal": {
+     "name": "Troncal",
+     "car": [3300],
+     "moto": [1000],
+     "heavy": [5900],
+     "trailer": [10400],
+     "no_tag_factor": 1.25
+    },
+    "lateral": {
+     "name": "Lateral",
+     "car": [800],
+     "moto": [200],
+     "heavy": [1500],
+     "trailer": [2600]
+    }
+   },
+   "no_tag_round": 100
+  },
+  "chillan-collipulli": {
+   "name": "Ruta 5 Sur · Chillán–Collipulli",
+   "source": "https://concesiones.mop.gob.cl/uploads/sites/4/2026/01/CHILLAN-COLLIPULLI.pdf",
+   "points": {
+    "troncal": {
+     "name": "Troncal",
+     "car": [3400],
+     "moto": [1000],
+     "heavy": [6100],
+     "trailer": [10800]
+    },
+    "lateral": {
+     "name": "Lateral",
+     "car": [800],
+     "moto": [300],
+     "heavy": [1500],
+     "trailer": [2700]
+    }
+   }
+  },
+  "collipulli-temuco": {
+   "name": "Ruta 5 Sur · Collipulli–Temuco",
+   "source": "https://concesiones.mop.gob.cl/uploads/sites/4/2026/01/COLLIPULLI-TEMUCO.pdf",
+   "points": {
+    "troncal": {
+     "name": "Troncal",
+     "car": [3600],
+     "moto": [1000],
+     "heavy": [6400],
+     "trailer": [11400]
+    },
+    "lateral": {
+     "name": "Lateral",
+     "car": [900],
+     "moto": [300],
+     "heavy": [1600],
+     "trailer": [2800]
+    }
+   }
+  },
+  "temuco-rio-bueno": {
+   "name": "Ruta 5 Sur · Temuco–Río Bueno",
+   "source": "https://concesiones.mop.gob.cl/uploads/sites/4/2026/01/TEMUCO-RIO-BUENO.pdf",
+   "points": {
+    "troncal": {
+     "name": "Troncal",
+     "car": [3600],
+     "moto": [1100],
+     "heavy": [6500],
+     "trailer": [11600]
+    },
+    "lateral": {
+     "name": "Lateral",
+     "car": [900],
+     "moto": [300],
+     "heavy": [1600],
+     "trailer": [2900]
+    }
+   }
+  },
+  "rio-bueno-pto-montt": {
+   "name": "Ruta 5 Sur · Río Bueno–Puerto Montt",
+   "source": "https://concesiones.mop.gob.cl/uploads/sites/4/2026/01/RIO-BUENO-PTO-MONTT.pdf",
+   "points": {
+    "troncal": {
+     "name": "Troncal",
+     "car": [3600],
+     "moto": [1100],
+     "heavy": [6500],
+     "trailer": [11600]
+    },
+    "lateral": {
+     "name": "Lateral",
+     "car": [900],
+     "moto": [300],
+     "heavy": [1600],
+     "trailer": [2900]
+    },
+    "bypass": {
+     "name": "Troncal By Pass Puerto Montt",
+     "car": [1100],
+     "moto": [300],
+     "heavy": [2000],
+     "trailer": [3500]
+    }
+   }
+  },
+  "pto-montt-pargua": {
+   "name": "Puerto Montt–Pargua",
+   "source": "https://concesiones.mop.gob.cl/uploads/sites/4/2026/01/PTO-MONTT-PARGUA.pdf",
+   "points": {
+    "troncal": {
+     "name": "Troncal",
+     "car": [3100],
+     "moto": [900],
+     "heavy": [9400],
+     "trailer": [12550]
+    },
+    "trapen": {
+     "name": "Trapén",
+     "car": [850],
+     "moto": [250],
+     "heavy": [2650],
+     "trailer": [3550]
+    }
+   }
+  },
+  "santiago-los-vilos": {
+   "name": "Ruta 5 Norte · Santiago–Los Vilos",
+   "source": "https://www.nuevaaconcagua.cl/wp-content/uploads/sites/13/2026/01/Tarifas-Nueva-Aconcagua.pdf",
+   "points": {
+    "lo-marcoleta": {
+     "name": "Lo Marcoleta",
+     "car": [181, 362],
+     "moto": [54.3, 108.6],
+     "heavy": [325.8, 651.6],
+     "trailer": [579.2, 1158.4]
+    },
+    "buenaventura": {
+     "name": "Buenaventura",
+     "car": [218, 436],
+     "moto": [65.4, 130.8],
+     "heavy": [392.4, 784.8],
+     "trailer": [697.6, 1395.2]
+    },
+    "la-montana": {
+     "name": "La Montaña",
+     "car": [397, 794],
+     "moto": [119.1, 238.2],
+     "heavy": [714.6, 1429.2],
+     "trailer": [1270.4, 2540.8]
+    },
+    "lo-pinto": {
+     "name": "Lo Pinto",
+     "car": [486, 972],
+     "moto": [145.8, 291.6],
+     "heavy": [874.8, 1749.6],
+     "trailer": [1555.2, 3110.4]
+    },
+    "lampa": {
+     "name": "Lampa",
+     "car": [900],
+     "moto": [300],
+     "heavy": [1600],
+     "trailer": [2900]
+    },
+    "las-vegas": {
+     "name": "Las Vegas",
+     "car": [2900],
+     "moto": [900],
+     "heavy": [5300],
+     "trailer": [9400]
+    },
+    "pichidangui": {
+     "name": "Pichidangui",
+     "car": [2900],
+     "moto": [900],
+     "heavy": [5300],
+     "trailer": [9400]
+    },
+    "el-melon": {
+     "name": "Túnel El Melón",
+     "car": [2900],
+     "moto": [900],
+     "heavy": [5300],
+     "trailer": [9400]
+    }
+   },
+   "no_tag_factor": 1.25,
+   "slots": {
+    "lo-marcoleta": {
+     "monday": [
+      ["07:15", "10:00", "TBP"],
+      ["17:15", "20:00", "TBP"]
+     ],
+     "tuesday": [
+      ["07:15", "09:00", "TBP"],
+      ["17:45", "20:00", "TBP"]
+     ],
+     "wednesday": [
+      ["07:15", "09:00", "TBP"],
+      ["17:45", "20:00", "TBP"]
+     ],
+     "thursday": [
+      ["07:15", "09:00", "TBP"],
+      ["17:45", "20:00", "TBP"]
+     ],
+     "friday": [
+      ["07:15", "10:00", "TBP"],
+      ["16:45", "20:45", "TBP"]
+     ],
+     "saturday": [
+      ["09:15", "15:45", "TBP"]
+     ],
+     "holiday": [
+      ["09:15", "15:45", "TBP"]
+     ],
+     "sunday": [
+      ["17:15", "22:00", "TBP"]
+     ]
+    },
+    "buenaventura": {
+     "monday": [
+      ["07:15", "10:00", "TBP"],
+      ["17:15", "20:00", "TBP"]
+     ],
+     "tuesday": [
+      ["07:15", "09:00", "TBP"],
+      ["17:45", "20:00", "TBP"]
+     ],
+     "wednesday": [
+      ["07:15", "09:00", "TBP"],
+      ["17:45", "20:00", "TBP"]
+     ],
+     "thursday": [
+      ["07:15", "09:00", "TBP"],
+      ["17:45", "20:00", "TBP"]
+     ],
+     "friday": [
+      ["07:15", "10:00", "TBP"],
+      ["16:45", "20:45", "TBP"]
+     ],
+     "saturday": [
+      ["09:15", "15:45", "TBP"]
+     ],
+     "holiday": [
+      ["09:15", "15:45", "TBP"]
+     ],
+     "sunday": [
+      ["17:15", "22:00", "TBP"]
+     ]
+    },
+    "la-montana": {
+     "monday": [
+      ["07:15", "10:00", "TBP"],
+      ["17:15", "20:00", "TBP"]
+     ],
+     "tuesday": [
+      ["07:15", "09:00", "TBP"],
+      ["17:45", "20:00", "TBP"]
+     ],
+     "wednesday": [
+      ["07:15", "09:00", "TBP"],
+      ["17:45", "20:00", "TBP"]
+     ],
+     "thursday": [
+      ["07:15", "09:00", "TBP"],
+      ["17:45", "20:00", "TBP"]
+     ],
+     "friday": [
+      ["07:15", "10:00", "TBP"],
+      ["16:45", "20:45", "TBP"]
+     ],
+     "saturday": [
+      ["09:15", "15:45", "TBP"]
+     ],
+     "holiday": [
+      ["09:15", "15:45", "TBP"]
+     ],
+     "sunday": [
+      ["17:15", "22:00", "TBP"]
+     ]
+    },
+    "lo-pinto": {
+     "monday": [
+      ["07:15", "10:00", "TBP"],
+      ["17:15", "20:00", "TBP"]
+     ],
+     "tuesday": [
+      ["07:15", "09:00", "TBP"],
+      ["17:45", "20:00", "TBP"]
+     ],
+     "wednesday": [
+      ["07:15", "09:00", "TBP"],
+      ["17:45", "20:00", "TBP"]
+     ],
+     "thursday": [
+      ["07:15", "09:00", "TBP"],
+      ["17:45", "20:00", "TBP"]
+     ],
+     "friday": [
+      ["07:15", "10:00", "TBP"],
+      ["16:45", "20:45", "TBP"]
+     ],
+     "saturday": [
+      ["09:15", "15:45", "TBP"]
+     ],
+     "holiday": [
+      ["09:15", "15:45", "TBP"]
+     ],
+     "sunday": [
+      ["17:15", "22:00", "TBP"]
+     ]
+    }
+   }
+  },
+  "los-vilos-la-serena": {
+   "name": "Ruta 5 Norte · Los Vilos–La Serena",
+   "source": "https://concesiones.mop.gob.cl/uploads/sites/4/2026/01/LOS-VILOS-LA-SERENA.pdf",
+   "points": {
+    "troncal": {
+     "name": "Troncal",
+     "car": [4250],
+     "moto": [1250],
+     "heavy": [7600],
+     "trailer": [13550]
+    },
+    "lateral": {
+     "name": "Lateral",
+     "car": [1100],
+     "moto": [350],
+     "heavy": [2000],
+     "trailer": [3500]
+    }
+   }
+  },
+  "la-serena-vallenar": {
+   "name": "Ruta 5 Norte · La Serena–Vallenar",
+   "source": "https://concesiones.mop.gob.cl/uploads/sites/4/2026/01/LA-SERENA-VALLENAR.pdf",
+   "points": {
+    "cachiyuyo": {
+     "name": "Cachiyuyo",
+     "car": [3150],
+     "moto": [950],
+     "heavy": [9400],
+     "trailer": [12500]
+    },
+    "punta-colorada": {
+     "name": "Punta Colorada",
+     "car": [3150],
+     "moto": [950],
+     "heavy": [9400],
+     "trailer": [12500]
+    }
+   }
+  },
+  "vallenar-caldera": {
+   "name": "Ruta 5 Norte · Vallenar–Caldera",
+   "source": "https://concesiones.mop.gob.cl/uploads/sites/4/2026/03/VALLENAR-CALDERA.pdf",
+   "points": {
+    "puerto-viejo": {
+     "name": "Puerto Viejo",
+     "car": [1750],
+     "moto": [500],
+     "heavy": [5200],
+     "trailer": [6900]
+    },
+    "totoral": {
+     "name": "Totoral",
+     "car": [2900],
+     "moto": [850],
+     "heavy": [8650],
+     "trailer": [11550]
+    }
+   }
+  },
+  "antofagasta": {
+   "name": "Autopistas de Antofagasta",
+   "source": "https://concesiones.mop.gob.cl/uploads/sites/4/2026/01/ANTOFAGASTA.pdf",
+   "points": {
+    "ruta-1": {
+     "name": "Troncal Ruta 1",
+     "car": [1700],
+     "moto": [800],
+     "heavy": [8900],
+     "trailer": [13900]
+    },
+    "aeropuerto": {
+     "name": "Acceso Aeropuerto",
+     "car": [1150],
+     "moto": [550],
+     "heavy": [5900],
+     "trailer": [9250]
+    },
+    "ruta-5": {
+     "name": "Troncal Ruta 5",
+     "car": [2850],
+     "moto": [1350],
+     "heavy": [14800],
+     "trailer": [23150]
+    }
+   }
+  },
+  "iquique": {
+   "name": "Acceso Iquique",
+   "source": "https://concesiones.mop.gob.cl/uploads/sites/4/2026/01/ACCESO-IQUIQUE.pdf",
+   "points": {
+    "ruta-1": {
+     "name": "Troncal Ruta 1",
+     "car": [1550],
+     "moto": [450],
+     "heavy": [4700],
+     "trailer": [7850]
+    },
+    "ruta-16": {
+     "name": "Troncal Ruta 16",
+     "car": [2350],
+     "moto": [700],
+     "heavy": [7050],
+     "trailer": [11800]
+    }
+   }
+  },
+  "rutas-del-loa": {
+   "name": "Rutas del Loa",
+   "source": "https://concesiones.mop.gob.cl/uploads/sites/4/2026/01/RUTAS-DEL-LOA.pdf",
+   "points": {
+    "cerritos-bayos": {
+     "name": "Cerritos Bayos",
+     "car": [3350],
+     "moto": [1700],
+     "heavy": [18000],
+     "trailer": [28150]
+    }
+   }
+  },
+  "ruta-43": {
+   "name": "Ruta 43 · La Serena–Ovalle",
+   "source": "https://concesiones.mop.gob.cl/uploads/sites/4/2026/01/RUTA-43.pdf",
+   "points": {
+    "troncal": {
+     "name": "Troncal",
+     "car": [3700],
+     "moto": [1100],
+     "heavy": [6650],
+     "trailer": [11850]
+    }
+   }
+  },
+  "ruta-60": {
+   "name": "Ruta 60 CH",
+   "source": "https://www.autopistalosandes.cl/wp-content/uploads/sites/10/2026/12/TARIFARIO-WEB-CAMBIO-DIC-2026-VF.pdf",
+   "points": {
+    "quillota|E": {
+     "name": "Troncal Quillota",
+     "car": [5350, 8050],
+     "moto": [1600, 2400],
+     "heavy": [9650, 14500],
+     "trailer": [17200, 25800]
+    },
+    "quillota|W": {
+     "name": "Troncal Quillota",
+     "car": [5350, 8050],
+     "moto": [1600, 2400],
+     "heavy": [9650, 14500],
+     "trailer": [17200, 25800]
+    },
+    "panquehue|E": {
+     "name": "Panquehue",
+     "car": [2300, 3450],
+     "moto": [700, 1050],
+     "heavy": [4150, 6250],
+     "trailer": [7400, 11050]
+    },
+    "panquehue|W": {
+     "name": "Panquehue",
+     "car": [2300, 3450],
+     "moto": [700, 1050],
+     "heavy": [4150, 6250],
+     "trailer": [7400, 11050]
+    },
+    "monasterio|E": {
+     "name": "Monasterio",
+     "car": [1300, 1900],
+     "moto": [400, 550],
+     "heavy": [2300, 3450],
+     "trailer": [4100, 6150]
+    },
+    "monasterio|W": {
+     "name": "Monasterio",
+     "car": [1300, 1900],
+     "moto": [400, 550],
+     "heavy": [2300, 3450],
+     "trailer": [4100, 6150]
+    },
+    "la-palma|E": {
+     "name": "La Palma",
+     "car": [2050, 3100],
+     "moto": [600, 900],
+     "heavy": [3700, 5550],
+     "trailer": [6550, 9850]
+    },
+    "la-palma|W": {
+     "name": "La Palma",
+     "car": [2050, 3100],
+     "moto": [600, 900],
+     "heavy": [3700, 5550],
+     "trailer": [6550, 9850]
+    },
+    "san-isidro|E": {
+     "name": "San Isidro",
+     "car": [2050, 3100],
+     "moto": [600, 900],
+     "heavy": [3700, 5550],
+     "trailer": [6550, 9850]
+    },
+    "san-isidro|W": {
+     "name": "San Isidro",
+     "car": [2050, 3100],
+     "moto": [600, 900],
+     "heavy": [3700, 5550],
+     "trailer": [6550, 9850]
+    },
+    "los-laureles|E": {
+     "name": "Los Laureles",
+     "car": [2050, 3100],
+     "moto": [600, 900],
+     "heavy": [3700, 5550],
+     "trailer": [6550, 9850]
+    },
+    "los-laureles|W": {
+     "name": "Los Laureles",
+     "car": [2050, 3100],
+     "moto": [600, 900],
+     "heavy": [3700, 5550],
+     "trailer": [6550, 9850]
+    },
+    "quillota-poniente": {
+     "name": "Quillota Poniente",
+     "car": [3050, 4600],
+     "moto": [900, 1400],
+     "heavy": [5500, 8300],
+     "trailer": [9800, 14750]
+    }
+   },
+   "valid_from": "2026-01-10",
+   "valid_to": "2027-01-09",
+   "peaks": {
+    "W": [
+     {"on": "friday", "from": "18:00", "to": "22:00", "season": ["12-20", "03-05"], "skipLong": true},
+     {"on": "saturday", "from": "11:00", "to": "14:00", "season": ["12-20", "03-05"], "skipLong": true},
+     {"on": "eve", "from": "18:00", "to": "22:00"},
+     {"on": "first", "from": "11:00", "to": "14:00"}
+    ],
+    "E": [
+     {"on": "sunday", "from": "17:00", "to": "21:00", "season": ["12-20", "03-05"], "skipLong": true},
+     {"on": "last", "from": "17:00", "to": "21:00"},
+     {"on": "sunday", "from": "17:00", "to": "19:00", "season": ["03-06", "12-19"], "skipLong": true}
+    ]
+   }
+  },
+  "nogales-puchuncavi": {
+   "name": "Nogales–Puchuncaví",
+   "source": "https://concesiones.mop.gob.cl/uploads/sites/4/2026/01/NOGALES-PUCHUNCAVI.pdf",
+   "points": {
+    "nogales": {
+     "name": "Troncal Nogales",
+     "car": [1950, 3900],
+     "moto": [800, 1550],
+     "heavy": [4300, 12900],
+     "trailer": [7450, 18600]
+    },
+    "puchuncavi": {
+     "name": "Bypass Puchuncaví",
+     "car": [500, 1000],
+     "moto": [200, 400],
+     "heavy": [1100, 3350],
+     "trailer": [1950, 4850]
+    }
+   },
+   "peak_hours_unknown": true
+  },
+  "litoral-central": {
+   "name": "Red Vial Litoral Central",
+   "source": "https://www.litoralcentral.cl/wp-content/uploads/2025/12/LC_tarifas_2026.pdf",
+   "points": {
+    "las-cruces": {
+     "name": "Las Cruces",
+     "car": [850],
+     "moto": [250],
+     "heavy": [1700],
+     "trailer": [2550]
+    },
+    "f-90|E": {
+     "name": "Troncal F-90",
+     "car": [1950, 2900],
+     "moto": [600, 850],
+     "heavy": [3850, 7750],
+     "trailer": [5800, 11600]
+    },
+    "f-90|W": {
+     "name": "Troncal F-90",
+     "car": [1950, 2900],
+     "moto": [600, 850],
+     "heavy": [3850, 7750],
+     "trailer": [5800, 11600]
+    },
+    "f-94": {
+     "name": "Troncal F-94",
+     "car": [4100],
+     "moto": [1250],
+     "heavy": [8250],
+     "trailer": [12350]
+    },
+    "f-962-g": {
+     "name": "Troncal F-962-G",
+     "car": [1300],
+     "moto": [400],
+     "heavy": [2600],
+     "trailer": [3900]
+    }
+   },
+   "valid_from": "2026-01-10",
+   "valid_to": "2027-01-09",
+   "peaks": {
+    "W": [
+     {"on": "friday", "from": "18:00", "to": "22:00", "season": ["12-20", "03-05"], "skipLong": true},
+     {"on": "saturday", "from": "11:00", "to": "14:00", "season": ["12-20", "03-05"], "skipLong": true},
+     {"on": "eve", "from": "18:00", "to": "22:00"},
+     {"on": "first", "from": "11:00", "to": "14:00"}
+    ],
+    "E": [
+     {"on": "sunday", "from": "17:00", "to": "21:00", "season": ["12-20", "03-05"], "skipLong": true},
+     {"on": "last", "from": "17:00", "to": "21:00"},
+     {"on": "sunday", "from": "17:00", "to": "19:00", "season": ["03-06", "12-19"], "skipLong": true}
+    ]
+   }
+  },
+  "los-libertadores": {
+   "name": "Autopista Los Libertadores",
+   "source": "https://www.autopistaloslibertadores.cl/wp-content/uploads/sites/11/2026/01/LIBERTADORES_LUN_25x16-cm_ajuste2-2026.pdf",
+   "points": {
+    "chacabuco": {
+     "name": "Chacabuco",
+     "car": [3300],
+     "moto": [1000],
+     "heavy": [6000],
+     "trailer": [10600],
+     "no_tag_factor": 1.0
+    },
+    "las-canteras": {
+     "name": "Las Canteras",
+     "car": [1400],
+     "moto": [400],
+     "heavy": [2500],
+     "trailer": [4500],
+     "no_tag_factor": 2.0
+    },
+    "san-jose": {
+     "name": "San José",
+     "car": [1400],
+     "moto": [400],
+     "heavy": [2500],
+     "trailer": [4500],
+     "no_tag_factor": 1.0
+    },
+    "lateral": {
+     "name": "San Luis / Chicureo",
+     "car": [1200],
+     "moto": [400],
+     "heavy": [2100],
+     "trailer": [3800],
+     "no_tag_factor": 1.0
+    }
+   },
+   "valid_from": "2026-02-01",
+   "valid_to": "2027-01-31"
+  },
+  "variante-melipilla": {
+   "name": "Variante Melipilla",
+   "source": "https://concesiones.mop.gob.cl/uploads/sites/4/2026/01/VARIANTE-MELIPILLA.pdf",
+   "points": {
+    "troncal": {
+     "name": "Troncal",
+     "car": [3900],
+     "moto": [1150],
+     "heavy": [7000],
+     "trailer": [12450]
+    }
+   }
+  },
+  "ruta-66": {
+   "name": "Ruta 66 · Camino de la Fruta",
+   "source": "https://www.rutapass.cl/tarifas",
+   "points": {
+    "las-aranas": {
+     "name": "Las Arañas",
+     "car": [2050],
+     "moto": [600],
+     "heavy": [6150],
+     "trailer": [10200]
+    },
+    "san-pedro": {
+     "name": "San Pedro",
+     "car": [1100],
+     "moto": [350],
+     "heavy": [3300],
+     "trailer": [5500]
+    }
+   },
+   "no_tag_factor": 1.25,
+   "no_tag_round": 50
+  },
+  "concepcion-cabrero": {
+   "name": "Concepción–Cabrero",
+   "source": "https://concesiones.mop.gob.cl/uploads/sites/4/2026/01/CONCE-CABRERO.pdf",
+   "points": {
+    "huinanco": {
+     "name": "Huinanco",
+     "car": [3900],
+     "moto": [1150],
+     "heavy": [11650],
+     "trailer": [19400]
+    },
+    "puentes-negros": {
+     "name": "Puentes Negros",
+     "car": [550],
+     "moto": [150],
+     "heavy": [1600],
+     "trailer": [2700]
+    }
+   }
+  },
+  "itata": {
+   "name": "Autopista del Itata",
+   "source": "https://www.rutapass.cl/static/assets/files/tarifas-bosques-del-itata.pdf",
+   "points": {
+    "agua-amarilla": {
+     "name": "Agua Amarilla",
+     "car": [4400],
+     "moto": [2200],
+     "heavy": [9700],
+     "trailer": [19800]
+    },
+    "rafael": {
+     "name": "Rafael",
+     "car": [1700],
+     "moto": [800],
+     "heavy": [3700],
+     "trailer": [7600]
+    },
+    "nueva-aldea": {
+     "name": "Nueva Aldea",
+     "car": [1000],
+     "moto": [500],
+     "heavy": [2200],
+     "trailer": [4600]
+    }
+   }
+  },
+  "interportuaria": {
+   "name": "Ruta Interportuaria",
+   "source": "https://concesiones.mop.gob.cl/uploads/sites/4/2026/01/INTERPORTUARIA.pdf",
+   "points": {
+    "troncal": {
+     "name": "Talcahuano / Penco",
+     "car": [1750, 2500],
+     "moto": [550, 750],
+     "heavy": [3200, 4550],
+     "trailer": [5650, 8050]
+    }
+   },
+   "peak_hours_unknown": true
+  },
+  "nahuelbuta": {
+   "name": "Ruta Nahuelbuta",
+   "source": "https://concesiones.mop.gob.cl/uploads/sites/4/2026/01/NAHUELBUTA.pdf",
+   "points": {
+    "renaico": {
+     "name": "Renaico",
+     "car": [2250],
+     "moto": [700],
+     "heavy": [6800],
+     "trailer": [11350]
+    },
+    "coihue": {
+     "name": "Coihue",
+     "car": [1300],
+     "moto": [400],
+     "heavy": [3900],
+     "trailer": [6500]
+    },
+    "santa-fe": {
+     "name": "Santa Fe",
+     "car": [0],
+     "moto": [0],
+     "heavy": [2450],
+     "trailer": [4050]
+    }
+   }
+  },
+  "ruta-160": {
+   "name": "Ruta 160",
+   "source": "https://concesiones.mop.gob.cl/uploads/sites/4/2026/01/RUTA-160.pdf",
+   "points": {
+    "chivilingo": {
+     "name": "Chivilingo",
+     "car": [2750],
+     "moto": [800],
+     "heavy": [9400],
+     "trailer": [15700]
+    },
+    "pilpilco": {
+     "name": "Pilpilco",
+     "car": [600],
+     "moto": [600],
+     "heavy": [7850],
+     "trailer": [13100]
+    }
+   }
+  },
+  "puente-industrial": {
+   "name": "Puente Industrial",
+   "source": "https://concesiones.mop.gob.cl/uploads/sites/4/2026/01/PUENTE-INDUSTRIAL-1.pdf",
+   "points": {
+    "puente": {
+     "name": "Puente Industrial",
+     "car": [772],
+     "moto": [232],
+     "heavy": [2316],
+     "trailer": [3860]
+    }
+   },
+   "no_tag_factor": 1.2
+  },
+  "amb": {
+   "name": "Acceso Vial AMB",
+   "source": "https://concesiones.mop.gob.cl/uploads/sites/4/2026/01/ACCESO-VIAL.pdf",
+   "points": {
+    "portico": {
+     "name": "Pórtico",
+     "car": [889],
+     "moto": [889],
+     "heavy": [1778],
+     "trailer": [2667]
+    }
+   }
+  },
+  "ruta-78": {
+   "name": "Ruta 78 · Autopista del Sol",
+   "source": "https://www.autopistaruta78.cl/tarifas",
+   "note": "\"Primer día feriado\" del fin de semana largo se interpreta como el primer día del conjunto.",
+   "points": {
+    "T1|E": {
+     "name": "Américo Vespucio",
+     "car": [718, 1077],
+     "moto": [215.4, 430.8],
+     "heavy": [1436, 2872],
+     "trailer": [2513, 5026]
+    },
+    "T1|W": {
+     "name": "Américo Vespucio",
+     "car": [718, 1077],
+     "moto": [215.4, 430.8],
+     "heavy": [1436, 2872],
+     "trailer": [2513, 5026]
+    },
+    "T2|E": {
+     "name": "Rinconada",
+     "car": [330, 495],
+     "moto": [99, 198],
+     "heavy": [660, 1320],
+     "trailer": [1155, 2310]
+    },
+    "T2|W": {
+     "name": "Rinconada",
+     "car": [330, 495],
+     "moto": [99, 198],
+     "heavy": [660, 1320],
+     "trailer": [1155, 2310]
+    },
+    "T3|E": {
+     "name": "Padre Hurtado",
+     "car": [225, 337.5],
+     "moto": [67.5, 135],
+     "heavy": [450, 900],
+     "trailer": [787.5, 1575]
+    },
+    "T3|W": {
+     "name": "Padre Hurtado",
+     "car": [225, 337.5],
+     "moto": [67.5, 135],
+     "heavy": [450, 900],
+     "trailer": [787.5, 1575]
+    },
+    "T4|E": {
+     "name": "Malloco",
+     "car": [225, 337.5],
+     "moto": [67.5, 135],
+     "heavy": [450, 900],
+     "trailer": [787.5, 1575]
+    },
+    "T4|W": {
+     "name": "Malloco",
+     "car": [225, 337.5],
+     "moto": [67.5, 135],
+     "heavy": [450, 900],
+     "trailer": [787.5, 1575]
+    },
+    "T6|E": {
+     "name": "Talagante",
+     "car": [375, 562.5],
+     "moto": [112.5, 225],
+     "heavy": [750, 1500],
+     "trailer": [1312.5, 2625]
+    },
+    "T6|W": {
+     "name": "Talagante",
+     "car": [375, 562.5],
+     "moto": [112.5, 225],
+     "heavy": [750, 1500],
+     "trailer": [1312.5, 2625]
+    },
+    "T7|E": {
+     "name": "El Paico",
+     "car": [375, 562.5],
+     "moto": [112.5, 225],
+     "heavy": [750, 1500],
+     "trailer": [1312.5, 2625]
+    },
+    "T7|W": {
+     "name": "El Paico",
+     "car": [375, 562.5],
+     "moto": [112.5, 225],
+     "heavy": [750, 1500],
+     "trailer": [1312.5, 2625]
+    },
+    "T8|E": {
+     "name": "Pomaire",
+     "car": [599, 898.5],
+     "moto": [179.7, 359.4],
+     "heavy": [1198, 2396],
+     "trailer": [2096.5, 4193]
+    },
+    "T8|W": {
+     "name": "Pomaire",
+     "car": [599, 898.5],
+     "moto": [179.7, 359.4],
+     "heavy": [1198, 2396],
+     "trailer": [2096.5, 4193]
+    },
+    "T10|E": {
+     "name": "Puangue",
+     "car": [1161, 1741.5],
+     "moto": [348.3, 696.6],
+     "heavy": [2322, 4644],
+     "trailer": [4063.5, 8127]
+    },
+    "T10|W": {
+     "name": "Puangue",
+     "car": [1161, 1741.5],
+     "moto": [348.3, 696.6],
+     "heavy": [2322, 4644],
+     "trailer": [4063.5, 8127]
+    }
+   },
+   "no_tag_factor": 1.25,
+   "peaks": {
+    "E": [
+     {"on": "sunday", "from": "18:00", "to": "22:00", "season": ["12-20", "03-10"]},
+     {"on": "last", "from": "18:00", "to": "22:00"}
+    ],
+    "W": [
+     {"on": "friday", "from": "18:00", "to": "22:00", "season": ["12-20", "03-10"]},
+     {"on": "saturday", "from": "10:00", "to": "13:00", "season": ["12-20", "03-10"]},
+     {"on": "eve", "from": "18:00", "to": "22:00"},
+     {"on": "first", "from": "10:00", "to": "13:00"}
+    ]
+   }
+  }
+ }
+}

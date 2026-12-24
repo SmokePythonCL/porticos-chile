@@ -1,0 +1,536 @@
+{
+ "concession": "autopista-central",
+ "valid_from": "2026-01-01",
+ "valid_to": "2026-12-31",
+ "source": "https://concesiones.mop.gob.cl/uploads/sites/4/2026/03/AUTOPISTA-CENTRAL.pdf",
+ "no_tag_factor": null,
+ "gantries": [
+  {
+   "code": "PA2",
+   "direction": "S-N",
+   "rates": {
+    "light": [868.37, null, null],
+    "heavy": [1736.74, null, null],
+    "trailer": [2605.11, null, null]
+   },
+   "slots": {}
+  },
+  {
+   "code": "PA3",
+   "direction": "S-N",
+   "rates": {
+    "light": [585.09, 1170.18, 1755.28],
+    "heavy": [1170.18, 2340.37, 3510.56],
+    "trailer": [1755.27, 3510.56, 5265.84]
+   },
+   "slots": {
+    "weekday": [
+     ["06:30", "07:00", "TBP"],
+     ["07:00", "07:30", "TS"],
+     ["07:30", "08:00", "TBP"]
+    ],
+    "sunday": [
+     ["18:00", "20:00", "TBP"]
+    ]
+   }
+  },
+  {
+   "code": "PA5",
+   "direction": "S-N",
+   "rates": {
+    "light": [334.63, 669.27, 1003.9],
+    "heavy": [669.27, 1338.54, 2007.81],
+    "trailer": [1003.9, 2007.82, 3011.72]
+   },
+   "slots": {
+    "weekday": [
+     ["06:30", "07:00", "TBP"],
+     ["07:00", "08:00", "TS"],
+     ["08:00", "09:30", "TBP"]
+    ],
+    "sunday": [
+     ["18:00", "20:00", "TBP"]
+    ]
+   }
+  },
+  {
+   "code": "PA7",
+   "direction": "S-N",
+   "rates": {
+    "light": [452.06, 904.14, null],
+    "heavy": [904.13, 1808.28, null],
+    "trailer": [1356.2, 2712.42, null]
+   },
+   "slots": {
+    "weekday": [
+     ["07:30", "09:30", "TBP"]
+    ],
+    "sunday": [
+     ["18:30", "20:30", "TBP"]
+    ]
+   }
+  },
+  {
+   "code": "PA30",
+   "direction": "S-N",
+   "rates": {
+    "light": [392.83, 785.66, null],
+    "heavy": [785.66, 1571.33, null],
+    "trailer": [1178.49, 2357.0, null]
+   },
+   "slots": {
+    "weekday": [
+     ["07:30", "09:30", "TBP"]
+    ],
+    "saturday": [
+     ["07:30", "09:30", "TBP"]
+    ],
+    "holiday": [
+     ["07:30", "09:30", "TBP"]
+    ],
+    "sunday": [
+     ["18:30", "20:30", "TBP"]
+    ]
+   }
+  },
+  {
+   "code": "PA10",
+   "direction": "S-N",
+   "rates": {
+    "light": [285.79, 571.58, null],
+    "heavy": [571.58, 1143.16, null],
+    "trailer": [857.37, 1714.75, null]
+   },
+   "slots": {
+    "weekday": [
+     ["07:30", "09:30", "TBP"]
+    ],
+    "saturday": [
+     ["07:30", "09:30", "TBP"]
+    ],
+    "holiday": [
+     ["07:30", "09:30", "TBP"]
+    ],
+    "sunday": [
+     ["18:30", "20:30", "TBP"]
+    ]
+   }
+  },
+  {
+   "code": "PA31",
+   "direction": "S-N",
+   "rates": {
+    "light": [368.93, 737.86, 1106.79],
+    "heavy": [737.86, 1475.72, 2213.58],
+    "trailer": [1106.79, 2213.59, 3320.38]
+   },
+   "slots": {
+    "weekday": [
+     ["06:30", "08:30", "TBP"],
+     ["08:30", "09:00", "TS"],
+     ["09:00", "14:00", "TBP"],
+     ["17:00", "19:00", "TBP"]
+    ],
+    "saturday": [
+     ["10:00", "13:00", "TBP"]
+    ],
+    "holiday": [
+     ["10:00", "13:00", "TBP"]
+    ],
+    "sunday": [
+     ["18:30", "20:30", "TBP"]
+    ]
+   }
+  },
+  {
+   "code": "PA13",
+   "direction": "S-N",
+   "rates": {
+    "light": [181.86, 363.73, 545.6],
+    "heavy": [363.73, 727.47, 1091.2],
+    "trailer": [545.6, 1091.2, 1636.8]
+   },
+   "slots": {
+    "weekday": [
+     ["06:30", "08:30", "TBP"],
+     ["08:30", "09:00", "TS"],
+     ["09:00", "14:00", "TBP"],
+     ["17:00", "19:00", "TBP"]
+    ],
+    "saturday": [
+     ["10:00", "13:00", "TBP"]
+    ],
+    "holiday": [
+     ["10:00", "13:00", "TBP"]
+    ],
+    "sunday": [
+     ["18:30", "20:30", "TBP"]
+    ]
+   }
+  },
+  {
+   "code": "PA16",
+   "direction": "S-N",
+   "rates": {
+    "light": [425.04, 850.1, null],
+    "heavy": [850.09, 1700.2, null],
+    "trailer": [1275.14, 2550.3, null]
+   },
+   "slots": {
+    "weekday": [
+     ["07:30", "09:30", "TBP"]
+    ]
+   }
+  },
+  {
+   "code": "PA17",
+   "direction": "S-N",
+   "rates": {
+    "light": [462.46, 924.92, null],
+    "heavy": [924.92, 1849.85, null],
+    "trailer": [1387.38, 2774.78, null]
+   },
+   "slots": {
+    "weekday": [
+     ["07:00", "10:00", "TBP"],
+     ["10:30", "15:00", "TBP"],
+     ["16:30", "19:30", "TBP"]
+    ]
+   }
+  },
+  {
+   "code": "PA18",
+   "direction": "N-S",
+   "rates": {
+    "light": [462.46, 924.92, 1387.38],
+    "heavy": [924.92, 1849.85, 2774.77],
+    "trailer": [1387.38, 2774.78, 4162.16]
+   },
+   "slots": {
+    "weekday": [
+     ["07:00", "08:30", "TBP"],
+     ["09:30", "10:00", "TBP"],
+     ["17:30", "18:00", "TS"]
+    ]
+   }
+  },
+  {
+   "code": "PA15",
+   "direction": "N-S",
+   "rates": {
+    "light": [425.04, 850.1, null],
+    "heavy": [850.09, 1700.2, null],
+    "trailer": [1275.14, 2550.3, null]
+   },
+   "slots": {
+    "weekday": [
+     ["07:30", "08:00", "TBP"],
+     ["08:30", "09:00", "TBP"],
+     ["18:30", "20:30", "TBP"]
+    ]
+   }
+  },
+  {
+   "code": "PA14",
+   "direction": "N-S",
+   "rates": {
+    "light": [181.86, 363.73, 545.6],
+    "heavy": [363.73, 727.47, 1091.2],
+    "trailer": [545.6, 1091.2, 1636.8]
+   },
+   "slots": {
+    "weekday": [
+     ["07:00", "08:30", "TBP"],
+     ["09:00", "09:30", "TBP"],
+     ["10:00", "10:30", "TS"],
+     ["11:00", "11:30", "TS"],
+     ["15:00", "15:30", "TBP"],
+     ["15:30", "16:00", "TS"],
+     ["16:00", "16:30", "TBP"],
+     ["18:30", "19:30", "TBP"],
+     ["19:30", "20:00", "TS"],
+     ["20:00", "20:30", "TBP"]
+    ],
+    "saturday": [
+     ["11:00", "15:00", "TBP"]
+    ],
+    "holiday": [
+     ["11:00", "15:00", "TBP"]
+    ]
+   }
+  },
+  {
+   "code": "PA12",
+   "direction": "N-S",
+   "rates": {
+    "light": [368.93, 737.86, 1106.79],
+    "heavy": [737.86, 1475.72, 2213.58],
+    "trailer": [1106.79, 2213.59, 3320.38]
+   },
+   "slots": {
+    "weekday": [
+     ["07:00", "08:30", "TBP"],
+     ["09:00", "09:30", "TBP"],
+     ["10:00", "10:30", "TS"],
+     ["11:00", "11:30", "TS"],
+     ["15:00", "15:30", "TBP"],
+     ["15:30", "16:00", "TS"],
+     ["16:00", "16:30", "TBP"],
+     ["18:30", "19:30", "TBP"],
+     ["19:30", "20:00", "TS"],
+     ["20:00", "20:30", "TBP"]
+    ],
+    "saturday": [
+     ["11:00", "15:00", "TBP"]
+    ],
+    "holiday": [
+     ["11:00", "15:00", "TBP"]
+    ]
+   }
+  },
+  {
+   "code": "PA11",
+   "direction": "N-S",
+   "rates": {
+    "light": [285.79, 571.58, null],
+    "heavy": [571.58, 1143.16, null],
+    "trailer": [857.37, 1714.75, null]
+   },
+   "slots": {
+    "saturday": [
+     ["11:00", "15:00", "TBP"]
+    ],
+    "holiday": [
+     ["11:00", "15:00", "TBP"]
+    ]
+   }
+  },
+  {
+   "code": "PA9",
+   "direction": "N-S",
+   "rates": {
+    "light": [392.83, 785.66, null],
+    "heavy": [785.66, 1571.33, null],
+    "trailer": [1178.49, 2357.0, null]
+   },
+   "slots": {
+    "weekday": [
+     ["18:00", "20:30", "TBP"]
+    ],
+    "saturday": [
+     ["11:00", "15:00", "TBP"]
+    ],
+    "holiday": [
+     ["11:00", "15:00", "TBP"]
+    ]
+   }
+  },
+  {
+   "code": "PA8",
+   "direction": "N-S",
+   "rates": {
+    "light": [452.06, 904.14, null],
+    "heavy": [904.13, 1808.28, null],
+    "trailer": [1356.2, 2712.42, null]
+   },
+   "slots": {
+    "weekday": [
+     ["18:00", "20:30", "TBP"]
+    ]
+   }
+  },
+  {
+   "code": "PA32",
+   "direction": "N-S",
+   "rates": {
+    "light": [176.67, 353.34, 530.01],
+    "heavy": [353.34, 706.68, 1060.02],
+    "trailer": [530.01, 1060.02, 1590.04]
+   },
+   "slots": {
+    "weekday": [
+     ["17:30", "19:30", "TS"],
+     ["18:30", "20:30", "TBP"]
+    ]
+   }
+  },
+  {
+   "code": "PA6",
+   "direction": "N-S",
+   "rates": {
+    "light": [157.96, 315.93, 473.89],
+    "heavy": [315.92, 631.86, 947.78],
+    "trailer": [473.89, 947.79, 1421.68]
+   },
+   "slots": {
+    "weekday": [
+     ["10:00", "10:30", "TBP"],
+     ["17:30", "19:30", "TS"],
+     ["19:30", "20:30", "TBP"]
+    ]
+   }
+  },
+  {
+   "code": "PA37",
+   "direction": "N-S",
+   "rates": {
+    "light": [455.18, null, null],
+    "heavy": [910.37, null, null],
+    "trailer": [1365.56, null, null]
+   },
+   "slots": {}
+  },
+  {
+   "code": "PA4",
+   "direction": "N-S",
+   "rates": {
+    "light": [129.9, null, null],
+    "heavy": [259.81, null, null],
+    "trailer": [389.71, null, null]
+   },
+   "slots": {}
+  },
+  {
+   "code": "PA1",
+   "direction": "N-S",
+   "rates": {
+    "light": [868.37, null, null],
+    "heavy": [1736.74, null, null],
+    "trailer": [2605.11, null, null]
+   },
+   "slots": {}
+  },
+  {
+   "code": "PA19",
+   "direction": "S-N",
+   "rates": {
+    "light": [412.57, null, null],
+    "heavy": [618.86, null, null],
+    "trailer": [825.15, null, null]
+   },
+   "slots": {}
+  },
+  {
+   "code": "PA21",
+   "direction": "S-N",
+   "rates": {
+    "light": [512.34, null, null],
+    "heavy": [768.51, null, null],
+    "trailer": [1024.69, null, null]
+   },
+   "slots": {}
+  },
+  {
+   "code": "PA23",
+   "direction": "S-N",
+   "rates": {
+    "light": [287.86, 575.74, null],
+    "heavy": [431.8, 863.61, null],
+    "trailer": [575.73, 1151.48, null]
+   },
+   "slots": {
+    "weekday": [
+     ["07:00", "10:00", "TBP"]
+    ]
+   }
+  },
+  {
+   "code": "PA25",
+   "direction": "S-N",
+   "rates": {
+    "light": [421.93, 843.86, null],
+    "heavy": [632.89, 1265.79, null],
+    "trailer": [843.86, 1687.73, null]
+   },
+   "slots": {
+    "weekday": [
+     ["07:00", "09:30", "TBP"],
+     ["14:30", "15:00", "TBP"],
+     ["19:00", "19:30", "TBP"]
+    ]
+   }
+  },
+  {
+   "code": "PA28",
+   "direction": "S-N",
+   "rates": {
+    "light": [512.34, 1024.69, 1537.04],
+    "heavy": [768.51, 1537.04, 2305.55],
+    "trailer": [1024.69, 2049.39, 3074.08]
+   },
+   "slots": {
+    "weekday": [
+     ["07:00", "07:30", "TBP"],
+     ["07:30", "08:30", "TS"],
+     ["08:30", "09:30", "TBP"],
+     ["10:00", "10:30", "TBP"],
+     ["18:00", "19:00", "TBP"]
+    ]
+   }
+  },
+  {
+   "code": "PA29",
+   "direction": "N-S",
+   "rates": {
+    "light": [512.34, 1024.69, null],
+    "heavy": [768.51, 1537.04, null],
+    "trailer": [1024.69, 2049.39, null]
+   },
+   "slots": {
+    "weekday": [
+     ["17:00", "20:30", "TBP"]
+    ]
+   }
+  },
+  {
+   "code": "PA26",
+   "direction": "N-S",
+   "rates": {
+    "light": [421.93, 843.86, null],
+    "heavy": [632.89, 1265.79, null],
+    "trailer": [843.86, 1687.73, null]
+   },
+   "slots": {
+    "weekday": [
+     ["18:30", "20:30", "TBP"]
+    ]
+   }
+  },
+  {
+   "code": "PA24",
+   "direction": "N-S",
+   "rates": {
+    "light": [287.86, 575.74, 863.61],
+    "heavy": [431.8, 863.61, 1295.41],
+    "trailer": [575.73, 1151.48, 1727.22]
+   },
+   "slots": {
+    "weekday": [
+     ["18:00", "18:30", "TBP"],
+     ["18:30", "19:00", "TS"],
+     ["19:00", "20:30", "TBP"]
+    ]
+   }
+  },
+  {
+   "code": "PA22",
+   "direction": "N-S",
+   "rates": {
+    "light": [512.34, null, null],
+    "heavy": [768.51, null, null],
+    "trailer": [1024.69, null, null]
+   },
+   "slots": {}
+  },
+  {
+   "code": "PA20",
+   "direction": "N-S",
+   "rates": {
+    "light": [412.57, null, null],
+    "heavy": [618.86, null, null],
+    "trailer": [825.15, null, null]
+   },
+   "slots": {}
+  }
+ ]
+}

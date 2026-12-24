@@ -1,0 +1,13 @@
+{
+ "ruta-78": {"when": "Desde 72 horas hábiles y hasta 30 días después de pasar", "url": "https://www.autopistaruta78.cl"},
+ "ruta-68": {"when": "Desde 72 horas y hasta 30 días después de pasar", "url": "https://www.rutapass.cl"},
+ "ruta-66": {"when": "En la sección Pasaste sin TAG de RutaPass", "url": "https://www.rutapass.cl"},
+ "santiago-los-vilos": {"when": "Desde 72 horas hábiles y hasta 30 días después de pasar", "url": "https://www.nuevaaconcagua.cl"},
+ "los-libertadores": {"when": "Las Canteras: desde 72 horas hábiles y hasta 30 días. En las otras plazas, por vía manual", "url": "https://www.autopistaloslibertadores.cl"},
+ "santiago-talca": {"when": "Desde 72 horas y hasta 30 días después de pasar", "url": "https://www.rutamaipo.cl"},
+ "costanera-norte": {"when": "Entre el día 11 y el 30 después de pasar", "url": "https://www.pasastesintag.cl"},
+ "vespucio-sur": {"when": "Entre el día 11 y el 30 después de pasar", "url": "https://www.pasastesintag.cl"},
+ "vespucio-norte": {"when": "Pase diario, entre el día 11 y el 30 después de pasar", "url": "https://www.vespucionorte.cl"},
+ "san-cristobal": {"when": "Entre el día 11 y el 30 después de pasar", "url": "https://www.tunelsancristobal.cl"},
+ "avo": {"when": "Hasta 30 días después de pasar", "url": "https://www.avo.cl"}
+}

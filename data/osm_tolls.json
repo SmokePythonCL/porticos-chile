@@ -1,0 +1,11732 @@
+[
+ {
+  "id": 13877100,
+  "kind": "gantry",
+  "lat": -33.4387137,
+  "lon": -70.7831378,
+  "tags": {
+   "highway": "toll_gantry",
+   "name": "P3 Ruta 68 - Costanera Norte",
+   "ref": "P3"
+  },
+  "ways": [
+   {
+    "id": 1043434171,
+    "class": "motorway",
+    "ref": "70",
+    "name": "Autopista Vespucio Norte",
+    "destination": "",
+    "oneway": true,
+    "heading": 329.1
+   }
+  ],
+  "clearance": [
+   24.0,
+   10.5
+  ]
+ },
+ {
+  "id": 13881069,
+  "kind": "gantry",
+  "lat": -33.3886039,
+  "lon": -70.6333164,
+  "tags": {
+   "highway": "toll_gantry",
+   "name": "P14 Guanaco - El Salto",
+   "ref": "P14"
+  },
+  "ways": [
+   {
+    "id": 694290441,
+    "class": "motorway",
+    "ref": "70",
+    "name": "Autopista Vespucio Norte",
+    "destination": "",
+    "oneway": true,
+    "heading": 131.4
+   }
+  ],
+  "clearance": [
+   24.0,
+   6.7
+  ]
+ },
+ {
+  "id": 157288624,
+  "kind": "gantry",
+  "lat": -33.5588804,
+  "lon": -70.7105862,
+  "tags": {
+   "highway": "toll_gantry",
+   "name": "PA32 - Las Acacias - Lo Blanco",
+   "ref": "PA32"
+  },
+  "ways": [
+   {
+    "id": 694309040,
+    "class": "motorway",
+    "ref": "5",
+    "name": "Autopista Central",
+    "destination": "San Bernardo",
+    "oneway": true,
+    "heading": 177.6
+   }
+  ],
+  "clearance": [
+   24.0,
+   8.8
+  ]
+ },
+ {
+  "id": 243646585,
+  "kind": "booth",
+  "lat": -33.456415,
+  "lon": -70.8986965,
+  "tags": {
+   "barrier": "toll_booth",
+   "name": "Peaje Troncal Lo Prado"
+  },
+  "ways": [
+   {
+    "id": 549481190,
+    "class": "motorway",
+    "ref": "68",
+    "name": "Ruta 68",
+    "destination": "",
+    "oneway": true,
+    "heading": 252.4
+   }
+  ],
+  "clearance": [
+   12.6,
+   17.7
+  ]
+ },
+ {
+  "id": 243658123,
+  "kind": "booth",
+  "lat": -34.5721238,
+  "lon": -70.9727459,
+  "tags": {
+   "barrier": "toll_booth",
+   "fee": "yes"
+  },
+  "ways": [
+   {
+    "id": 690829672,
+    "class": "motorway_link",
+    "ref": "",
+    "name": "",
+    "destination": "San Fernando Norte",
+    "oneway": true,
+    "heading": 198.5
+   }
+  ],
+  "clearance": [
+   24.0,
+   5.5
+  ]
+ },
+ {
+  "id": 253434286,
+  "kind": "gantry",
+  "lat": -33.3710033,
+  "lon": -70.52258,
+  "tags": {
+   "highway": "toll_gantry",
+   "name": "P00 Puente Padre Arteaga - Puente San Francisco",
+   "ref": "P00"
+  },
+  "ways": [
+   {
+    "id": 201215711,
+    "class": "motorway_link",
+    "ref": "",
+    "name": "",
+    "destination": "",
+    "oneway": true,
+    "heading": 245.1
+   },
+   {
+    "id": 700434082,
+    "class": "motorway",
+    "ref": "",
+    "name": "Autopista Costanera Norte",
+    "destination": "",
+    "oneway": true,
+    "heading": 252.8
+   },
+   {
+    "id": 1046862551,
+    "class": "motorway",
+    "ref": "",
+    "name": "Autopista Costanera Norte",
+    "destination": "",
+    "oneway": true,
+    "heading": 253.4
+   }
+  ],
+  "clearance": [
+   24.0,
+   24.0
+  ]
+ },
+ {
+  "id": 254521764,
+  "kind": "booth",
+  "lat": -33.0618463,
+  "lon": -71.4574933,
+  "tags": {
+   "barrier": "toll_booth"
+  },
+  "ways": [
+   {
+    "id": 1057986499,
+    "class": "motorway_link",
+    "ref": "",
+    "name": "",
+    "destination": "Villa Olímpica;Quilpué",
+    "oneway": true,
+    "heading": 109.6
+   }
+  ],
+  "clearance": [
+   6.8,
+   24.0
+  ]
+ },
+ {
+  "id": 256284942,
+  "kind": "booth",
+  "lat": -33.1614997,
+  "lon": -71.5420524,
+  "tags": {
+   "barrier": "toll_booth"
+  },
+  "ways": [
+   {
+    "id": 1167485838,
+    "class": "motorway_link",
+    "ref": "",
+    "name": "",
+    "destination": "Quintay;Tunquén",
+    "oneway": true,
+    "heading": 121.9
+   }
+  ],
+  "clearance": [
+   8.8,
+   24.0
+  ]
+ },
+ {
+  "id": 266072602,
+  "kind": "booth",
+  "lat": -36.5592814,
+  "lon": -72.0951782,
+  "tags": {
+   "barrier": "toll_booth",
+   "name": "Peaje Chillán"
+  },
+  "ways": [
+   {
+    "id": 455885396,
+    "class": "motorway_link",
+    "ref": "",
+    "name": "",
+    "destination": "Chillán",
+    "oneway": true,
+    "heading": 172.3
+   },
+   {
+    "id": 992952548,
+    "class": "primary",
+    "ref": "",
+    "name": "Avenida Libertador Bernardo O'Higgins",
+    "destination": "",
+    "oneway": true,
+    "heading": 183.1
+   },
+   {
+    "id": 992952549,
+    "class": "motorway_link",
+    "ref": "",
+    "name": "",
+    "destination": "Chillán",
+    "oneway": true,
+    "heading": 182.9
+   }
+  ],
+  "clearance": [
+   22.3,
+   24.0
+  ]
+ },
+ {
+  "id": 267231332,
+  "kind": "booth",
+  "lat": -41.4391014,
+  "lon": -72.9560374,
+  "tags": {
+   "barrier": "toll_booth"
+  },
+  "ways": [
+   {
+    "id": 565528403,
+    "class": "motorway",
+    "ref": "5",
+    "name": "Ruta 5 Sur",
+    "destination": "",
+    "oneway": true,
+    "heading": 18.8
+   }
+  ],
+  "clearance": [
+   24.0,
+   17.2
+  ]
+ },
+ {
+  "id": 267235510,
+  "kind": "booth",
+  "lat": -36.7301999,
+  "lon": -72.8602096,
+  "tags": {
+   "barrier": "toll_booth",
+   "charge": "4300 CLP",
+   "currency:CLP": "yes",
+   "name": "Peaje Troncal Agua Amarilla",
+   "payment:cash": "yes"
+  },
+  "ways": [
+   {
+    "id": 1593195646,
+    "class": "motorway",
+    "ref": "152",
+    "name": "Autopista del Itata",
+    "destination": "",
+    "oneway": true,
+    "heading": 91.5
+   }
+  ],
+  "clearance": [
+   4.6,
+   24.0
+  ]
+ },
+ {
+  "id": 267454369,
+  "kind": "booth",
+  "lat": -33.3108701,
+  "lon": -70.7021396,
+  "tags": {
+   "barrier": "toll_booth",
+   "name": "Peaje Las Canteras"
+  },
+  "ways": [
+   {
+    "id": 1049624778,
+    "class": "motorway",
+    "ref": "57",
+    "name": "Autopista Los Libertadores",
+    "destination": "",
+    "oneway": true,
+    "heading": 28.9
+   }
+  ],
+  "clearance": [
+   6.7,
+   16.4
+  ]
+ },
+ {
+  "id": 268896769,
+  "kind": "gantry",
+  "lat": -35.2096629,
+  "lon": -71.411335,
+  "tags": {
+   "highway": "toll_gantry",
+   "phone": "+56 73 411519"
+  },
+  "ways": [
+   {
+    "id": 1027437482,
+    "class": "motorway",
+    "ref": "5",
+    "name": "Ruta 5 Sur",
+    "destination": "",
+    "oneway": true,
+    "heading": 216.4
+   }
+  ],
+  "clearance": [
+   24.0,
+   8.5
+  ]
+ },
+ {
+  "id": 269817031,
+  "kind": "booth",
+  "lat": -32.9349726,
+  "lon": -71.2882514,
+  "tags": {
+   "barrier": "toll_booth"
+  },
+  "ways": [
+   {
+    "id": 1057359746,
+    "class": "motorway",
+    "ref": "60",
+    "name": "Autopista Los Andes",
+    "destination": "",
+    "oneway": true,
+    "heading": 350.1
+   },
+   {
+    "id": 1058679265,
+    "class": "motorway",
+    "ref": "60",
+    "name": "Autopista Los Andes",
+    "destination": "",
+    "oneway": true,
+    "heading": 349.8
+   }
+  ],
+  "clearance": [
+   24.0,
+   22.0
+  ]
+ },
+ {
+  "id": 270891412,
+  "kind": "booth",
+  "lat": -40.5838511,
+  "lon": -73.0976482,
+  "tags": {
+   "barrier": "toll_booth"
+  },
+  "ways": [
+   {
+    "id": 701741927,
+    "class": "motorway_link",
+    "ref": "",
+    "name": "",
+    "destination": "Osorno;Puyehue",
+    "oneway": true,
+    "heading": 0.4
+   }
+  ],
+  "clearance": [
+   4.7,
+   24.0
+  ]
+ },
+ {
+  "id": 270892686,
+  "kind": "booth",
+  "lat": -40.5900362,
+  "lon": -73.0980545,
+  "tags": {
+   "barrier": "toll_booth"
+  },
+  "ways": [
+   {
+    "id": 968818788,
+    "class": "motorway_link",
+    "ref": "",
+    "name": "",
+    "destination": "Osorno;Puerto Octay",
+    "oneway": true,
+    "heading": 185.2
+   }
+  ],
+  "clearance": [
+   5.8,
+   17.3
+  ]
+ },
+ {
+  "id": 270893651,
+  "kind": "booth",
+  "lat": -40.5948312,
+  "lon": -73.0991104,
+  "tags": {
+   "barrier": "toll_booth"
+  },
+  "ways": [
+   {
+    "id": 968605649,
+    "class": "motorway_link",
+    "ref": "",
+    "name": "",
+    "destination": "Puerto Octay;Osorno",
+    "oneway": true,
+    "heading": 15.9
+   }
+  ],
+  "clearance": [
+   6.4,
+   24.0
+  ]
+ },
+ {
+  "id": 271073049,
+  "kind": "booth",
+  "lat": -40.8085086,
+  "lon": -73.167507,
+  "tags": {
+   "barrier": "toll_booth"
+  },
+  "ways": [
+   {
+    "id": 1003512167,
+    "class": "motorway_link",
+    "ref": "",
+    "name": "",
+    "destination": "Río Negro",
+    "oneway": true,
+    "heading": 192.0
+   }
+  ],
+  "clearance": [
+   5.6,
+   24.0
+  ]
+ },
+ {
+  "id": 272205104,
+  "kind": "booth",
+  "lat": -41.2145489,
+  "lon": -73.0559456,
+  "tags": {
+   "barrier": "toll_booth"
+  },
+  "ways": [
+   {
+    "id": 25026941,
+    "class": "motorway_link",
+    "ref": "",
+    "name": "",
+    "destination": "Fresia;Totoral",
+    "oneway": true,
+    "heading": 158.5
+   }
+  ],
+  "clearance": [
+   4.9,
+   10.8
+  ]
+ },
+ {
+  "id": 276093010,
+  "kind": "booth",
+  "lat": -33.0629256,
+  "lon": -71.4340409,
+  "tags": {
+   "barrier": "toll_booth",
+   "name": "Peaje Troncal Sur Rutas del Pacífico"
+  },
+  "ways": [
+   {
+    "id": 1057986504,
+    "class": "motorway",
+    "ref": "60",
+    "name": "Autopista Troncal Sur",
+    "destination": "",
+    "oneway": true,
+    "heading": 277.0
+   }
+  ],
+  "clearance": [
+   11.0,
+   24.0
+  ]
+ },
+ {
+  "id": 277060427,
+  "kind": "booth",
+  "lat": -33.3107111,
+  "lon": -70.7024802,
+  "tags": {
+   "barrier": "toll_booth",
+   "name": "Peaje Las Canteras"
+  },
+  "ways": [
+   {
+    "id": 1049624779,
+    "class": "motorway",
+    "ref": "57",
+    "name": "Autopista Los Libertadores",
+    "destination": "",
+    "oneway": true,
+    "heading": 209.6
+   }
+  ],
+  "clearance": [
+   6.4,
+   9.0
+  ]
+ },
+ {
+  "id": 277060582,
+  "kind": "booth",
+  "lat": -33.2829646,
+  "lon": -70.7026824,
+  "tags": {
+   "barrier": "toll_booth"
+  },
+  "ways": [
+   {
+    "id": 25422328,
+    "class": "motorway_link",
+    "ref": "",
+    "name": "",
+    "destination": "Chicureo",
+    "oneway": true,
+    "heading": 172.0
+   }
+  ],
+  "clearance": [
+   13.7,
+   8.7
+  ]
+ },
+ {
+  "id": 279071594,
+  "kind": "booth",
+  "lat": -32.7530363,
+  "lon": -71.2531963,
+  "tags": {
+   "barrier": "toll_booth"
+  },
+  "ways": [
+   {
+    "id": 1166281049,
+    "class": "motorway",
+    "ref": "F-20",
+    "name": "Ruta F-20",
+    "destination": "",
+    "oneway": true,
+    "heading": 235.9
+   }
+  ],
+  "clearance": [
+   6.6,
+   24.0
+  ]
+ },
+ {
+  "id": 282392436,
+  "kind": "booth",
+  "lat": -33.3667686,
+  "lon": -71.3085059,
+  "tags": {
+   "barrier": "toll_booth"
+  },
+  "ways": [
+   {
+    "id": 1051535492,
+    "class": "motorway_link",
+    "ref": "",
+    "name": "",
+    "destination": "Cuesta Zapata",
+    "oneway": true,
+    "heading": 118.0
+   }
+  ],
+  "clearance": [
+   7.5,
+   24.0
+  ]
+ },
+ {
+  "id": 285899561,
+  "kind": "gantry",
+  "lat": -33.3822386,
+  "lon": -70.6955624,
+  "tags": {
+   "highway": "toll_gantry",
+   "name": "PA28 - Río Mapocho - Ruta 5 Norte",
+   "ref": "PA28"
+  },
+  "ways": [
+   {
+    "id": 694309020,
+    "class": "motorway",
+    "ref": "",
+    "name": "General Velásquez",
+    "destination": "",
+    "oneway": true,
+    "heading": 24.7
+   }
+  ],
+  "clearance": [
+   24.0,
+   18.2
+  ]
+ },
+ {
+  "id": 286402239,
+  "kind": "booth",
+  "lat": -33.4716367,
+  "lon": -71.4732192,
+  "tags": {
+   "barrier": "toll_booth",
+   "name": "Peaje Troncal F-962-G"
+  },
+  "ways": [
+   {
+    "id": 1068677345,
+    "class": "trunk",
+    "ref": "F-962-G",
+    "name": "Ruta F-962-G",
+    "destination": "",
+    "oneway": false,
+    "heading": 229.8
+   }
+  ],
+  "clearance": [
+   24.0,
+   24.0
+  ]
+ },
+ {
+  "id": 286405164,
+  "kind": "booth",
+  "lat": -33.4824603,
+  "lon": -71.5817033,
+  "tags": {
+   "barrier": "toll_booth",
+   "name": "Peaje Troncal Nuevo Camino Costero"
+  },
+  "ways": [
+   {
+    "id": 1428205062,
+    "class": "trunk",
+    "ref": "G-948",
+    "name": "Nuevo Camino Costero",
+    "destination": "",
+    "oneway": false,
+    "heading": 142.6
+   }
+  ],
+  "clearance": [
+   24.0,
+   24.0
+  ]
+ },
+ {
+  "id": 288057884,
+  "kind": "gantry",
+  "lat": -33.4171865,
+  "lon": -70.6787232,
+  "tags": {
+   "highway": "toll_gantry",
+   "name": "PA16 - Río Mapocho - 14 de la Fama - Américo Vespucio Norte",
+   "ref": "PA16"
+  },
+  "ways": [
+   {
+    "id": 694309015,
+    "class": "motorway",
+    "ref": "5",
+    "name": "Autopista Central",
+    "destination": "",
+    "oneway": true,
+    "heading": 354.5
+   }
+  ],
+  "clearance": [
+   16.7,
+   13.8
+  ]
+ },
+ {
+  "id": 289393693,
+  "kind": "booth",
+  "lat": -32.6296534,
+  "lon": -71.2305687,
+  "tags": {
+   "barrier": "toll_booth",
+   "fee": "4200 clp"
+  },
+  "ways": [
+   {
+    "id": 569385061,
+    "class": "motorway",
+    "ref": "5",
+    "name": "Ruta 5 Norte",
+    "destination": "",
+    "oneway": true,
+    "heading": 7.8
+   }
+  ],
+  "clearance": [
+   4.5,
+   24.0
+  ]
+ },
+ {
+  "id": 289394039,
+  "kind": "booth",
+  "lat": -32.629614,
+  "lon": -71.2308575,
+  "tags": {
+   "barrier": "toll_booth",
+   "fee": "4200 clp",
+   "name": "Peaje Tunel el Melon",
+   "name:es": "Peaje Tunel el Melon"
+  },
+  "ways": [
+   {
+    "id": 569385009,
+    "class": "motorway",
+    "ref": "5",
+    "name": "Ruta 5 Norte",
+    "destination": "",
+    "oneway": true,
+    "heading": 189.2
+   }
+  ],
+  "clearance": [
+   3.3,
+   16.3
+  ]
+ },
+ {
+  "id": 294489553,
+  "kind": "booth",
+  "lat": -33.063448,
+  "lon": -71.4341262,
+  "tags": {
+   "barrier": "toll_booth",
+   "name": "Peaje Troncal Sur Rutas del Pacífico"
+  },
+  "ways": [
+   {
+    "id": 1057986505,
+    "class": "motorway",
+    "ref": "60",
+    "name": "Autopista Troncal Sur",
+    "destination": "",
+    "oneway": true,
+    "heading": 97.5
+   }
+  ],
+  "clearance": [
+   11.4,
+   21.0
+  ]
+ },
+ {
+  "id": 294493344,
+  "kind": "booth",
+  "lat": -33.0615109,
+  "lon": -71.4570914,
+  "tags": {
+   "barrier": "toll_booth"
+  },
+  "ways": [
+   {
+    "id": 1057986497,
+    "class": "motorway_link",
+    "ref": "",
+    "name": "",
+    "destination": "Valparaíso;Viña del Mar",
+    "oneway": true,
+    "heading": 289.0
+   }
+  ],
+  "clearance": [
+   8.8,
+   24.0
+  ]
+ },
+ {
+  "id": 300780398,
+  "kind": "booth",
+  "lat": -36.6259327,
+  "lon": -72.1605395,
+  "tags": {
+   "barrier": "toll_booth"
+  },
+  "ways": [
+   {
+    "id": 617736257,
+    "class": "motorway_link",
+    "ref": "",
+    "name": "",
+    "destination": "",
+    "oneway": true,
+    "heading": 73.9
+   }
+  ],
+  "clearance": [
+   24.0,
+   9.3
+  ]
+ },
+ {
+  "id": 302481517,
+  "kind": "booth",
+  "lat": -34.9939598,
+  "lon": -71.2324018,
+  "tags": {
+   "barrier": "toll_booth"
+  },
+  "ways": [
+   {
+    "id": 698376499,
+    "class": "motorway_link",
+    "ref": "",
+    "name": "",
+    "destination": "Curicó",
+    "oneway": true,
+    "heading": 287.7
+   }
+  ],
+  "clearance": [
+   24.0,
+   5.6
+  ]
+ },
+ {
+  "id": 302481769,
+  "kind": "booth",
+  "lat": -34.9827166,
+  "lon": -71.2150519,
+  "tags": {
+   "barrier": "toll_booth"
+  },
+  "ways": [
+   {
+    "id": 27553399,
+    "class": "motorway_link",
+    "ref": "",
+    "name": "",
+    "destination": "Curicó",
+    "oneway": true,
+    "heading": 234.4
+   }
+  ],
+  "clearance": [
+   5.8,
+   24.0
+  ]
+ },
+ {
+  "id": 302520255,
+  "kind": "booth",
+  "lat": -35.0507825,
+  "lon": -71.2822855,
+  "tags": {
+   "barrier": "toll_booth"
+  },
+  "ways": [
+   {
+    "id": 698425295,
+    "class": "motorway_link",
+    "ref": "",
+    "name": "",
+    "destination": "Lontué;Sagrada Familia",
+    "oneway": true,
+    "heading": 98.5
+   }
+  ],
+  "clearance": [
+   8.7,
+   24.0
+  ]
+ },
+ {
+  "id": 302520886,
+  "kind": "booth",
+  "lat": -35.0491835,
+  "lon": -71.2800331,
+  "tags": {
+   "barrier": "toll_booth"
+  },
+  "ways": [
+   {
+    "id": 698423853,
+    "class": "motorway_link",
+    "ref": "",
+    "name": "",
+    "destination": "Lontué;Sagrada Familia",
+    "oneway": true,
+    "heading": 240.3
+   }
+  ],
+  "clearance": [
+   5.9,
+   24.0
+  ]
+ },
+ {
+  "id": 303533842,
+  "kind": "booth",
+  "lat": -36.7558145,
+  "lon": -72.2953096,
+  "tags": {
+   "barrier": "toll_booth"
+  },
+  "ways": [
+   {
+    "id": 27635790,
+    "class": "motorway_link",
+    "ref": "",
+    "name": "",
+    "destination": "Concepción;Quillón",
+    "oneway": true,
+    "heading": 281.9
+   }
+  ],
+  "clearance": [
+   24.0,
+   24.0
+  ]
+ },
+ {
+  "id": 303534586,
+  "kind": "booth",
+  "lat": -37.5744468,
+  "lon": -73.4153504,
+  "tags": {
+   "barrier": "toll_booth",
+   "name": "Peaje Pilpilco"
+  },
+  "ways": [
+   {
+    "id": 1137002734,
+    "class": "motorway",
+    "ref": "160",
+    "name": "Ruta 160",
+    "destination": "",
+    "oneway": true,
+    "heading": 193.7
+   }
+  ],
+  "clearance": [
+   24.0,
+   18.0
+  ]
+ },
+ {
+  "id": 303535031,
+  "kind": "booth",
+  "lat": -36.7510609,
+  "lon": -72.5858885,
+  "tags": {
+   "barrier": "toll_booth",
+   "name": "Peaje Troncal Queime"
+  },
+  "ways": [
+   {
+    "id": 923213915,
+    "class": "secondary",
+    "ref": "N-48-O",
+    "name": "Ruta N-48-O",
+    "destination": "",
+    "oneway": false,
+    "heading": 289.3
+   }
+  ],
+  "clearance": [
+   24.0,
+   10.6
+  ]
+ },
+ {
+  "id": 303739936,
+  "kind": "booth",
+  "lat": -33.3055197,
+  "lon": -71.4112151,
+  "tags": {
+   "barrier": "toll_booth",
+   "currency:CLP": "yes",
+   "payment:cash": "yes",
+   "payment:tag": "yes"
+  },
+  "ways": [
+   {
+    "id": 1051671988,
+    "class": "motorway_link",
+    "ref": "",
+    "name": "",
+    "destination": "Casablanca;Lo Vásquez",
+    "oneway": true,
+    "heading": 144.2
+   }
+  ],
+  "clearance": [
+   6.9,
+   24.0
+  ]
+ },
+ {
+  "id": 303743015,
+  "kind": "booth",
+  "lat": -33.3286015,
+  "lon": -71.3903578,
+  "tags": {
+   "barrier": "toll_booth"
+  },
+  "ways": [
+   {
+    "id": 1051672021,
+    "class": "motorway_link",
+    "ref": "",
+    "name": "",
+    "destination": "Casablanca;Tapihue",
+    "oneway": true,
+    "heading": 152.9
+   },
+   {
+    "id": 1479071877,
+    "class": "motorway_link",
+    "ref": "",
+    "name": "",
+    "destination": "Casablanca;Tapihue",
+    "oneway": true,
+    "heading": 154.5
+   }
+  ],
+  "clearance": [
+   8.9,
+   24.0
+  ]
+ },
+ {
+  "id": 303929417,
+  "kind": "booth",
+  "lat": -40.5619131,
+  "lon": -73.1003597,
+  "tags": {
+   "barrier": "toll_booth"
+  },
+  "ways": [
+   {
+    "id": 27673849,
+    "class": "primary",
+    "ref": "",
+    "name": "Pilauco",
+    "destination": "",
+    "oneway": true,
+    "heading": 247.8
+   }
+  ],
+  "clearance": [
+   24.0,
+   24.0
+  ]
+ },
+ {
+  "id": 304476315,
+  "kind": "booth",
+  "lat": -36.7327137,
+  "lon": -73.0882272,
+  "tags": {
+   "barrier": "toll_booth",
+   "name": "Peaje Talcahuano"
+  },
+  "ways": [
+   {
+    "id": 713587764,
+    "class": "trunk",
+    "ref": "",
+    "name": "Ruta Interportuaria",
+    "destination": "",
+    "oneway": true,
+    "heading": 282.5
+   }
+  ],
+  "clearance": [
+   24.0,
+   24.0
+  ]
+ },
+ {
+  "id": 308525663,
+  "kind": "booth",
+  "lat": -36.4399874,
+  "lon": -71.9624817,
+  "tags": {
+   "barrier": "toll_booth",
+   "name": "Salida San Carlos"
+  },
+  "ways": [
+   {
+    "id": 988643971,
+    "class": "motorway_link",
+    "ref": "",
+    "name": "",
+    "destination": "San Carlos",
+    "oneway": true,
+    "heading": 56.7
+   }
+  ],
+  "clearance": [
+   4.5,
+   12.5
+  ]
+ },
+ {
+  "id": 310319125,
+  "kind": "booth",
+  "lat": -36.9159693,
+  "lon": -71.4255389,
+  "tags": {
+   "barrier": "toll_booth",
+   "name": "Entrada Valle Hermoso"
+  },
+  "ways": [
+   {
+    "id": 110535594,
+    "class": "service",
+    "ref": "",
+    "name": "",
+    "destination": "",
+    "oneway": false,
+    "heading": 43.8
+   }
+  ],
+  "clearance": [
+   13.9,
+   24.0
+  ]
+ },
+ {
+  "id": 310364143,
+  "kind": "booth",
+  "lat": -36.4141217,
+  "lon": -71.9459703,
+  "tags": {
+   "barrier": "toll_booth"
+  },
+  "ways": [
+   {
+    "id": 514345253,
+    "class": "motorway_link",
+    "ref": "",
+    "name": "",
+    "destination": "San Carlos",
+    "oneway": true,
+    "heading": 191.0
+   }
+  ],
+  "clearance": [
+   5.2,
+   24.0
+  ]
+ },
+ {
+  "id": 310962046,
+  "kind": "booth",
+  "lat": -33.8184073,
+  "lon": -70.7512517,
+  "tags": {
+   "barrier": "toll_booth"
+  },
+  "ways": [
+   {
+    "id": 699532294,
+    "class": "motorway_link",
+    "ref": "",
+    "name": "",
+    "destination": "Paine",
+    "oneway": true,
+    "heading": 187.2
+   }
+  ],
+  "clearance": [
+   6.2,
+   11.9
+  ]
+ },
+ {
+  "id": 310962195,
+  "kind": "booth",
+  "lat": -33.8220592,
+  "lon": -70.7514388,
+  "tags": {
+   "barrier": "toll_booth",
+   "designation": "Plaza peaje",
+   "operator": "Rutas del Maipo"
+  },
+  "ways": [
+   {
+    "id": 699532295,
+    "class": "motorway_link",
+    "ref": "",
+    "name": "",
+    "destination": "Paine",
+    "oneway": true,
+    "heading": 9.8
+   }
+  ],
+  "clearance": [
+   6.2,
+   24.0
+  ]
+ },
+ {
+  "id": 310964816,
+  "kind": "booth",
+  "lat": -33.8522053,
+  "lon": -70.7487693,
+  "tags": {
+   "barrier": "toll_booth"
+  },
+  "ways": [
+   {
+    "id": 1038055916,
+    "class": "motorway_link",
+    "ref": "",
+    "name": "",
+    "destination": "Hospital;Champa;Aculeo",
+    "oneway": true,
+    "heading": 169.8
+   }
+  ],
+  "clearance": [
+   5.9,
+   11.4
+  ]
+ },
+ {
+  "id": 311548941,
+  "kind": "booth",
+  "lat": -32.9349804,
+  "lon": -71.2883614,
+  "tags": {
+   "barrier": "toll_booth"
+  },
+  "ways": [
+   {
+    "id": 425881598,
+    "class": "motorway",
+    "ref": "60",
+    "name": "Autopista Los Andes",
+    "destination": "",
+    "oneway": true,
+    "heading": 169.6
+   },
+   {
+    "id": 1058679267,
+    "class": "motorway",
+    "ref": "60",
+    "name": "Autopista Los Andes",
+    "destination": "",
+    "oneway": true,
+    "heading": 170.1
+   }
+  ],
+  "clearance": [
+   24.0,
+   24.0
+  ]
+ },
+ {
+  "id": 314199538,
+  "kind": "gantry",
+  "lat": -33.8245701,
+  "lon": -71.5264235,
+  "tags": {
+   "highway": "toll_gantry",
+   "name": "Peaje Troncal San Pedro"
+  },
+  "ways": [
+   {
+    "id": 52433824,
+    "class": "trunk",
+    "ref": "66",
+    "name": "Ruta de la Fruta",
+    "destination": "",
+    "oneway": false,
+    "heading": 346.7
+   }
+  ],
+  "clearance": [
+   24.0,
+   24.0
+  ]
+ },
+ {
+  "id": 314200644,
+  "kind": "booth",
+  "lat": -33.2700796,
+  "lon": -70.7354601,
+  "tags": {
+   "barrier": "toll_booth",
+   "fee": "800",
+   "name": "Peaje San José"
+  },
+  "ways": [
+   {
+    "id": 1426901320,
+    "class": "primary",
+    "ref": "73",
+    "name": "Ruta 73",
+    "destination": "",
+    "oneway": false,
+    "heading": 241.4
+   }
+  ],
+  "clearance": [
+   24.0,
+   24.0
+  ]
+ },
+ {
+  "id": 314508313,
+  "kind": "booth",
+  "lat": -34.0376183,
+  "lon": -70.7059143,
+  "tags": {
+   "barrier": "toll_booth"
+  },
+  "ways": [
+   {
+    "id": 699320284,
+    "class": "motorway_link",
+    "ref": "",
+    "name": "",
+    "destination": "Rancagua",
+    "oneway": true,
+    "heading": 174.4
+   },
+   {
+    "id": 699320285,
+    "class": "motorway_link",
+    "ref": "",
+    "name": "",
+    "destination": "",
+    "oneway": true,
+    "heading": 174.8
+   }
+  ],
+  "clearance": [
+   24.0,
+   24.0
+  ]
+ },
+ {
+  "id": 323201402,
+  "kind": "booth",
+  "lat": -36.7299268,
+  "lon": -72.8601938,
+  "tags": {
+   "barrier": "toll_booth",
+   "charge": "4300 CLP",
+   "currency:CLP": "yes",
+   "name": "Peaje Troncal Agua Amarilla",
+   "payment:cash": "yes"
+  },
+  "ways": [
+   {
+    "id": 1593195645,
+    "class": "motorway",
+    "ref": "152",
+    "name": "Autopista del Itata",
+    "destination": "",
+    "oneway": true,
+    "heading": 272.5
+   }
+  ],
+  "clearance": [
+   5.5,
+   24.0
+  ]
+ },
+ {
+  "id": 323555648,
+  "kind": "booth",
+  "lat": -36.7693196,
+  "lon": -73.0506988,
+  "tags": {
+   "barrier": "toll_booth",
+   "name": "Peaje Ramal Alessandri"
+  },
+  "ways": [
+   {
+    "id": 713587772,
+    "class": "trunk",
+    "ref": "",
+    "name": "Avenida Jorge Alessandri",
+    "destination": "",
+    "oneway": true,
+    "heading": 205.2
+   }
+  ],
+  "clearance": [
+   24.0,
+   24.0
+  ]
+ },
+ {
+  "id": 327686761,
+  "kind": "booth",
+  "lat": -37.8064228,
+  "lon": -72.3310253,
+  "tags": {
+   "barrier": "toll_booth",
+   "name": "Peaje Las Maicas"
+  },
+  "ways": [
+   {
+    "id": 1250074110,
+    "class": "motorway",
+    "ref": "5",
+    "name": "Ruta 5 Sur",
+    "destination": "",
+    "oneway": true,
+    "heading": 229.0
+   }
+  ],
+  "clearance": [
+   6.2,
+   24.0
+  ]
+ },
+ {
+  "id": 327686771,
+  "kind": "booth",
+  "lat": -37.8066414,
+  "lon": -72.3307601,
+  "tags": {
+   "barrier": "toll_booth",
+   "name": "Peaje Las Maicas"
+  },
+  "ways": [
+   {
+    "id": 1250074113,
+    "class": "motorway",
+    "ref": "5",
+    "name": "Ruta 5 Sur",
+    "destination": "",
+    "oneway": true,
+    "heading": 48.8
+   }
+  ],
+  "clearance": [
+   4.7,
+   24.0
+  ]
+ },
+ {
+  "id": 327784037,
+  "kind": "booth",
+  "lat": -38.9157453,
+  "lon": -72.624257,
+  "tags": {
+   "barrier": "toll_booth",
+   "name": "Troncal Quepe"
+  },
+  "ways": [
+   {
+    "id": 903810667,
+    "class": "motorway",
+    "ref": "5",
+    "name": "Ruta 5 Sur",
+    "destination": "",
+    "oneway": true,
+    "heading": 187.9
+   }
+  ],
+  "clearance": [
+   24.0,
+   24.0
+  ]
+ },
+ {
+  "id": 327802632,
+  "kind": "booth",
+  "lat": -38.3628243,
+  "lon": -72.3858908,
+  "tags": {
+   "barrier": "toll_booth",
+   "name": "Púa"
+  },
+  "ways": [
+   {
+    "id": 549104998,
+    "class": "motorway",
+    "ref": "5",
+    "name": "Ruta 5 Sur",
+    "destination": "",
+    "oneway": true,
+    "heading": 7.1
+   }
+  ],
+  "clearance": [
+   24.0,
+   24.0
+  ]
+ },
+ {
+  "id": 327815169,
+  "kind": "booth",
+  "lat": -36.9092861,
+  "lon": -72.3423701,
+  "tags": {
+   "barrier": "toll_booth",
+   "name": "Peaje Santa Clara"
+  },
+  "ways": [
+   {
+    "id": 1250075783,
+    "class": "motorway",
+    "ref": "5",
+    "name": "Ruta 5 Sur",
+    "destination": "",
+    "oneway": true,
+    "heading": 189.0
+   },
+   {
+    "id": 1425890901,
+    "class": "footway",
+    "ref": "",
+    "name": "",
+    "destination": "",
+    "oneway": false,
+    "heading": 279.3
+   }
+  ],
+  "clearance": [
+   6.9,
+   15.4
+  ]
+ },
+ {
+  "id": 327815183,
+  "kind": "booth",
+  "lat": -36.9093532,
+  "lon": -72.3419253,
+  "tags": {
+   "barrier": "toll_booth",
+   "name": "Peaje Santa Clara"
+  },
+  "ways": [
+   {
+    "id": 1250075784,
+    "class": "motorway",
+    "ref": "5",
+    "name": "Ruta 5 Sur",
+    "destination": "",
+    "oneway": true,
+    "heading": 9.9
+   },
+   {
+    "id": 1425890900,
+    "class": "footway",
+    "ref": "",
+    "name": "",
+    "destination": "",
+    "oneway": false,
+    "heading": 99.7
+   }
+  ],
+  "clearance": [
+   6.8,
+   24.0
+  ]
+ },
+ {
+  "id": 335626019,
+  "kind": "gantry",
+  "lat": -33.6473389,
+  "lon": -70.7116107,
+  "tags": {
+   "highway": "toll_gantry",
+   "name": "PA2 - Los Guindos - La Capilla",
+   "ref": "PA2"
+  },
+  "ways": [
+   {
+    "id": 694309050,
+    "class": "motorway",
+    "ref": "5",
+    "name": "Autopista Central",
+    "destination": "",
+    "oneway": true,
+    "heading": 13.4
+   }
+  ],
+  "clearance": [
+   24.0,
+   24.0
+  ]
+ },
+ {
+  "id": 335639289,
+  "kind": "booth",
+  "lat": -33.0007885,
+  "lon": -70.6872448,
+  "tags": {
+   "barrier": "toll_booth",
+   "name": "Peaje Chacabuco"
+  },
+  "ways": [
+   {
+    "id": 571433639,
+    "class": "trunk",
+    "ref": "57",
+    "name": "Autopista Los Libertadores",
+    "destination": "",
+    "oneway": false,
+    "heading": 19.6
+   }
+  ],
+  "clearance": [
+   24.0,
+   24.0
+  ]
+ },
+ {
+  "id": 380049058,
+  "kind": "booth",
+  "lat": -38.664489,
+  "lon": -72.4887747,
+  "tags": {
+   "barrier": "toll_booth",
+   "name": "Peaje Lateral Temuco Norte",
+   "payment:cash": "yes",
+   "payment:membership_card": "yes"
+  },
+  "ways": [
+   {
+    "id": 584975088,
+    "class": "primary",
+    "ref": "",
+    "name": "Avenida Rudecindo Ortega",
+    "destination": "",
+    "oneway": true,
+    "heading": 243.6
+   }
+  ],
+  "clearance": [
+   24.0,
+   24.0
+  ]
+ },
+ {
+  "id": 380161463,
+  "kind": "booth",
+  "lat": -38.7823848,
+  "lon": -72.6116859,
+  "tags": {
+   "barrier": "toll_booth",
+   "name": "Peaje Lateral Licanco"
+  },
+  "ways": [
+   {
+    "id": 617746823,
+    "class": "primary",
+    "ref": "",
+    "name": "Panamericana Sur",
+    "destination": "",
+    "oneway": true,
+    "heading": 25.3
+   }
+  ],
+  "clearance": [
+   13.2,
+   15.4
+  ]
+ },
+ {
+  "id": 380261025,
+  "kind": "booth",
+  "lat": -34.2365624,
+  "lon": -70.7921531,
+  "tags": {
+   "barrier": "toll_booth"
+  },
+  "ways": [
+   {
+    "id": 699312205,
+    "class": "trunk",
+    "ref": "95",
+    "name": "Ruta Travesía",
+    "destination": "",
+    "oneway": true,
+    "heading": 23.4
+   }
+  ],
+  "clearance": [
+   11.1,
+   24.0
+  ]
+ },
+ {
+  "id": 382079878,
+  "kind": "gantry",
+  "lat": -33.3113183,
+  "lon": -70.6342524,
+  "tags": {
+   "highway": "toll_gantry",
+   "name": "Pórtico 64 Troncal Oriente",
+   "ref": "P64"
+  },
+  "ways": [
+   {
+    "id": 771491833,
+    "class": "motorway",
+    "ref": "77",
+    "name": "Autopista Nororiente",
+    "destination": "",
+    "oneway": true,
+    "heading": 236.6
+   }
+  ],
+  "clearance": [
+   24.0,
+   24.0
+  ]
+ },
+ {
+  "id": 411093652,
+  "kind": "booth",
+  "lat": -32.9721136,
+  "lon": -71.3009553,
+  "tags": {
+   "barrier": "toll_booth"
+  },
+  "ways": [
+   {
+    "id": 1057359732,
+    "class": "motorway_link",
+    "ref": "",
+    "name": "",
+    "destination": "Limache;Los Laureles;Olmué",
+    "oneway": true,
+    "heading": 28.3
+   }
+  ],
+  "clearance": [
+   20.4,
+   10.7
+  ]
+ },
+ {
+  "id": 454636152,
+  "kind": "gantry",
+  "lat": -33.4848651,
+  "lon": -70.7410211,
+  "tags": {
+   "highway": "toll_gantry",
+   "name": "Américo Vespucio",
+   "ref": "T1"
+  },
+  "ways": [
+   {
+    "id": 1576542433,
+    "class": "motorway",
+    "ref": "78",
+    "name": "Ruta 78",
+    "destination": "",
+    "oneway": true,
+    "heading": 69.4
+   }
+  ],
+  "clearance": [
+   24.0,
+   24.0
+  ]
+ },
+ {
+  "id": 454636182,
+  "kind": "gantry",
+  "lat": -33.4847582,
+  "lon": -70.741127,
+  "tags": {
+   "highway": "toll_gantry",
+   "name": "Américo Vespucio",
+   "ref": "T1"
+  },
+  "ways": [
+   {
+    "id": 1576542432,
+    "class": "motorway",
+    "ref": "78",
+    "name": "Ruta 78",
+    "destination": "",
+    "oneway": true,
+    "heading": 249.5
+   }
+  ],
+  "clearance": [
+   24.0,
+   17.6
+  ]
+ },
+ {
+  "id": 538935918,
+  "kind": "booth",
+  "lat": -36.6583504,
+  "lon": -72.4577094,
+  "tags": {
+   "barrier": "toll_booth"
+  },
+  "ways": [
+   {
+    "id": 1431591863,
+    "class": "motorway_link",
+    "ref": "",
+    "name": "",
+    "destination": "Nueva Aldea;Quillón",
+    "oneway": true,
+    "heading": 298.3
+   }
+  ],
+  "clearance": [
+   24.0,
+   24.0
+  ]
+ },
+ {
+  "id": 538935961,
+  "kind": "booth",
+  "lat": -36.6597225,
+  "lon": -72.4572965,
+  "tags": {
+   "barrier": "toll_booth"
+  },
+  "ways": [
+   {
+    "id": 456126985,
+    "class": "motorway_link",
+    "ref": "",
+    "name": "",
+    "destination": "",
+    "oneway": true,
+    "heading": 21.9
+   }
+  ],
+  "clearance": [
+   24.0,
+   24.0
+  ]
+ },
+ {
+  "id": 539094675,
+  "kind": "booth",
+  "lat": -38.9157752,
+  "lon": -72.624017,
+  "tags": {
+   "barrier": "toll_booth",
+   "name": "Troncal Quepe"
+  },
+  "ways": [
+   {
+    "id": 903810665,
+    "class": "motorway",
+    "ref": "5",
+    "name": "Ruta 5 Sur",
+    "destination": "",
+    "oneway": true,
+    "heading": 8.4
+   },
+   {
+    "id": 903810668,
+    "class": "motorway",
+    "ref": "5",
+    "name": "Ruta 5 Sur",
+    "destination": "",
+    "oneway": true,
+    "heading": 5.2
+   }
+  ],
+  "clearance": [
+   24.0,
+   24.0
+  ]
+ },
+ {
+  "id": 566750888,
+  "kind": "booth",
+  "lat": -34.8837846,
+  "lon": -71.150528,
+  "tags": {
+   "barrier": "toll_booth"
+  },
+  "ways": [
+   {
+    "id": 1028148659,
+    "class": "motorway_link",
+    "ref": "",
+    "name": "",
+    "destination": "Teno Sur;Vichuquén;Los Lagartos",
+    "oneway": true,
+    "heading": 39.9
+   }
+  ],
+  "clearance": [
+   6.1,
+   24.0
+  ]
+ },
+ {
+  "id": 610664957,
+  "kind": "booth",
+  "lat": -41.3198018,
+  "lon": -73.0076075,
+  "tags": {
+   "barrier": "toll_booth"
+  },
+  "ways": [
+   {
+    "id": 470285918,
+    "class": "motorway_link",
+    "ref": "",
+    "name": "",
+    "destination": "Puerto Varas;Nueva Braunau",
+    "oneway": true,
+    "heading": 327.2
+   }
+  ],
+  "clearance": [
+   5.8,
+   24.0
+  ]
+ },
+ {
+  "id": 614532084,
+  "kind": "booth",
+  "lat": -35.6336763,
+  "lon": -71.7066452,
+  "tags": {
+   "barrier": "toll_booth"
+  },
+  "ways": [
+   {
+    "id": 500000968,
+    "class": "primary",
+    "ref": "L-30-K",
+    "name": "Ruta L-30-K",
+    "destination": "",
+    "oneway": true,
+    "heading": 284.5
+   }
+  ],
+  "clearance": [
+   24.0,
+   24.0
+  ]
+ },
+ {
+  "id": 614533211,
+  "kind": "booth",
+  "lat": -35.6009382,
+  "lon": -71.7063951,
+  "tags": {
+   "barrier": "toll_booth"
+  },
+  "ways": [
+   {
+    "id": 1024546378,
+    "class": "motorway_link",
+    "ref": "",
+    "name": "",
+    "destination": "San Javier",
+    "oneway": true,
+    "heading": 170.9
+   }
+  ],
+  "clearance": [
+   8.7,
+   7.9
+  ]
+ },
+ {
+  "id": 636161562,
+  "kind": "booth",
+  "lat": -36.1572351,
+  "lon": -71.8138896,
+  "tags": {
+   "barrier": "toll_booth"
+  },
+  "ways": [
+   {
+    "id": 1166321965,
+    "class": "motorway_link",
+    "ref": "",
+    "name": "",
+    "destination": "Parral;Catillo",
+    "oneway": true,
+    "heading": 13.9
+   }
+  ],
+  "clearance": [
+   7.7,
+   24.0
+  ]
+ },
+ {
+  "id": 636752664,
+  "kind": "gantry",
+  "lat": -33.3988003,
+  "lon": -70.6151323,
+  "tags": {
+   "highway": "toll_gantry",
+   "name": "P102 Kennedy - El salto",
+   "ref": "PC 102"
+  },
+  "ways": [
+   {
+    "id": 694290436,
+    "class": "motorway",
+    "ref": "",
+    "name": "Túnel San Cristóbal",
+    "destination": "",
+    "oneway": true,
+    "heading": 318.3
+   }
+  ],
+  "clearance": [
+   24.0,
+   17.9
+  ]
+ },
+ {
+  "id": 664173553,
+  "kind": "booth",
+  "lat": -35.5212825,
+  "lon": -71.6767066,
+  "tags": {
+   "barrier": "toll_booth"
+  },
+  "ways": [
+   {
+    "id": 52119702,
+    "class": "motorway_link",
+    "ref": "",
+    "name": "",
+    "destination": "Maule;Duao",
+    "oneway": true,
+    "heading": 78.9
+   }
+  ],
+  "clearance": [
+   24.0,
+   6.4
+  ]
+ },
+ {
+  "id": 694519307,
+  "kind": "booth",
+  "lat": -34.1809198,
+  "lon": -70.7906475,
+  "tags": {
+   "barrier": "toll_booth"
+  },
+  "ways": [
+   {
+    "id": 699305846,
+    "class": "motorway_link",
+    "ref": "",
+    "name": "",
+    "destination": "Rancagua;Doñihue;Coltauco",
+    "oneway": true,
+    "heading": 196.8
+   }
+  ],
+  "clearance": [
+   24.0,
+   24.0
+  ]
+ },
+ {
+  "id": 700672458,
+  "kind": "booth",
+  "lat": -34.4655636,
+  "lon": -70.8983521,
+  "tags": {
+   "barrier": "toll_booth",
+   "currency:CLP": "yes",
+   "foot": "yes",
+   "motor_vehicle": "yes",
+   "opening_hours": "24/7",
+   "payment:cash": "yes",
+   "payment:coins": "yes"
+  },
+  "ways": [
+   {
+    "id": 55778865,
+    "class": "motorway_link",
+    "ref": "",
+    "name": "",
+    "destination": "San Antonio;Pelequén",
+    "oneway": true,
+    "heading": 284.6
+   }
+  ],
+  "clearance": [
+   24.0,
+   16.6
+  ]
+ },
+ {
+  "id": 700672595,
+  "kind": "booth",
+  "lat": -34.4659766,
+  "lon": -70.8971471,
+  "tags": {
+   "barrier": "toll_booth",
+   "currency:CLP": "yes",
+   "motor_vehicle": "yes",
+   "opening_hours": "24/7",
+   "payment:cash": "yes",
+   "payment:coins": "yes"
+  },
+  "ways": [
+   {
+    "id": 55778893,
+    "class": "motorway_link",
+    "ref": "",
+    "name": "",
+    "destination": "San Antonio;Pelequén",
+    "oneway": true,
+    "heading": 108.4
+   }
+  ],
+  "clearance": [
+   24.0,
+   24.0
+  ]
+ },
+ {
+  "id": 726965010,
+  "kind": "booth",
+  "lat": -34.5528041,
+  "lon": -70.9617953,
+  "tags": {
+   "barrier": "toll_booth"
+  },
+  "ways": [
+   {
+    "id": 700771009,
+    "class": "motorway_link",
+    "ref": "",
+    "name": "",
+    "destination": "El Tambo;La Paloma",
+    "oneway": true,
+    "heading": 43.6
+   }
+  ],
+  "clearance": [
+   6.1,
+   15.9
+  ]
+ },
+ {
+  "id": 726965123,
+  "kind": "booth",
+  "lat": -34.5743842,
+  "lon": -70.9727472,
+  "tags": {
+   "barrier": "toll_booth"
+  },
+  "ways": [
+   {
+    "id": 690829676,
+    "class": "motorway_link",
+    "ref": "",
+    "name": "",
+    "destination": "San Fernando",
+    "oneway": true,
+    "heading": 294.6
+   }
+  ],
+  "clearance": [
+   24.0,
+   24.0
+  ]
+ },
+ {
+  "id": 726966165,
+  "kind": "booth",
+  "lat": -34.5517005,
+  "lon": -70.9614342,
+  "tags": {
+   "barrier": "toll_booth",
+   "fee": "yes"
+  },
+  "ways": [
+   {
+    "id": 58675198,
+    "class": "motorway_link",
+    "ref": "",
+    "name": "",
+    "destination": "El Tambo;La Paloma",
+    "oneway": true,
+    "heading": 294.9
+   }
+  ],
+  "clearance": [
+   9.8,
+   24.0
+  ]
+ },
+ {
+  "id": 800117192,
+  "kind": "booth",
+  "lat": -41.2767467,
+  "lon": -73.0073612,
+  "tags": {
+   "barrier": "toll_booth"
+  },
+  "ways": [
+   {
+    "id": 65606503,
+    "class": "motorway_link",
+    "ref": "",
+    "name": "",
+    "destination": "Llanquihue",
+    "oneway": true,
+    "heading": 4.4
+   }
+  ],
+  "clearance": [
+   4.9,
+   24.0
+  ]
+ },
+ {
+  "id": 801247129,
+  "kind": "booth",
+  "lat": -41.2562588,
+  "lon": -73.0204609,
+  "tags": {
+   "barrier": "toll_booth"
+  },
+  "ways": [
+   {
+    "id": 65761692,
+    "class": "motorway_link",
+    "ref": "",
+    "name": "",
+    "destination": "Llanquihue;Loncotoro",
+    "oneway": true,
+    "heading": 326.1
+   }
+  ],
+  "clearance": [
+   9.8,
+   24.0
+  ]
+ },
+ {
+  "id": 801247271,
+  "kind": "booth",
+  "lat": -41.2547001,
+  "lon": -73.0232772,
+  "tags": {
+   "barrier": "toll_booth"
+  },
+  "ways": [
+   {
+    "id": 965452036,
+    "class": "motorway_link",
+    "ref": "",
+    "name": "",
+    "destination": "Llanquihue",
+    "oneway": true,
+    "heading": 136.2
+   }
+  ],
+  "clearance": [
+   6.8,
+   10.6
+  ]
+ },
+ {
+  "id": 801260694,
+  "kind": "booth",
+  "lat": -41.2721763,
+  "lon": -73.0074254,
+  "tags": {
+   "barrier": "toll_booth"
+  },
+  "ways": [
+   {
+    "id": 65763692,
+    "class": "motorway_link",
+    "ref": "",
+    "name": "",
+    "destination": "Llanquihue;Molino Viejo",
+    "oneway": true,
+    "heading": 186.8
+   }
+  ],
+  "clearance": [
+   6.0,
+   24.0
+  ]
+ },
+ {
+  "id": 801676737,
+  "kind": "booth",
+  "lat": -41.2193111,
+  "lon": -73.0525572,
+  "tags": {
+   "barrier": "toll_booth"
+  },
+  "ways": [
+   {
+    "id": 25026889,
+    "class": "motorway_link",
+    "ref": "",
+    "name": "",
+    "destination": "Fresia;Totoral;Lago Llanquihue",
+    "oneway": true,
+    "heading": 341.2
+   }
+  ],
+  "clearance": [
+   6.7,
+   24.0
+  ]
+ },
+ {
+  "id": 804034814,
+  "kind": "booth",
+  "lat": -38.9912933,
+  "lon": -72.6468763,
+  "tags": {
+   "barrier": "toll_booth"
+  },
+  "ways": [
+   {
+    "id": 66340787,
+    "class": "motorway_link",
+    "ref": "",
+    "name": "",
+    "destination": "Toltén;Pitrufquén",
+    "oneway": true,
+    "heading": 31.0
+   }
+  ],
+  "clearance": [
+   5.1,
+   15.6
+  ]
+ },
+ {
+  "id": 812339606,
+  "kind": "booth",
+  "lat": -41.4384969,
+  "lon": -72.9564093,
+  "tags": {
+   "barrier": "toll_booth"
+  },
+  "ways": [
+   {
+    "id": 967602929,
+    "class": "motorway_link",
+    "ref": "",
+    "name": "",
+    "destination": "Puerto Montt",
+    "oneway": true,
+    "heading": 189.5
+   }
+  ],
+  "clearance": [
+   24.0,
+   9.8
+  ]
+ },
+ {
+  "id": 812366998,
+  "kind": "booth",
+  "lat": -41.3334347,
+  "lon": -72.9878258,
+  "tags": {
+   "barrier": "toll_booth",
+   "name": "Peaje Puerto Varas",
+   "operator": "National Government"
+  },
+  "ways": [
+   {
+    "id": 732736911,
+    "class": "secondary",
+    "ref": "V-57",
+    "name": "Acceso Sur a Puerto Varas",
+    "destination": "",
+    "oneway": true,
+    "heading": 19.8
+   }
+  ],
+  "clearance": [
+   24.0,
+   24.0
+  ]
+ },
+ {
+  "id": 889424786,
+  "kind": "booth",
+  "lat": -33.6733561,
+  "lon": -71.1676366,
+  "tags": {
+   "barrier": "toll_booth",
+   "name": "Peaje Variante Melipilla"
+  },
+  "ways": [
+   {
+    "id": 921539348,
+    "class": "primary",
+    "ref": "G-60",
+    "name": "Variante Melipilla",
+    "destination": "",
+    "oneway": false,
+    "heading": 186.3
+   }
+  ],
+  "clearance": [
+   24.0,
+   24.0
+  ]
+ },
+ {
+  "id": 939364985,
+  "kind": "booth",
+  "lat": -38.7751498,
+  "lon": -72.5812827,
+  "tags": {
+   "barrier": "toll_booth"
+  },
+  "ways": [
+   {
+    "id": 911631079,
+    "class": "motorway_link",
+    "ref": "",
+    "name": "",
+    "destination": "Cunco;Padre de las Casas",
+    "oneway": true,
+    "heading": 276.9
+   }
+  ],
+  "clearance": [
+   11.9,
+   24.0
+  ]
+ },
+ {
+  "id": 959025845,
+  "kind": "booth",
+  "lat": -30.19738,
+  "lon": -71.3879612,
+  "tags": {
+   "barrier": "toll_booth",
+   "lanes": "2",
+   "name": "Peaje Lateral Guanaqueros"
+  },
+  "ways": [
+   {
+    "id": 703233211,
+    "class": "secondary",
+    "ref": "D-410",
+    "name": "Ruta D-410",
+    "destination": "",
+    "oneway": true,
+    "heading": 282.1
+   }
+  ],
+  "clearance": [
+   12.6,
+   24.0
+  ]
+ },
+ {
+  "id": 959025978,
+  "kind": "booth",
+  "lat": -30.351708,
+  "lon": -71.4323314,
+  "tags": {
+   "barrier": "toll_booth",
+   "name": "Peaje Lateral Tongoy Acceso Sur"
+  },
+  "ways": [
+   {
+    "id": 294696741,
+    "class": "secondary",
+    "ref": "D-440",
+    "name": "Ruta D-440",
+    "destination": "",
+    "oneway": true,
+    "heading": 300.0
+   }
+  ],
+  "clearance": [
+   12.8,
+   24.0
+  ]
+ },
+ {
+  "id": 960933812,
+  "kind": "booth",
+  "lat": -40.087391,
+  "lon": -72.8646588,
+  "tags": {
+   "barrier": "toll_booth"
+  },
+  "ways": [
+   {
+    "id": 972690955,
+    "class": "motorway_link",
+    "ref": "",
+    "name": "",
+    "destination": "Valdivia;Paillaco",
+    "oneway": true,
+    "heading": 189.6
+   }
+  ],
+  "clearance": [
+   7.6,
+   24.0
+  ]
+ },
+ {
+  "id": 967459410,
+  "kind": "booth",
+  "lat": -35.4893656,
+  "lon": -71.6592708,
+  "tags": {
+   "barrier": "toll_booth"
+  },
+  "ways": [
+   {
+    "id": 1111916352,
+    "class": "motorway_link",
+    "ref": "",
+    "name": "",
+    "destination": "Unihue;Duao",
+    "oneway": true,
+    "heading": 90.5
+   }
+  ],
+  "clearance": [
+   22.7,
+   24.0
+  ]
+ },
+ {
+  "id": 968141993,
+  "kind": "booth",
+  "lat": -36.7229958,
+  "lon": -72.2744063,
+  "tags": {
+   "barrier": "toll_booth"
+  },
+  "ways": [
+   {
+    "id": 83203141,
+    "class": "motorway_link",
+    "ref": "",
+    "name": "",
+    "destination": "Bulnes Norte;Larqui",
+    "oneway": true,
+    "heading": 233.5
+   }
+  ],
+  "clearance": [
+   24.0,
+   24.0
+  ]
+ },
+ {
+  "id": 979045538,
+  "kind": "booth",
+  "lat": -39.3588348,
+  "lon": -72.639728,
+  "tags": {
+   "barrier": "toll_booth"
+  },
+  "ways": [
+   {
+    "id": 974688155,
+    "class": "motorway_link",
+    "ref": "",
+    "name": "",
+    "destination": "Loncoche;Cuesta Lastarria",
+    "oneway": true,
+    "heading": 220.5
+   }
+  ],
+  "clearance": [
+   14.8,
+   24.0
+  ]
+ },
+ {
+  "id": 985870804,
+  "kind": "booth",
+  "lat": -37.0440971,
+  "lon": -72.3716281,
+  "tags": {
+   "barrier": "toll_booth",
+   "name": "Peaje Lateral Cabrero"
+  },
+  "ways": [
+   {
+    "id": 980568662,
+    "class": "motorway_link",
+    "ref": "",
+    "name": "",
+    "destination": "Concepción;Cabrero;Yungay",
+    "oneway": true,
+    "heading": 9.9
+   }
+  ],
+  "clearance": [
+   6.3,
+   24.0
+  ]
+ },
+ {
+  "id": 1001230974,
+  "kind": "booth",
+  "lat": -30.7074816,
+  "lon": -71.4888892,
+  "tags": {
+   "barrier": "toll_booth"
+  },
+  "ways": [
+   {
+    "id": 1085110429,
+    "class": "trunk",
+    "ref": "45",
+    "name": "Ruta 45",
+    "destination": "",
+    "oneway": true,
+    "heading": 22.6
+   }
+  ],
+  "clearance": [
+   24.0,
+   24.0
+  ]
+ },
+ {
+  "id": 1021788130,
+  "kind": "booth",
+  "lat": -41.1200835,
+  "lon": -73.0625585,
+  "tags": {
+   "barrier": "toll_booth",
+   "name": "Toll Booth Frutillar",
+   "operator": "Peaje Lateral Frutillar"
+  },
+  "ways": [
+   {
+    "id": 962632628,
+    "class": "motorway_link",
+    "ref": "",
+    "name": "",
+    "destination": "Frutillar;Tegualda;Puerto Octay",
+    "oneway": true,
+    "heading": 356.4
+   }
+  ],
+  "clearance": [
+   6.0,
+   24.0
+  ]
+ },
+ {
+  "id": 1028381887,
+  "kind": "booth",
+  "lat": -37.5315875,
+  "lon": -72.3250597,
+  "tags": {
+   "barrier": "toll_booth"
+  },
+  "ways": [
+   {
+    "id": 979580461,
+    "class": "motorway_link",
+    "ref": "",
+    "name": "",
+    "destination": "Los Ángeles sur",
+    "oneway": true,
+    "heading": 342.3
+   }
+  ],
+  "clearance": [
+   24.0,
+   24.0
+  ]
+ },
+ {
+  "id": 1028608420,
+  "kind": "booth",
+  "lat": -37.4859742,
+  "lon": -72.4041955,
+  "tags": {
+   "barrier": "toll_booth",
+   "name": "Peaje Lateral Los Ángeles"
+  },
+  "ways": [
+   {
+    "id": 979804146,
+    "class": "motorway_link",
+    "ref": "",
+    "name": "",
+    "destination": "Los Ángeles centro;Angol",
+    "oneway": true,
+    "heading": 352.3
+   }
+  ],
+  "clearance": [
+   6.2,
+   24.0
+  ]
+ },
+ {
+  "id": 1028608662,
+  "kind": "booth",
+  "lat": -37.4817627,
+  "lon": -72.4051777,
+  "tags": {
+   "barrier": "toll_booth",
+   "name": "Peaje Lateral Los Ángeles"
+  },
+  "ways": [
+   {
+    "id": 979804143,
+    "class": "motorway_link",
+    "ref": "",
+    "name": "",
+    "destination": "Los Ángeles centro;Angol",
+    "oneway": true,
+    "heading": 174.2
+   }
+  ],
+  "clearance": [
+   4.4,
+   24.0
+  ]
+ },
+ {
+  "id": 1037850025,
+  "kind": "booth",
+  "lat": -37.5318775,
+  "lon": -72.3280202,
+  "tags": {
+   "barrier": "toll_booth"
+  },
+  "ways": [
+   {
+    "id": 979580458,
+    "class": "motorway_link",
+    "ref": "",
+    "name": "",
+    "destination": "Los Ángeles sur",
+    "oneway": true,
+    "heading": 164.2
+   }
+  ],
+  "clearance": [
+   24.0,
+   6.2
+  ]
+ },
+ {
+  "id": 1043963139,
+  "kind": "booth",
+  "lat": -37.2346094,
+  "lon": -72.3691596,
+  "tags": {
+   "barrier": "toll_booth",
+   "name": "Peaje Lateral Lima"
+  },
+  "ways": [
+   {
+    "id": 617736256,
+    "class": "motorway_link",
+    "ref": "",
+    "name": "",
+    "destination": "Saltos del Laja",
+    "oneway": true,
+    "heading": 341.0
+   }
+  ],
+  "clearance": [
+   24.0,
+   24.0
+  ]
+ },
+ {
+  "id": 1044170677,
+  "kind": "booth",
+  "lat": -37.4427724,
+  "lon": -72.3994956,
+  "tags": {
+   "barrier": "toll_booth",
+   "name": "Peaje Lateral María Dolores"
+  },
+  "ways": [
+   {
+    "id": 1435537767,
+    "class": "motorway_link",
+    "ref": "",
+    "name": "",
+    "destination": "Los Ángeles;María Dolores",
+    "oneway": true,
+    "heading": 78.8
+   }
+  ],
+  "clearance": [
+   24.0,
+   24.0
+  ]
+ },
+ {
+  "id": 1044171079,
+  "kind": "booth",
+  "lat": -37.4384188,
+  "lon": -72.39661,
+  "tags": {
+   "barrier": "toll_booth",
+   "name": "Peaje Lateral María Dolores"
+  },
+  "ways": [
+   {
+    "id": 979804135,
+    "class": "motorway_link",
+    "ref": "",
+    "name": "",
+    "destination": "Los Ángeles;María Dolores",
+    "oneway": true,
+    "heading": 218.1
+   }
+  ],
+  "clearance": [
+   4.8,
+   24.0
+  ]
+ },
+ {
+  "id": 1071540017,
+  "kind": "booth",
+  "lat": -37.3909079,
+  "lon": -72.3615176,
+  "tags": {
+   "barrier": "toll_booth",
+   "name": "Peaje Lateral Rarinco"
+  },
+  "ways": [
+   {
+    "id": 1435549364,
+    "class": "motorway_link",
+    "ref": "",
+    "name": "",
+    "destination": "Los Ángeles norte;Rarinco",
+    "oneway": true,
+    "heading": 11.3
+   }
+  ],
+  "clearance": [
+   4.6,
+   24.0
+  ]
+ },
+ {
+  "id": 1071540137,
+  "kind": "booth",
+  "lat": -37.3886436,
+  "lon": -72.361392,
+  "tags": {
+   "barrier": "toll_booth",
+   "name": "Peaje Lateral Rarinco"
+  },
+  "ways": [
+   {
+    "id": 979822326,
+    "class": "motorway_link",
+    "ref": "",
+    "name": "",
+    "destination": "Los Ángeles norte;Rarinco;Los Tilos",
+    "oneway": true,
+    "heading": 188.6
+   }
+  ],
+  "clearance": [
+   5.2,
+   13.1
+  ]
+ },
+ {
+  "id": 1131731422,
+  "kind": "booth",
+  "lat": -34.607718,
+  "lon": -70.9840859,
+  "tags": {
+   "barrier": "toll_booth"
+  },
+  "ways": [
+   {
+    "id": 1158775926,
+    "class": "motorway_link",
+    "ref": "",
+    "name": "",
+    "destination": "Santa Cruz;San Fernando",
+    "oneway": true,
+    "heading": 68.6
+   }
+  ],
+  "clearance": [
+   15.6,
+   17.8
+  ]
+ },
+ {
+  "id": 1131731427,
+  "kind": "booth",
+  "lat": -34.6056798,
+  "lon": -70.9831236,
+  "tags": {
+   "barrier": "toll_booth"
+  },
+  "ways": [
+   {
+    "id": 1158775928,
+    "class": "motorway_link",
+    "ref": "",
+    "name": "",
+    "destination": "Santa Cruz;San Fernando",
+    "oneway": true,
+    "heading": 218.9
+   }
+  ],
+  "clearance": [
+   6.6,
+   24.0
+  ]
+ },
+ {
+  "id": 1131764742,
+  "kind": "booth",
+  "lat": -34.7143207,
+  "lon": -71.0305636,
+  "tags": {
+   "barrier": "toll_booth"
+  },
+  "ways": [
+   {
+    "id": 1143789456,
+    "class": "motorway_link",
+    "ref": "",
+    "name": "",
+    "destination": "Chimbarongo",
+    "oneway": true,
+    "heading": 201.2
+   }
+  ],
+  "clearance": [
+   6.4,
+   24.0
+  ]
+ },
+ {
+  "id": 1136582956,
+  "kind": "booth",
+  "lat": -34.403547,
+  "lon": -70.8733647,
+  "tags": {
+   "barrier": "toll_booth"
+  },
+  "ways": [
+   {
+    "id": 701477338,
+    "class": "motorway_link",
+    "ref": "",
+    "name": "",
+    "destination": "Malloa;Rengo",
+    "oneway": true,
+    "heading": 28.0
+   }
+  ],
+  "clearance": [
+   6.0,
+   24.0
+  ]
+ },
+ {
+  "id": 1136582973,
+  "kind": "booth",
+  "lat": -34.4000114,
+  "lon": -70.8717459,
+  "tags": {
+   "barrier": "toll_booth",
+   "fee": "yes"
+  },
+  "ways": [
+   {
+    "id": 85581479,
+    "class": "motorway_link",
+    "ref": "",
+    "name": "",
+    "destination": "Malloa;Rengo",
+    "oneway": true,
+    "heading": 207.6
+   }
+  ],
+  "clearance": [
+   4.4,
+   6.0
+  ]
+ },
+ {
+  "id": 1141577732,
+  "kind": "booth",
+  "lat": -41.3163233,
+  "lon": -73.0107404,
+  "tags": {
+   "barrier": "toll_booth"
+  },
+  "ways": [
+   {
+    "id": 1165574572,
+    "class": "motorway_link",
+    "ref": "",
+    "name": "",
+    "destination": "Puerto Varas;Nueva Braunau",
+    "oneway": true,
+    "heading": 167.5
+   }
+  ],
+  "clearance": [
+   11.9,
+   12.4
+  ]
+ },
+ {
+  "id": 1166158995,
+  "kind": "booth",
+  "lat": -36.7283273,
+  "lon": -72.8656445,
+  "tags": {
+   "barrier": "toll_booth"
+  },
+  "ways": [
+   {
+    "id": 30875659,
+    "class": "motorway_link",
+    "ref": "",
+    "name": "",
+    "destination": "Penco",
+    "oneway": true,
+    "heading": 201.8
+   }
+  ],
+  "clearance": [
+   8.5,
+   24.0
+  ]
+ },
+ {
+  "id": 1166159006,
+  "kind": "booth",
+  "lat": -36.7284135,
+  "lon": -72.8653823,
+  "tags": {
+   "barrier": "toll_booth",
+   "name": "Peaje Lateral Rafael"
+  },
+  "ways": [
+   {
+    "id": 448887565,
+    "class": "motorway_link",
+    "ref": "",
+    "name": "",
+    "destination": "Rafael",
+    "oneway": true,
+    "heading": 21.3
+   }
+  ],
+  "clearance": [
+   24.0,
+   8.0
+  ]
+ },
+ {
+  "id": 1167950721,
+  "kind": "booth",
+  "lat": -38.5470383,
+  "lon": -72.4576881,
+  "tags": {
+   "barrier": "toll_booth"
+  },
+  "ways": [
+   {
+    "id": 1141889367,
+    "class": "motorway_link",
+    "ref": "",
+    "name": "",
+    "destination": "Lautaro;Colonia;Lonquimay;Curacautín",
+    "oneway": true,
+    "heading": 340.1
+   }
+  ],
+  "clearance": [
+   6.0,
+   24.0
+  ]
+ },
+ {
+  "id": 1167950893,
+  "kind": "booth",
+  "lat": -38.3628123,
+  "lon": -72.3860188,
+  "tags": {
+   "barrier": "toll_booth",
+   "name": "Púa"
+  },
+  "ways": [
+   {
+    "id": 549104997,
+    "class": "motorway",
+    "ref": "5",
+    "name": "Ruta 5 Sur",
+    "destination": "",
+    "oneway": true,
+    "heading": 187.2
+   }
+  ],
+  "clearance": [
+   24.0,
+   24.0
+  ]
+ },
+ {
+  "id": 1168823913,
+  "kind": "booth",
+  "lat": -39.4804051,
+  "lon": -72.8063395,
+  "tags": {
+   "barrier": "toll_booth"
+  },
+  "ways": [
+   {
+    "id": 974392423,
+    "class": "motorway",
+    "ref": "5",
+    "name": "Ruta 5 Sur",
+    "destination": "",
+    "oneway": true,
+    "heading": 11.6
+   },
+   {
+    "id": 974392424,
+    "class": "motorway",
+    "ref": "5",
+    "name": "Ruta 5 Sur",
+    "destination": "",
+    "oneway": true,
+    "heading": 11.6
+   }
+  ],
+  "clearance": [
+   24.0,
+   24.0
+  ]
+ },
+ {
+  "id": 1168824772,
+  "kind": "booth",
+  "lat": -39.4423023,
+  "lon": -72.7714814,
+  "tags": {
+   "barrier": "toll_booth"
+  },
+  "ways": [
+   {
+    "id": 780598738,
+    "class": "motorway_link",
+    "ref": "",
+    "name": "",
+    "destination": "Panguipulli;Lanco",
+    "oneway": true,
+    "heading": 249.9
+   }
+  ],
+  "clearance": [
+   7.6,
+   24.0
+  ]
+ },
+ {
+  "id": 1168824970,
+  "kind": "booth",
+  "lat": -39.4803649,
+  "lon": -72.806531,
+  "tags": {
+   "barrier": "toll_booth"
+  },
+  "ways": [
+   {
+    "id": 776141634,
+    "class": "motorway",
+    "ref": "5",
+    "name": "Ruta 5 Sur",
+    "destination": "",
+    "oneway": true,
+    "heading": 191.3
+   },
+   {
+    "id": 974392425,
+    "class": "motorway",
+    "ref": "5",
+    "name": "Ruta 5 Sur",
+    "destination": "",
+    "oneway": true,
+    "heading": 191.5
+   }
+  ],
+  "clearance": [
+   24.0,
+   24.0
+  ]
+ },
+ {
+  "id": 1169043525,
+  "kind": "booth",
+  "lat": -40.2281586,
+  "lon": -72.9387108,
+  "tags": {
+   "barrier": "toll_booth",
+   "name": "Peaje de la Unión"
+  },
+  "ways": [
+   {
+    "id": 972393310,
+    "class": "motorway",
+    "ref": "5",
+    "name": "Ruta 5 Sur",
+    "destination": "",
+    "oneway": true,
+    "heading": 21.4
+   },
+   {
+    "id": 972393311,
+    "class": "motorway",
+    "ref": "5",
+    "name": "Ruta 5 Sur",
+    "destination": "",
+    "oneway": true,
+    "heading": 21.3
+   }
+  ],
+  "clearance": [
+   24.0,
+   21.0
+  ]
+ },
+ {
+  "id": 1169043544,
+  "kind": "booth",
+  "lat": -40.2281056,
+  "lon": -72.9388613,
+  "tags": {
+   "barrier": "toll_booth",
+   "name": "Peaje de la Unión"
+  },
+  "ways": [
+   {
+    "id": 972393309,
+    "class": "motorway",
+    "ref": "5",
+    "name": "Ruta 5 Sur",
+    "destination": "",
+    "oneway": true,
+    "heading": 201.4
+   },
+   {
+    "id": 972393312,
+    "class": "motorway",
+    "ref": "5",
+    "name": "Ruta 5 Sur",
+    "destination": "",
+    "oneway": true,
+    "heading": 201.2
+   }
+  ],
+  "clearance": [
+   24.0,
+   24.0
+  ]
+ },
+ {
+  "id": 1169052238,
+  "kind": "booth",
+  "lat": -40.413107,
+  "lon": -73.0017136,
+  "tags": {
+   "barrier": "toll_booth"
+  },
+  "ways": [
+   {
+    "id": 84952284,
+    "class": "motorway_link",
+    "ref": "",
+    "name": "",
+    "destination": "San Pablo",
+    "oneway": true,
+    "heading": 0.9
+   }
+  ],
+  "clearance": [
+   5.2,
+   24.0
+  ]
+ },
+ {
+  "id": 1169173370,
+  "kind": "booth",
+  "lat": -40.9590927,
+  "lon": -73.1338599,
+  "tags": {
+   "barrier": "toll_booth"
+  },
+  "ways": [
+   {
+    "id": 725152006,
+    "class": "motorway",
+    "ref": "5",
+    "name": "Ruta 5 Sur",
+    "destination": "",
+    "oneway": true,
+    "heading": 346.6
+   }
+  ],
+  "clearance": [
+   24.0,
+   21.2
+  ]
+ },
+ {
+  "id": 1169173374,
+  "kind": "booth",
+  "lat": -40.9591174,
+  "lon": -73.1339967,
+  "tags": {
+   "barrier": "toll_booth"
+  },
+  "ways": [
+   {
+    "id": 725152007,
+    "class": "motorway",
+    "ref": "5",
+    "name": "Ruta 5 Sur",
+    "destination": "",
+    "oneway": true,
+    "heading": 166.5
+   }
+  ],
+  "clearance": [
+   24.0,
+   20.1
+  ]
+ },
+ {
+  "id": 1169178315,
+  "kind": "booth",
+  "lat": -41.0091428,
+  "lon": -73.1203322,
+  "tags": {
+   "barrier": "toll_booth"
+  },
+  "ways": [
+   {
+    "id": 24944744,
+    "class": "motorway_link",
+    "ref": "",
+    "name": "",
+    "destination": "Casma",
+    "oneway": true,
+    "heading": 9.3
+   }
+  ],
+  "clearance": [
+   6.1,
+   8.7
+  ]
+ },
+ {
+  "id": 1172468534,
+  "kind": "booth",
+  "lat": -35.0955768,
+  "lon": -71.3196019,
+  "tags": {
+   "barrier": "toll_booth"
+  },
+  "ways": [
+   {
+    "id": 698430712,
+    "class": "motorway_link",
+    "ref": "",
+    "name": "",
+    "destination": "Molina",
+    "oneway": true,
+    "heading": 32.8
+   }
+  ],
+  "clearance": [
+   6.3,
+   24.0
+  ]
+ },
+ {
+  "id": 1172468602,
+  "kind": "booth",
+  "lat": -35.093077,
+  "lon": -71.3181118,
+  "tags": {
+   "barrier": "toll_booth"
+  },
+  "ways": [
+   {
+    "id": 698430709,
+    "class": "motorway_link",
+    "ref": "",
+    "name": "",
+    "destination": "Molina",
+    "oneway": true,
+    "heading": 211.8
+   }
+  ],
+  "clearance": [
+   6.5,
+   24.0
+  ]
+ },
+ {
+  "id": 1180098111,
+  "kind": "booth",
+  "lat": -34.1839305,
+  "lon": -70.7884345,
+  "tags": {
+   "barrier": "toll_booth"
+  },
+  "ways": [
+   {
+    "id": 699305837,
+    "class": "motorway_link",
+    "ref": "",
+    "name": "",
+    "destination": "Rancagua;Doñihue;Coltauco",
+    "oneway": true,
+    "heading": 32.7
+   }
+  ],
+  "clearance": [
+   24.0,
+   5.1
+  ]
+ },
+ {
+  "id": 1197204235,
+  "kind": "booth",
+  "lat": -34.3466703,
+  "lon": -70.8407249,
+  "tags": {
+   "barrier": "toll_booth"
+  },
+  "ways": [
+   {
+    "id": 1030680528,
+    "class": "motorway_link",
+    "ref": "",
+    "name": "",
+    "destination": "Rosario;Quinta de Tilcoco",
+    "oneway": true,
+    "heading": 25.3
+   }
+  ],
+  "clearance": [
+   5.5,
+   19.2
+  ]
+ },
+ {
+  "id": 1197290227,
+  "kind": "booth",
+  "lat": -34.281973,
+  "lon": -70.8186788,
+  "tags": {
+   "barrier": "toll_booth",
+   "fee": "yes"
+  },
+  "ways": [
+   {
+    "id": 103701606,
+    "class": "motorway_link",
+    "ref": "",
+    "name": "",
+    "destination": "Requínoa;El Abra",
+    "oneway": true,
+    "heading": 205.0
+   }
+  ],
+  "clearance": [
+   5.4,
+   7.2
+  ]
+ },
+ {
+  "id": 1197291417,
+  "kind": "booth",
+  "lat": -34.3459699,
+  "lon": -70.8407553,
+  "tags": {
+   "barrier": "toll_booth",
+   "fee": "yes"
+  },
+  "ways": [
+   {
+    "id": 103701675,
+    "class": "motorway_link",
+    "ref": "",
+    "name": "",
+    "destination": "Rosario;Quinta de Tilcoco",
+    "oneway": true,
+    "heading": 205.4
+   }
+  ],
+  "clearance": [
+   5.6,
+   24.0
+  ]
+ },
+ {
+  "id": 1197293536,
+  "kind": "booth",
+  "lat": -34.2889863,
+  "lon": -70.8219051,
+  "tags": {
+   "barrier": "toll_booth"
+  },
+  "ways": [
+   {
+    "id": 103701678,
+    "class": "motorway_link",
+    "ref": "",
+    "name": "",
+    "destination": "Requínoa;El Abra",
+    "oneway": true,
+    "heading": 12.4
+   }
+  ],
+  "clearance": [
+   7.7,
+   24.0
+  ]
+ },
+ {
+  "id": 1357203481,
+  "kind": "booth",
+  "lat": -37.7042233,
+  "lon": -72.2574727,
+  "tags": {
+   "barrier": "toll_booth"
+  },
+  "ways": [
+   {
+    "id": 698143399,
+    "class": "motorway_link",
+    "ref": "",
+    "name": "",
+    "destination": "Mulchén",
+    "oneway": true,
+    "heading": 195.9
+   }
+  ],
+  "clearance": [
+   3.9,
+   24.0
+  ]
+ },
+ {
+  "id": 1406550505,
+  "kind": "booth",
+  "lat": -38.5583616,
+  "lon": -71.4977345,
+  "tags": {
+   "barrier": "toll_booth",
+   "name": "Peaje Troncal Las Raíces"
+  },
+  "ways": [
+   {
+    "id": 1276146885,
+    "class": "trunk",
+    "ref": "181",
+    "name": "Ruta 181 CH",
+    "destination": "",
+    "oneway": true,
+    "heading": 137.2
+   }
+  ],
+  "clearance": [
+   24.0,
+   24.0
+  ]
+ },
+ {
+  "id": 1424652327,
+  "kind": "booth",
+  "lat": -40.3221367,
+  "lon": -72.9867863,
+  "tags": {
+   "barrier": "toll_booth",
+   "name": "Toll Booth Rio Bueno"
+  },
+  "ways": [
+   {
+    "id": 701987720,
+    "class": "motorway_link",
+    "ref": "",
+    "name": "",
+    "destination": "La Unión;Río Bueno",
+    "oneway": true,
+    "heading": 22.4
+   }
+  ],
+  "clearance": [
+   4.2,
+   19.5
+  ]
+ },
+ {
+  "id": 1438009145,
+  "kind": "booth",
+  "lat": -33.4729639,
+  "lon": -71.5992211,
+  "tags": {
+   "barrier": "toll_booth",
+   "name": "Peaje Lateral Las Cruces"
+  },
+  "ways": [
+   {
+    "id": 1428205067,
+    "class": "primary",
+    "ref": "G-984",
+    "name": "Avenida Las Cruces Norte",
+    "destination": "",
+    "oneway": false,
+    "heading": 201.3
+   }
+  ],
+  "clearance": [
+   24.0,
+   21.7
+  ]
+ },
+ {
+  "id": 1450348598,
+  "kind": "booth",
+  "lat": -31.4201452,
+  "lon": -71.5707088,
+  "tags": {
+   "barrier": "toll_booth",
+   "name": "Peaje Puerto Oscuro",
+   "name:es": "Peaje Combarbalá"
+  },
+  "ways": [
+   {
+    "id": 1084042846,
+    "class": "motorway",
+    "ref": "5",
+    "name": "Ruta 5 Norte",
+    "destination": "",
+    "oneway": true,
+    "heading": 336.7
+   }
+  ],
+  "clearance": [
+   24.0,
+   24.0
+  ]
+ },
+ {
+  "id": 1450353534,
+  "kind": "booth",
+  "lat": -31.4201993,
+  "lon": -71.5708345,
+  "tags": {
+   "barrier": "toll_booth",
+   "name": "Peaje Puerto Oscuro",
+   "name:es": "Peaje Combarbalá"
+  },
+  "ways": [
+   {
+    "id": 1084042843,
+    "class": "motorway",
+    "ref": "5",
+    "name": "Ruta 5 Norte",
+    "destination": "",
+    "oneway": true,
+    "heading": 156.2
+   }
+  ],
+  "clearance": [
+   24.0,
+   24.0
+  ]
+ },
+ {
+  "id": 1462311530,
+  "kind": "booth",
+  "lat": -32.9013035,
+  "lon": -71.2458149,
+  "tags": {
+   "barrier": "toll_booth"
+  },
+  "ways": [
+   {
+    "id": 1057246022,
+    "class": "motorway_link",
+    "ref": "",
+    "name": "",
+    "destination": "Quillota",
+    "oneway": true,
+    "heading": 261.2
+   }
+  ],
+  "clearance": [
+   7.6,
+   24.0
+  ]
+ },
+ {
+  "id": 1462325851,
+  "kind": "booth",
+  "lat": -32.902746,
+  "lon": -71.2493956,
+  "tags": {
+   "barrier": "toll_booth"
+  },
+  "ways": [
+   {
+    "id": 1057246012,
+    "class": "motorway_link",
+    "ref": "",
+    "name": "",
+    "destination": "La Calera",
+    "oneway": true,
+    "heading": 259.7
+   }
+  ],
+  "clearance": [
+   24.0,
+   24.0
+  ]
+ },
+ {
+  "id": 1474285645,
+  "kind": "booth",
+  "lat": -40.9014005,
+  "lon": -73.1522459,
+  "tags": {
+   "barrier": "toll_booth"
+  },
+  "ways": [
+   {
+    "id": 84657203,
+    "class": "motorway_link",
+    "ref": "",
+    "name": "",
+    "destination": "Purranque",
+    "oneway": true,
+    "heading": 169.8
+   }
+  ],
+  "clearance": [
+   6.1,
+   24.0
+  ]
+ },
+ {
+  "id": 1502159436,
+  "kind": "booth",
+  "lat": -32.1749622,
+  "lon": -71.5206745,
+  "tags": {
+   "barrier": "toll_booth",
+   "name": "Peaje Pichidangui",
+   "name:es": "Peaje Pichidangui"
+  },
+  "ways": [
+   {
+    "id": 1551759666,
+    "class": "motorway",
+    "ref": "5",
+    "name": "Ruta 5 Norte",
+    "destination": "",
+    "oneway": true,
+    "heading": 14.0
+   }
+  ],
+  "clearance": [
+   6.5,
+   6.3
+  ]
+ },
+ {
+  "id": 1502159456,
+  "kind": "booth",
+  "lat": -32.1748955,
+  "lon": -71.5210594,
+  "tags": {
+   "barrier": "toll_booth",
+   "name": "Peaje Pichidangui",
+   "name:es": "Peaje Pichidangui"
+  },
+  "ways": [
+   {
+    "id": 1551759671,
+    "class": "motorway",
+    "ref": "5",
+    "name": "Ruta 5 Norte",
+    "destination": "",
+    "oneway": true,
+    "heading": 194.7
+   }
+  ],
+  "clearance": [
+   6.3,
+   24.0
+  ]
+ },
+ {
+  "id": 1551964055,
+  "kind": "gantry",
+  "lat": -35.2097346,
+  "lon": -71.4112065,
+  "tags": {
+   "highway": "toll_gantry",
+   "phone": "+56 73 411519"
+  },
+  "ways": [
+   {
+    "id": 1027437480,
+    "class": "motorway",
+    "ref": "5",
+    "name": "Ruta 5 Sur",
+    "destination": "",
+    "oneway": true,
+    "heading": 36.3
+   }
+  ],
+  "clearance": [
+   24.0,
+   8.1
+  ]
+ },
+ {
+  "id": 1552704940,
+  "kind": "booth",
+  "lat": -35.694987,
+  "lon": -71.6861696,
+  "tags": {
+   "barrier": "toll_booth"
+  },
+  "ways": [
+   {
+    "id": 141859355,
+    "class": "motorway_link",
+    "ref": "",
+    "name": "",
+    "destination": "Villa Alegre",
+    "oneway": true,
+    "heading": 229.0
+   }
+  ],
+  "clearance": [
+   24.0,
+   24.0
+  ]
+ },
+ {
+  "id": 1573336768,
+  "kind": "booth",
+  "lat": -20.4955947,
+  "lon": -70.1617172,
+  "tags": {
+   "barrier": "toll_booth"
+  },
+  "ways": [
+   {
+    "id": 512491595,
+    "class": "motorway",
+    "ref": "1",
+    "name": "Ruta 1",
+    "destination": "",
+    "oneway": true,
+    "heading": 191.9
+   }
+  ],
+  "clearance": [
+   24.0,
+   24.0
+  ]
+ },
+ {
+  "id": 1738234909,
+  "kind": "booth",
+  "lat": -38.5223505,
+  "lon": -72.4562621,
+  "tags": {
+   "barrier": "toll_booth"
+  },
+  "ways": [
+   {
+    "id": 161864307,
+    "class": "motorway_link",
+    "ref": "",
+    "name": "",
+    "destination": "Lautaro",
+    "oneway": true,
+    "heading": 109.8
+   }
+  ],
+  "clearance": [
+   24.0,
+   24.0
+  ]
+ },
+ {
+  "id": 1743802090,
+  "kind": "booth",
+  "lat": -35.1334373,
+  "lon": -71.3546897,
+  "tags": {
+   "barrier": "toll_booth"
+  },
+  "ways": [
+   {
+    "id": 101533864,
+    "class": "motorway_link",
+    "ref": "",
+    "name": "",
+    "destination": "Pulmodón;Itahue",
+    "oneway": true,
+    "heading": 232.1
+   }
+  ],
+  "clearance": [
+   6.3,
+   24.0
+  ]
+ },
+ {
+  "id": 1768291863,
+  "kind": "booth",
+  "lat": -36.7477844,
+  "lon": -72.2854257,
+  "tags": {
+   "barrier": "toll_booth"
+  },
+  "ways": [
+   {
+    "id": 83204616,
+    "class": "motorway_link",
+    "ref": "",
+    "name": "",
+    "destination": "Bulnes",
+    "oneway": true,
+    "heading": 200.9
+   }
+  ],
+  "clearance": [
+   10.8,
+   24.0
+  ]
+ },
+ {
+  "id": 1815464312,
+  "kind": "booth",
+  "lat": -39.3593342,
+  "lon": -72.6209284,
+  "tags": {
+   "barrier": "toll_booth"
+  },
+  "ways": [
+   {
+    "id": 25755121,
+    "class": "motorway_link",
+    "ref": "",
+    "name": "",
+    "destination": "Loncoche",
+    "oneway": true,
+    "heading": 331.5
+   }
+  ],
+  "clearance": [
+   24.0,
+   24.0
+  ]
+ },
+ {
+  "id": 1876506401,
+  "kind": "booth",
+  "lat": -37.1738779,
+  "lon": -72.3916537,
+  "tags": {
+   "barrier": "toll_booth",
+   "name": "Peaje Lateral Laja"
+  },
+  "ways": [
+   {
+    "id": 1429630896,
+    "class": "motorway_link",
+    "ref": "",
+    "name": "",
+    "destination": "Laja;Las Tejas",
+    "oneway": true,
+    "heading": 5.8
+   }
+  ],
+  "clearance": [
+   5.2,
+   24.0
+  ]
+ },
+ {
+  "id": 1887510312,
+  "kind": "booth",
+  "lat": -41.4384549,
+  "lon": -72.9566338,
+  "tags": {
+   "barrier": "toll_booth"
+  },
+  "ways": [
+   {
+    "id": 967602928,
+    "class": "motorway",
+    "ref": "5",
+    "name": "Ruta 5 Sur",
+    "destination": "",
+    "oneway": true,
+    "heading": 195.2
+   }
+  ],
+  "clearance": [
+   9.6,
+   24.0
+  ]
+ },
+ {
+  "id": 1915926904,
+  "kind": "booth",
+  "lat": -38.2379562,
+  "lon": -72.3559126,
+  "tags": {
+   "barrier": "toll_booth"
+  },
+  "ways": [
+   {
+    "id": 976102526,
+    "class": "motorway_link",
+    "ref": "",
+    "name": "",
+    "destination": "Victoria;Lonquimay",
+    "oneway": true,
+    "heading": 296.8
+   }
+  ],
+  "clearance": [
+   24.0,
+   24.0
+  ]
+ },
+ {
+  "id": 1917607498,
+  "kind": "booth",
+  "lat": -35.8371078,
+  "lon": -71.6318513,
+  "tags": {
+   "barrier": "toll_booth"
+  },
+  "ways": [
+   {
+    "id": 698358541,
+    "class": "motorway_link",
+    "ref": "",
+    "name": "",
+    "destination": "Linares;Palmilla",
+    "oneway": true,
+    "heading": 152.7
+   }
+  ],
+  "clearance": [
+   5.5,
+   24.0
+  ]
+ },
+ {
+  "id": 1919595942,
+  "kind": "booth",
+  "lat": -23.3105635,
+  "lon": -70.4190548,
+  "tags": {
+   "barrier": "toll_booth",
+   "name": "Peaje Troncal Ruta 1"
+  },
+  "ways": [
+   {
+    "id": 1137325571,
+    "class": "motorway",
+    "ref": "1",
+    "name": "Ruta 1",
+    "destination": "",
+    "oneway": true,
+    "heading": 189.8
+   },
+   {
+    "id": 1137325573,
+    "class": "motorway",
+    "ref": "1",
+    "name": "Ruta 1",
+    "destination": "",
+    "oneway": true,
+    "heading": 190.3
+   }
+  ],
+  "clearance": [
+   24.0,
+   18.1
+  ]
+ },
+ {
+  "id": 1919595943,
+  "kind": "booth",
+  "lat": -23.3106054,
+  "lon": -70.4189837,
+  "tags": {
+   "barrier": "toll_booth",
+   "name": "Peaje Troncal Ruta 1"
+  },
+  "ways": [
+   {
+    "id": 1137325570,
+    "class": "motorway",
+    "ref": "1",
+    "name": "Ruta 1",
+    "destination": "",
+    "oneway": true,
+    "heading": 10.5
+   }
+  ],
+  "clearance": [
+   24.0,
+   24.0
+  ]
+ },
+ {
+  "id": 1928059436,
+  "kind": "booth",
+  "lat": -38.2511174,
+  "lon": -72.3591274,
+  "tags": {
+   "barrier": "toll_booth"
+  },
+  "ways": [
+   {
+    "id": 976102530,
+    "class": "motorway_link",
+    "ref": "",
+    "name": "",
+    "destination": "Quino;Victoria",
+    "oneway": true,
+    "heading": 190.7
+   }
+  ],
+  "clearance": [
+   4.2,
+   24.0
+  ]
+ },
+ {
+  "id": 1938951638,
+  "kind": "booth",
+  "lat": -27.3481742,
+  "lon": -70.6363754,
+  "tags": {
+   "barrier": "toll_booth",
+   "charge": "2600 CLP",
+   "currency:CLP": "yes",
+   "name": "Peaje Puerto Viejo",
+   "payment:cash": "yes"
+  },
+  "ways": [
+   {
+    "id": 698806067,
+    "class": "motorway",
+    "ref": "5",
+    "name": "Ruta 5 Norte",
+    "destination": "",
+    "oneway": true,
+    "heading": 253.3
+   }
+  ],
+  "clearance": [
+   24.0,
+   24.0
+  ]
+ },
+ {
+  "id": 1938951646,
+  "kind": "booth",
+  "lat": -27.3482936,
+  "lon": -70.6363335,
+  "tags": {
+   "barrier": "toll_booth",
+   "charge": "2600 CLP",
+   "currency:CLP": "yes",
+   "name": "Peaje Puerto Viejo",
+   "name:es": "Peaje Puerto Viejo",
+   "payment:cash": "yes"
+  },
+  "ways": [
+   {
+    "id": 698806065,
+    "class": "motorway",
+    "ref": "5",
+    "name": "Ruta 5 Norte",
+    "destination": "",
+    "oneway": true,
+    "heading": 73.2
+   }
+  ],
+  "clearance": [
+   24.0,
+   24.0
+  ]
+ },
+ {
+  "id": 1946795899,
+  "kind": "booth",
+  "lat": -33.2357344,
+  "lon": -70.7592174,
+  "tags": {
+   "barrier": "toll_booth",
+   "charge": "200CLP motorcycle;700CLP motocar;1400CLP hgv",
+   "check_date": "2024-04-25",
+   "fee": "yes",
+   "name": "Peaje Lampa"
+  },
+  "ways": [
+   {
+    "id": 664889503,
+    "class": "motorway",
+    "ref": "5",
+    "name": "Ruta 5 Norte",
+    "destination": "",
+    "oneway": true,
+    "heading": 159.2
+   }
+  ],
+  "clearance": [
+   10.6,
+   20.8
+  ]
+ },
+ {
+  "id": 1946795918,
+  "kind": "booth",
+  "lat": -33.2355669,
+  "lon": -70.7586049,
+  "tags": {
+   "barrier": "toll_booth",
+   "charge": "200CLP motorcycle;700CLP motocar;1400CLP hgv",
+   "check_date": "2024-04-25",
+   "fee": "yes",
+   "name": "Peaje Lampa"
+  },
+  "ways": [
+   {
+    "id": 664889501,
+    "class": "motorway",
+    "ref": "5",
+    "name": "Ruta 5 Norte",
+    "destination": "",
+    "oneway": true,
+    "heading": 339.2
+   }
+  ],
+  "clearance": [
+   11.2,
+   24.0
+  ]
+ },
+ {
+  "id": 1949636338,
+  "kind": "booth",
+  "lat": -27.9970728,
+  "lon": -70.5659163,
+  "tags": {
+   "barrier": "toll_booth",
+   "charge": "2600 CLP",
+   "currency:CLP": "yes",
+   "name": "Peaje Totoral",
+   "payment:cash": "yes"
+  },
+  "ways": [
+   {
+    "id": 513467807,
+    "class": "motorway",
+    "ref": "5",
+    "name": "Ruta 5 Norte",
+    "destination": "Vallenar",
+    "oneway": true,
+    "heading": 196.8
+   }
+  ],
+  "clearance": [
+   24.0,
+   24.0
+  ]
+ },
+ {
+  "id": 1949636339,
+  "kind": "booth",
+  "lat": -27.9971144,
+  "lon": -70.5657554,
+  "tags": {
+   "barrier": "toll_booth",
+   "charge": "2600 CLP",
+   "currency:CLP": "yes",
+   "name": "Peaje Totoral",
+   "payment:cash": "yes"
+  },
+  "ways": [
+   {
+    "id": 513467808,
+    "class": "motorway",
+    "ref": "5",
+    "name": "Ruta 5 Norte",
+    "destination": "Copiapó",
+    "oneway": true,
+    "heading": 16.7
+   }
+  ],
+  "clearance": [
+   24.0,
+   24.0
+  ]
+ },
+ {
+  "id": 1955740434,
+  "kind": "booth",
+  "lat": -33.439602,
+  "lon": -70.607946,
+  "tags": {
+   "barrier": "toll_booth"
+  },
+  "ways": [
+   {
+    "id": 77924928,
+    "class": "service",
+    "ref": "",
+    "name": "",
+    "destination": "",
+    "oneway": true,
+    "heading": 182.2
+   }
+  ],
+  "clearance": [
+   24.0,
+   24.0
+  ]
+ },
+ {
+  "id": 1970134247,
+  "kind": "booth",
+  "lat": -30.4081909,
+  "lon": -71.4455377,
+  "tags": {
+   "barrier": "toll_booth"
+  },
+  "ways": [
+   {
+    "id": 1085899823,
+    "class": "motorway",
+    "ref": "5",
+    "name": "Ruta 5 Norte",
+    "destination": "",
+    "oneway": true,
+    "heading": 199.0
+   }
+  ],
+  "clearance": [
+   24.0,
+   24.0
+  ]
+ },
+ {
+  "id": 1970135049,
+  "kind": "booth",
+  "lat": -30.4082186,
+  "lon": -71.4454017,
+  "tags": {
+   "barrier": "toll_booth"
+  },
+  "ways": [
+   {
+    "id": 199697394,
+    "class": "motorway",
+    "ref": "5",
+    "name": "Ruta 5 Norte",
+    "destination": "",
+    "oneway": true,
+    "heading": 19.8
+   }
+  ],
+  "clearance": [
+   24.0,
+   24.0
+  ]
+ },
+ {
+  "id": 1975904302,
+  "kind": "booth",
+  "lat": -31.4460798,
+  "lon": -71.5612496,
+  "tags": {
+   "barrier": "toll_booth"
+  },
+  "ways": [
+   {
+    "id": 704083802,
+    "class": "primary",
+    "ref": "D-71",
+    "name": "Ruta D-71",
+    "destination": "",
+    "oneway": true,
+    "heading": 79.0
+   }
+  ],
+  "clearance": [
+   24.0,
+   7.0
+  ]
+ },
+ {
+  "id": 1975916928,
+  "kind": "booth",
+  "lat": -23.4515623,
+  "lon": -70.4312199,
+  "tags": {
+   "barrier": "toll_booth",
+   "name": "Peaje Lateral Acceso Ruta 1 Sector Aeropuerto"
+  },
+  "ways": [
+   {
+    "id": 1137634922,
+    "class": "tertiary",
+    "ref": "",
+    "name": "Aeropuerto Andrés Sabella Gálvez",
+    "destination": "",
+    "oneway": true,
+    "heading": 96.5
+   }
+  ],
+  "clearance": [
+   2.9,
+   24.0
+  ]
+ },
+ {
+  "id": 1982180056,
+  "kind": "booth",
+  "lat": -23.4486453,
+  "lon": -70.4402564,
+  "tags": {
+   "barrier": "toll_booth"
+  },
+  "ways": [
+   {
+    "id": 1122502401,
+    "class": "service",
+    "ref": "",
+    "name": "",
+    "destination": "",
+    "oneway": false,
+    "heading": 276.0
+   },
+   {
+    "id": 1185813075,
+    "class": "service",
+    "ref": "",
+    "name": "",
+    "destination": "",
+    "oneway": false,
+    "heading": 276.0
+   }
+  ],
+  "clearance": [
+   24.0,
+   24.0
+  ]
+ },
+ {
+  "id": 2077631034,
+  "kind": "gantry",
+  "lat": -33.3685816,
+  "lon": -70.6991042,
+  "tags": {
+   "highway": "toll_gantry",
+   "name": "PA17 - 14 de la Fama - Américo Vespucio Norte",
+   "ref": "PA17"
+  },
+  "ways": [
+   {
+    "id": 697052783,
+    "class": "motorway",
+    "ref": "5",
+    "name": "Autopista Central",
+    "destination": "",
+    "oneway": true,
+    "heading": 339.7
+   }
+  ],
+  "clearance": [
+   24.0,
+   24.0
+  ]
+ },
+ {
+  "id": 2096993283,
+  "kind": "booth",
+  "lat": -27.3655163,
+  "lon": -70.9526905,
+  "tags": {
+   "barrier": "toll_booth",
+   "currency:CLP": "yes",
+   "payment:cash": "yes"
+  },
+  "ways": [
+   {
+    "id": 199713910,
+    "class": "unclassified",
+    "ref": "",
+    "name": "camino a Playa La Virgen",
+    "destination": "",
+    "oneway": false,
+    "heading": 229.8
+   },
+   {
+    "id": 1098361465,
+    "class": "unclassified",
+    "ref": "",
+    "name": "camino a Playa La Virgen",
+    "destination": "",
+    "oneway": false,
+    "heading": 265.4
+   }
+  ],
+  "clearance": [
+   24.0,
+   24.0
+  ]
+ },
+ {
+  "id": 2281476484,
+  "kind": "booth",
+  "lat": -20.4956151,
+  "lon": -70.1615943,
+  "tags": {
+   "barrier": "toll_booth"
+  },
+  "ways": [
+   {
+    "id": 512491596,
+    "class": "motorway",
+    "ref": "1",
+    "name": "Ruta 1",
+    "destination": "",
+    "oneway": true,
+    "heading": 11.8
+   }
+  ],
+  "clearance": [
+   24.0,
+   19.5
+  ]
+ },
+ {
+  "id": 2297549389,
+  "kind": "booth",
+  "lat": -35.6035971,
+  "lon": -71.0566707,
+  "tags": {
+   "barrier": "toll_booth",
+   "operator": "CONAF",
+   "source": "GPS"
+  },
+  "ways": []
+ },
+ {
+  "id": 2337678382,
+  "kind": "booth",
+  "lat": -32.9733503,
+  "lon": -71.3026736,
+  "tags": {
+   "barrier": "toll_booth"
+  },
+  "ways": [
+   {
+    "id": 1057359733,
+    "class": "motorway_link",
+    "ref": "",
+    "name": "",
+    "destination": "Viña del Mar;Valparaíso",
+    "oneway": true,
+    "heading": 204.2
+   }
+  ],
+  "clearance": [
+   10.6,
+   24.0
+  ]
+ },
+ {
+  "id": 2372472658,
+  "kind": "booth",
+  "lat": -32.875029,
+  "lon": -71.2307811,
+  "tags": {
+   "barrier": "toll_booth"
+  },
+  "ways": [
+   {
+    "id": 1057246037,
+    "class": "motorway_link",
+    "ref": "",
+    "name": "",
+    "destination": "Los Andes",
+    "oneway": true,
+    "heading": 3.3
+   }
+  ],
+  "clearance": [
+   14.8,
+   19.1
+  ]
+ },
+ {
+  "id": 2372472714,
+  "kind": "booth",
+  "lat": -32.875537,
+  "lon": -71.2316313,
+  "tags": {
+   "barrier": "toll_booth"
+  },
+  "ways": [
+   {
+    "id": 1057246038,
+    "class": "motorway_link",
+    "ref": "",
+    "name": "",
+    "destination": "Quillota;La Palma",
+    "oneway": true,
+    "heading": 188.1
+   }
+  ],
+  "clearance": [
+   16.1,
+   24.0
+  ]
+ },
+ {
+  "id": 2391019974,
+  "kind": "booth",
+  "lat": -32.7695139,
+  "lon": -70.7038138,
+  "tags": {
+   "barrier": "toll_booth",
+   "operator": "Autopista Los Andes"
+  },
+  "ways": [
+   {
+    "id": 1060583620,
+    "class": "trunk_link",
+    "ref": "",
+    "name": "",
+    "destination": "Los Andes;Paso Los Libertadores",
+    "oneway": true,
+    "heading": 113.1
+   }
+  ],
+  "clearance": [
+   5.8,
+   24.0
+  ]
+ },
+ {
+  "id": 2391020972,
+  "kind": "booth",
+  "lat": -32.7692545,
+  "lon": -70.7035843,
+  "tags": {
+   "barrier": "toll_booth",
+   "operator": "Autopista Los Andes"
+  },
+  "ways": [
+   {
+    "id": 1060583623,
+    "class": "trunk_link",
+    "ref": "",
+    "name": "",
+    "destination": "San Felipe;Auco",
+    "oneway": true,
+    "heading": 294.1
+   }
+  ],
+  "clearance": [
+   6.1,
+   24.0
+  ]
+ },
+ {
+  "id": 2444845826,
+  "kind": "booth",
+  "lat": -40.5794194,
+  "lon": -73.098143,
+  "tags": {
+   "barrier": "toll_booth"
+  },
+  "ways": [
+   {
+    "id": 701741924,
+    "class": "motorway_link",
+    "ref": "",
+    "name": "",
+    "destination": "Osorno;Puyehue",
+    "oneway": true,
+    "heading": 179.2
+   }
+  ],
+  "clearance": [
+   9.4,
+   6.8
+  ]
+ },
+ {
+  "id": 2451587257,
+  "kind": "booth",
+  "lat": -33.4005961,
+  "lon": -71.4976724,
+  "tags": {
+   "barrier": "toll_booth",
+   "name": "Peaje Troncal F-90"
+  },
+  "ways": [
+   {
+    "id": 1428205065,
+    "class": "trunk",
+    "ref": "F-90-G",
+    "name": "Ruta F-90-G",
+    "destination": "",
+    "oneway": false,
+    "heading": 49.2
+   }
+  ],
+  "clearance": [
+   23.4,
+   24.0
+  ]
+ },
+ {
+  "id": 2486323474,
+  "kind": "gantry",
+  "lat": -33.3876805,
+  "lon": -70.5429258,
+  "tags": {
+   "highway": "toll_gantry",
+   "name": "P07 Estoril - Las Tranqueras",
+   "ref": "P07"
+  },
+  "ways": [
+   {
+    "id": 693347724,
+    "class": "motorway",
+    "ref": "",
+    "name": "Avenida Presidente Kennedy",
+    "destination": "",
+    "oneway": true,
+    "heading": 244.5
+   }
+  ],
+  "clearance": [
+   16.8,
+   6.5
+  ]
+ },
+ {
+  "id": 2490264555,
+  "kind": "gantry",
+  "lat": -33.5478986,
+  "lon": -70.6970069,
+  "tags": {
+   "highway": "toll_gantry",
+   "name": "PA7 - Las Acacias - Américo Vespucio",
+   "ref": "PA7"
+  },
+  "ways": [
+   {
+    "id": 39515486,
+    "class": "motorway",
+    "ref": "5",
+    "name": "Autopista Central",
+    "destination": "",
+    "oneway": true,
+    "heading": 53.3
+   }
+  ],
+  "clearance": [
+   24.0,
+   13.7
+  ]
+ },
+ {
+  "id": 2490264558,
+  "kind": "gantry",
+  "lat": -33.5476268,
+  "lon": -70.696839,
+  "tags": {
+   "highway": "toll_gantry",
+   "name": "PA8 - Américo Vespucio - Las Acacias",
+   "ref": "PA8"
+  },
+  "ways": [
+   {
+    "id": 15725234,
+    "class": "motorway",
+    "ref": "5",
+    "name": "Autopista Central",
+    "destination": "",
+    "oneway": true,
+    "heading": 234.8
+   }
+  ],
+  "clearance": [
+   15.6,
+   24.0
+  ]
+ },
+ {
+  "id": 2545317626,
+  "kind": "booth",
+  "lat": -33.4254078,
+  "lon": -70.6252968,
+  "tags": {
+   "barrier": "toll_booth"
+  },
+  "ways": [
+   {
+    "id": 48549802,
+    "class": "residential",
+    "ref": "",
+    "name": "Carlos Reed",
+    "destination": "",
+    "oneway": true,
+    "heading": 268.6
+   }
+  ],
+  "clearance": [
+   24.0,
+   24.0
+  ]
+ },
+ {
+  "id": 2563054763,
+  "kind": "booth",
+  "lat": -35.5662339,
+  "lon": -71.6980111,
+  "tags": {
+   "barrier": "toll_booth"
+  },
+  "ways": [
+   {
+    "id": 52120644,
+    "class": "motorway_link",
+    "ref": "",
+    "name": "",
+    "destination": "Colbún;Bobadilla",
+    "oneway": true,
+    "heading": 258.3
+   }
+  ],
+  "clearance": [
+   24.0,
+   5.7
+  ]
+ },
+ {
+  "id": 2567414987,
+  "kind": "booth",
+  "lat": -37.3840332,
+  "lon": -73.3399163,
+  "tags": {
+   "barrier": "toll_booth",
+   "name": "Peaje Curanilahue"
+  },
+  "ways": [
+   {
+    "id": 1035205741,
+    "class": "motorway",
+    "ref": "160",
+    "name": "Ruta 160",
+    "destination": "",
+    "oneway": true,
+    "heading": 192.4
+   }
+  ],
+  "clearance": [
+   24.0,
+   15.9
+  ]
+ },
+ {
+  "id": 2567414989,
+  "kind": "booth",
+  "lat": -37.384059,
+  "lon": -73.339757,
+  "tags": {
+   "barrier": "toll_booth",
+   "name": "Peaje Curanilahue"
+  },
+  "ways": [
+   {
+    "id": 1035205739,
+    "class": "motorway",
+    "ref": "160",
+    "name": "Ruta 160",
+    "destination": "",
+    "oneway": true,
+    "heading": 12.5
+   }
+  ],
+  "clearance": [
+   23.1,
+   24.0
+  ]
+ },
+ {
+  "id": 2569095512,
+  "kind": "booth",
+  "lat": -37.5744563,
+  "lon": -73.4152311,
+  "tags": {
+   "barrier": "toll_booth",
+   "name": "Peaje Pilpilco"
+  },
+  "ways": [
+   {
+    "id": 256390937,
+    "class": "motorway",
+    "ref": "160",
+    "name": "Ruta 160",
+    "destination": "",
+    "oneway": true,
+    "heading": 14.4
+   }
+  ],
+  "clearance": [
+   23.2,
+   24.0
+  ]
+ },
+ {
+  "id": 2612857718,
+  "kind": "gantry",
+  "lat": -33.4264381,
+  "lon": -70.669833,
+  "tags": {
+   "highway": "toll_gantry",
+   "name": "P05 Vivaceta - Carrascal",
+   "ref": "P05"
+  },
+  "ways": [
+   {
+    "id": 979445156,
+    "class": "motorway",
+    "ref": "",
+    "name": "Autopista Costanera Norte",
+    "destination": "",
+    "oneway": true,
+    "heading": 294.4
+   }
+  ],
+  "clearance": [
+   24.0,
+   20.8
+  ]
+ },
+ {
+  "id": 2620071295,
+  "kind": "booth",
+  "lat": -34.5905275,
+  "lon": -70.9695005,
+  "tags": {
+   "barrier": "toll_booth"
+  },
+  "ways": [
+   {
+    "id": 85621123,
+    "class": "motorway_link",
+    "ref": "",
+    "name": "",
+    "destination": "Roma;San Fernando",
+    "oneway": true,
+    "heading": 224.0
+   }
+  ],
+  "clearance": [
+   4.9,
+   17.9
+  ]
+ },
+ {
+  "id": 2899126820,
+  "kind": "booth",
+  "lat": -41.5890296,
+  "lon": -73.2334716,
+  "tags": {
+   "barrier": "toll_booth"
+  },
+  "ways": [
+   {
+    "id": 286265514,
+    "class": "motorway_link",
+    "ref": "",
+    "name": "",
+    "destination": "Calbuco;Salto Grande",
+    "oneway": true,
+    "heading": 238.2
+   }
+  ],
+  "clearance": [
+   7.6,
+   12.5
+  ]
+ },
+ {
+  "id": 2899136716,
+  "kind": "booth",
+  "lat": -41.5894053,
+  "lon": -73.2332983,
+  "tags": {
+   "barrier": "toll_booth"
+  },
+  "ways": [
+   {
+    "id": 701734712,
+    "class": "motorway_link",
+    "ref": "",
+    "name": "",
+    "destination": "Puerto Montt",
+    "oneway": true,
+    "heading": 57.3
+   }
+  ],
+  "clearance": [
+   7.5,
+   13.3
+  ]
+ },
+ {
+  "id": 2899137036,
+  "kind": "booth",
+  "lat": -41.6170846,
+  "lon": -73.2737068,
+  "tags": {
+   "barrier": "toll_booth"
+  },
+  "ways": [
+   {
+    "id": 967873383,
+    "class": "motorway",
+    "ref": "5",
+    "name": "Ruta 5 Sur",
+    "destination": "",
+    "oneway": true,
+    "heading": 34.8
+   },
+   {
+    "id": 967873396,
+    "class": "motorway",
+    "ref": "5",
+    "name": "Ruta 5 Sur",
+    "destination": "",
+    "oneway": true,
+    "heading": 35.3
+   }
+  ],
+  "clearance": [
+   24.0,
+   24.0
+  ]
+ },
+ {
+  "id": 2899137037,
+  "kind": "booth",
+  "lat": -41.6169937,
+  "lon": -73.27386,
+  "tags": {
+   "barrier": "toll_booth"
+  },
+  "ways": [
+   {
+    "id": 967873385,
+    "class": "motorway",
+    "ref": "5",
+    "name": "Ruta 5 Sur",
+    "destination": "",
+    "oneway": true,
+    "heading": 214.8
+   },
+   {
+    "id": 967873397,
+    "class": "motorway",
+    "ref": "5",
+    "name": "Ruta 5 Sur",
+    "destination": "",
+    "oneway": true,
+    "heading": 214.9
+   }
+  ],
+  "clearance": [
+   24.0,
+   24.0
+  ]
+ },
+ {
+  "id": 2948768935,
+  "kind": "gantry",
+  "lat": -33.3944443,
+  "lon": -70.6033861,
+  "tags": {
+   "highway": "toll_gantry",
+   "name": "P2.2 Puente Lo Saldes - Centenario",
+   "ref": "P2.2"
+  },
+  "ways": [
+   {
+    "id": 1376403337,
+    "class": "motorway",
+    "ref": "",
+    "name": "Autopista Costanera Norte",
+    "destination": "",
+    "oneway": true,
+    "heading": 26.9
+   }
+  ],
+  "clearance": [
+   14.0,
+   24.0
+  ]
+ },
+ {
+  "id": 2951662070,
+  "kind": "gantry",
+  "lat": -33.3758198,
+  "lon": -70.5426489,
+  "tags": {
+   "highway": "toll_gantry",
+   "name": "P01 Puente La Dehesa - Gran Vía",
+   "ref": "P01"
+  },
+  "ways": [
+   {
+    "id": 453556400,
+    "class": "motorway",
+    "ref": "",
+    "name": "Autopista Costanera Norte",
+    "destination": "",
+    "oneway": true,
+    "heading": 301.4
+   }
+  ],
+  "clearance": [
+   24.0,
+   24.0
+  ]
+ },
+ {
+  "id": 2963473313,
+  "kind": "booth",
+  "lat": -41.5169794,
+  "lon": -73.0777778,
+  "tags": {
+   "barrier": "toll_booth"
+  },
+  "ways": [
+   {
+    "id": 292806427,
+    "class": "motorway_link",
+    "ref": "",
+    "name": "",
+    "destination": "Puerto Montt",
+    "oneway": true,
+    "heading": 58.2
+   }
+  ],
+  "clearance": [
+   8.6,
+   24.0
+  ]
+ },
+ {
+  "id": 2972280091,
+  "kind": "booth",
+  "lat": -41.5166876,
+  "lon": -73.0781859,
+  "tags": {
+   "barrier": "toll_booth"
+  },
+  "ways": [
+   {
+    "id": 292806431,
+    "class": "motorway_link",
+    "ref": "",
+    "name": "",
+    "destination": "Trapén;Chinquihue;Aeropuerto",
+    "oneway": true,
+    "heading": 240.2
+   }
+  ],
+  "clearance": [
+   7.1,
+   24.0
+  ]
+ },
+ {
+  "id": 3040237629,
+  "kind": "booth",
+  "lat": -33.4396035,
+  "lon": -70.6078882,
+  "tags": {
+   "barrier": "toll_booth"
+  },
+  "ways": [
+   {
+    "id": 299942732,
+    "class": "service",
+    "ref": "",
+    "name": "",
+    "destination": "",
+    "oneway": true,
+    "heading": 326.3
+   }
+  ],
+  "clearance": [
+   24.0,
+   24.0
+  ]
+ },
+ {
+  "id": 3044494467,
+  "kind": "booth",
+  "lat": -34.9766111,
+  "lon": -71.2057379,
+  "tags": {
+   "barrier": "toll_booth"
+  },
+  "ways": [
+   {
+    "id": 40182260,
+    "class": "motorway_link",
+    "ref": "",
+    "name": "",
+    "destination": "Curicó;Aguas Negras",
+    "oneway": true,
+    "heading": 237.8
+   }
+  ],
+  "clearance": [
+   4.7,
+   2.9
+  ]
+ },
+ {
+  "id": 3241339769,
+  "kind": "gantry",
+  "lat": -33.4081406,
+  "lon": -70.5997632,
+  "tags": {
+   "highway": "toll_gantry",
+   "name": "P8.1 Las Tranqueras - Costanera Norte (Longitud 5,46 Kms)",
+   "ref": "P8.1"
+  },
+  "ways": [
+   {
+    "id": 693347738,
+    "class": "motorway",
+    "ref": "",
+    "name": "Avenida Presidente Kennedy",
+    "destination": "",
+    "oneway": true,
+    "heading": 268.0
+   }
+  ],
+  "clearance": [
+   24.0,
+   3.8
+  ]
+ },
+ {
+  "id": 3327057923,
+  "kind": "booth",
+  "lat": -32.9006808,
+  "lon": -70.2489099,
+  "tags": {
+   "barrier": "toll_booth",
+   "name": "Peaje Troncal Cristo Redentor"
+  },
+  "ways": [
+   {
+    "id": 697673847,
+    "class": "trunk",
+    "ref": "60",
+    "name": "Ruta 60 CH",
+    "destination": "",
+    "oneway": true,
+    "heading": 83.4
+   }
+  ],
+  "clearance": [
+   24.0,
+   24.0
+  ]
+ },
+ {
+  "id": 3359418518,
+  "kind": "booth",
+  "lat": -29.0867108,
+  "lon": -70.917138,
+  "tags": {
+   "barrier": "toll_booth",
+   "charge": "2900 CLP",
+   "currency:CLP": "yes"
+  },
+  "ways": [
+   {
+    "id": 693679316,
+    "class": "motorway",
+    "ref": "5",
+    "name": "Ruta 5 Norte",
+    "destination": "",
+    "oneway": true,
+    "heading": 191.2
+   }
+  ],
+  "clearance": [
+   24.0,
+   18.6
+  ]
+ },
+ {
+  "id": 3399239749,
+  "kind": "booth",
+  "lat": -37.3556968,
+  "lon": -72.8402306,
+  "tags": {
+   "barrier": "toll_booth",
+   "currency:CLP": "yes",
+   "name": "Peaje San Roque",
+   "payment:cash": "yes",
+   "payment:coins": "yes"
+  },
+  "ways": [
+   {
+    "id": 796697891,
+    "class": "trunk",
+    "ref": "156",
+    "name": "Ruta de la Madera",
+    "destination": "",
+    "oneway": false,
+    "heading": 127.7
+   }
+  ],
+  "clearance": [
+   24.0,
+   24.0
+  ]
+ },
+ {
+  "id": 3440247872,
+  "kind": "booth",
+  "lat": -38.5583197,
+  "lon": -71.4976714,
+  "tags": {
+   "barrier": "toll_booth",
+   "name": "Peaje Troncal Las Raíces"
+  },
+  "ways": [
+   {
+    "id": 1276146888,
+    "class": "trunk",
+    "ref": "181",
+    "name": "Ruta 181 CH",
+    "destination": "",
+    "oneway": true,
+    "heading": 321.6
+   }
+  ],
+  "clearance": [
+   24.0,
+   24.0
+  ]
+ },
+ {
+  "id": 3479601467,
+  "kind": "booth",
+  "lat": -23.4538418,
+  "lon": -70.1251861,
+  "tags": {
+   "barrier": "toll_booth"
+  },
+  "ways": [
+   {
+    "id": 1125037886,
+    "class": "motorway",
+    "ref": "5",
+    "name": "Ruta 5 Norte",
+    "destination": "",
+    "oneway": true,
+    "heading": 264.3
+   }
+  ],
+  "clearance": [
+   24.0,
+   24.0
+  ]
+ },
+ {
+  "id": 3479601468,
+  "kind": "booth",
+  "lat": -23.4539561,
+  "lon": -70.1251753,
+  "tags": {
+   "barrier": "toll_booth"
+  },
+  "ways": [
+   {
+    "id": 1125037887,
+    "class": "motorway",
+    "ref": "5",
+    "name": "Ruta 5 Norte",
+    "destination": "",
+    "oneway": true,
+    "heading": 84.5
+   }
+  ],
+  "clearance": [
+   24.0,
+   24.0
+  ]
+ },
+ {
+  "id": 3498336636,
+  "kind": "booth",
+  "lat": -37.1492396,
+  "lon": -73.1741414,
+  "tags": {
+   "barrier": "toll_booth",
+   "name": "Peaje Chivilingo"
+  },
+  "ways": [
+   {
+    "id": 1216668392,
+    "class": "motorway",
+    "ref": "160",
+    "name": "Ruta 160",
+    "destination": "",
+    "oneway": true,
+    "heading": 50.1
+   }
+  ],
+  "clearance": [
+   24.0,
+   24.0
+  ]
+ },
+ {
+  "id": 3498336637,
+  "kind": "booth",
+  "lat": -37.149071,
+  "lon": -73.174323,
+  "tags": {
+   "barrier": "toll_booth",
+   "name": "Peaje Chivilingo"
+  },
+  "ways": [
+   {
+    "id": 1216668395,
+    "class": "motorway",
+    "ref": "160",
+    "name": "Ruta 160",
+    "destination": "",
+    "oneway": true,
+    "heading": 229.2
+   }
+  ],
+  "clearance": [
+   24.0,
+   24.0
+  ]
+ },
+ {
+  "id": 4249905414,
+  "kind": "booth",
+  "lat": -33.9078062,
+  "lon": -70.7314403,
+  "tags": {
+   "barrier": "toll_booth",
+   "name": "Peaje Angostura"
+  },
+  "ways": [
+   {
+    "id": 512169602,
+    "class": "motorway",
+    "ref": "5",
+    "name": "Ruta 5 Sur",
+    "destination": "",
+    "oneway": true,
+    "heading": 137.6
+   }
+  ],
+  "clearance": [
+   13.0,
+   22.4
+  ]
+ },
+ {
+  "id": 4273727995,
+  "kind": "booth",
+  "lat": -33.340624,
+  "lon": -71.3666726,
+  "tags": {
+   "barrier": "toll_booth"
+  },
+  "ways": [
+   {
+    "id": 1194283458,
+    "class": "motorway_link",
+    "ref": "",
+    "name": "",
+    "destination": "Algarrobo",
+    "oneway": true,
+    "heading": 119.2
+   }
+  ],
+  "clearance": [
+   6.6,
+   16.4
+  ]
+ },
+ {
+  "id": 4291821777,
+  "kind": "booth",
+  "lat": -29.3710086,
+  "lon": -71.073152,
+  "tags": {
+   "barrier": "toll_booth",
+   "charge": "2900 CLP",
+   "currency:CLP": "yes",
+   "name": "Peaje Punta Colorada",
+   "name:es": "Peaje Punta Colorada"
+  },
+  "ways": [
+   {
+    "id": 1089957677,
+    "class": "motorway",
+    "ref": "5",
+    "name": "Ruta 5 Norte",
+    "destination": "",
+    "oneway": true,
+    "heading": 240.6
+   }
+  ],
+  "clearance": [
+   24.0,
+   24.0
+  ]
+ },
+ {
+  "id": 4340554528,
+  "kind": "booth",
+  "lat": -29.3711049,
+  "lon": -71.0730829,
+  "tags": {
+   "barrier": "toll_booth",
+   "charge": "2900 CLP",
+   "currency:CLP": "yes",
+   "name": "Peaje Punta Colorada",
+   "name:es": "Peaje Punta Colorada"
+  },
+  "ways": [
+   {
+    "id": 1089957678,
+    "class": "motorway",
+    "ref": "5",
+    "name": "Ruta 5 Norte",
+    "destination": "",
+    "oneway": true,
+    "heading": 59.7
+   }
+  ],
+  "clearance": [
+   24.0,
+   19.5
+  ]
+ },
+ {
+  "id": 4340572600,
+  "kind": "booth",
+  "lat": -29.0867398,
+  "lon": -70.9169494,
+  "tags": {
+   "barrier": "toll_booth",
+   "charge": "2900 CLP",
+   "currency:CLP": "yes",
+   "name": "Peaje Cachiyuyo Troncal"
+  },
+  "ways": [
+   {
+    "id": 693679320,
+    "class": "motorway",
+    "ref": "5",
+    "name": "Ruta 5 Norte",
+    "destination": "",
+    "oneway": true,
+    "heading": 10.9
+   }
+  ],
+  "clearance": [
+   24.0,
+   24.0
+  ]
+ },
+ {
+  "id": 4399757534,
+  "kind": "gantry",
+  "lat": -33.469011,
+  "lon": -70.6562428,
+  "tags": {
+   "highway": "toll_gantry",
+   "name": "PA31 - Carlos Valdovinos - Alameda",
+   "ref": "PA31"
+  },
+  "ways": [
+   {
+    "id": 694309004,
+    "class": "motorway",
+    "ref": "5",
+    "name": "Autopista Central",
+    "destination": "",
+    "oneway": true,
+    "heading": 358.2
+   },
+   {
+    "id": 694309005,
+    "class": "motorway",
+    "ref": "5",
+    "name": "Autopista Central",
+    "destination": "",
+    "oneway": true,
+    "heading": 357.7
+   }
+  ],
+  "clearance": [
+   24.0,
+   8.8
+  ]
+ },
+ {
+  "id": 4455202302,
+  "kind": "gantry",
+  "lat": -33.483359,
+  "lon": -70.7530939,
+  "tags": {
+   "highway": "toll_gantry",
+   "name": "P1 Ruta 78 - Santa Elena",
+   "ref": "P1"
+  },
+  "ways": [
+   {
+    "id": 448513067,
+    "class": "motorway",
+    "ref": "70",
+    "name": "Autopista Vespucio Norte",
+    "destination": "",
+    "oneway": true,
+    "heading": 335.4
+   }
+  ],
+  "clearance": [
+   24.0,
+   6.5
+  ]
+ },
+ {
+  "id": 4491781304,
+  "kind": "booth",
+  "lat": -30.330342,
+  "lon": -71.2441308,
+  "tags": {
+   "barrier": "toll_booth",
+   "currency:CLP": "yes",
+   "payment:cash": "yes"
+  },
+  "ways": [
+   {
+    "id": 1109717550,
+    "class": "motorway",
+    "ref": "43",
+    "name": "Ruta 43",
+    "destination": "",
+    "oneway": true,
+    "heading": 351.9
+   }
+  ],
+  "clearance": [
+   24.0,
+   21.1
+  ]
+ },
+ {
+  "id": 4503134946,
+  "kind": "booth",
+  "lat": -33.9074017,
+  "lon": -70.7309078,
+  "tags": {
+   "barrier": "toll_booth",
+   "name": "Peaje Angostura"
+  },
+  "ways": [
+   {
+    "id": 512169603,
+    "class": "motorway",
+    "ref": "5",
+    "name": "Ruta 5 Sur",
+    "destination": "",
+    "oneway": true,
+    "heading": 316.8
+   }
+  ],
+  "clearance": [
+   12.6,
+   24.0
+  ]
+ },
+ {
+  "id": 4505353301,
+  "kind": "booth",
+  "lat": -36.5245114,
+  "lon": -72.0724981,
+  "tags": {
+   "barrier": "toll_booth",
+   "name": "Lateral Cocharcas",
+   "operator": "Talca Chillán Sociedad Concesionaria S.A."
+  },
+  "ways": [
+   {
+    "id": 1576950143,
+    "class": "primary",
+    "ref": "N-50",
+    "name": "Ruta N-50",
+    "destination": "",
+    "oneway": true,
+    "heading": 312.8
+   }
+  ],
+  "clearance": [
+   12.4,
+   24.0
+  ]
+ },
+ {
+  "id": 4517994981,
+  "kind": "gantry",
+  "lat": -36.7301375,
+  "lon": -72.8557451,
+  "tags": {
+   "charge": "4300 CLP",
+   "highway": "toll_gantry",
+   "name": "Peaje Troncal Agua Amarilla"
+  },
+  "ways": [
+   {
+    "id": 793713810,
+    "class": "motorway",
+    "ref": "152",
+    "name": "Ruta del Itata",
+    "destination": "",
+    "oneway": true,
+    "heading": 271.4
+   }
+  ],
+  "clearance": [
+   24.0,
+   24.0
+  ]
+ },
+ {
+  "id": 4517994983,
+  "kind": "gantry",
+  "lat": -36.7302235,
+  "lon": -72.8557478,
+  "tags": {
+   "charge": "4300 CLP",
+   "highway": "toll_gantry",
+   "name": "Peaje Troncal Agua Amarilla"
+  },
+  "ways": [
+   {
+    "id": 1034549594,
+    "class": "motorway",
+    "ref": "152",
+    "name": "Ruta del Itata",
+    "destination": "",
+    "oneway": true,
+    "heading": 91.0
+   }
+  ],
+  "clearance": [
+   24.0,
+   24.0
+  ]
+ },
+ {
+  "id": 4700308404,
+  "kind": "booth",
+  "lat": -35.577199,
+  "lon": -71.7066412,
+  "tags": {
+   "barrier": "toll_booth"
+  },
+  "ways": [
+   {
+    "id": 476441970,
+    "class": "motorway_link",
+    "ref": "",
+    "name": "",
+    "destination": "San Javier Norte",
+    "oneway": true,
+    "heading": 230.8
+   }
+  ],
+  "clearance": [
+   24.0,
+   3.7
+  ]
+ },
+ {
+  "id": 4896317049,
+  "kind": "gantry",
+  "lat": -34.7961018,
+  "lon": -71.0481615,
+  "tags": {
+   "access": "no",
+   "fixme": "No puesto en marcha aún",
+   "highway": "toll_gantry"
+  },
+  "ways": [
+   {
+    "id": 567645206,
+    "class": "motorway",
+    "ref": "5",
+    "name": "Ruta 5 Sur",
+    "destination": "",
+    "oneway": true,
+    "heading": 15.4
+   }
+  ],
+  "clearance": [
+   24.0,
+   11.6
+  ]
+ },
+ {
+  "id": 4896317197,
+  "kind": "booth",
+  "lat": -34.8006523,
+  "lon": -71.0496354,
+  "tags": {
+   "barrier": "toll_booth"
+  },
+  "ways": [
+   {
+    "id": 85667168,
+    "class": "motorway_link",
+    "ref": "",
+    "name": "",
+    "destination": "Quinta;Morza",
+    "oneway": true,
+    "heading": 15.2
+   }
+  ],
+  "clearance": [
+   5.7,
+   24.0
+  ]
+ },
+ {
+  "id": 4999156427,
+  "kind": "gantry",
+  "lat": -33.2994711,
+  "lon": -70.6704931,
+  "tags": {
+   "highway": "toll_gantry",
+   "name": "Pórtico 63 Troncal Poniente",
+   "ref": "P63"
+  },
+  "ways": [
+   {
+    "id": 986667192,
+    "class": "motorway",
+    "ref": "77",
+    "name": "Autopista Nororiente",
+    "destination": "",
+    "oneway": true,
+    "heading": 88.7
+   }
+  ],
+  "clearance": [
+   24.0,
+   24.0
+  ]
+ },
+ {
+  "id": 4999156428,
+  "kind": "gantry",
+  "lat": -33.2993811,
+  "lon": -70.6704925,
+  "tags": {
+   "highway": "toll_gantry",
+   "name": "Pórtico 62 Troncal Poniente",
+   "ref": "P62"
+  },
+  "ways": [
+   {
+    "id": 986667195,
+    "class": "motorway",
+    "ref": "77",
+    "name": "Autopista Nororiente",
+    "destination": "",
+    "oneway": true,
+    "heading": 268.7
+   }
+  ],
+  "clearance": [
+   24.0,
+   24.0
+  ]
+ },
+ {
+  "id": 4999156848,
+  "kind": "gantry",
+  "lat": -33.3113867,
+  "lon": -70.6341909,
+  "tags": {
+   "highway": "toll_gantry",
+   "name": "Pórtico 65 Troncal Oriente",
+   "ref": "P65"
+  },
+  "ways": [
+   {
+    "id": 771491832,
+    "class": "motorway",
+    "ref": "77",
+    "name": "Autopista Nororiente",
+    "destination": "",
+    "oneway": true,
+    "heading": 56.7
+   }
+  ],
+  "clearance": [
+   24.0,
+   24.0
+  ]
+ },
+ {
+  "id": 5008518142,
+  "kind": "gantry",
+  "lat": -33.9076152,
+  "lon": -70.7312672,
+  "tags": {
+   "highway": "toll_gantry",
+   "name": "Peaje Angostura"
+  },
+  "ways": [
+   {
+    "id": 563408500,
+    "class": "motorway",
+    "ref": "5",
+    "name": "Ruta 5 Sur",
+    "destination": "",
+    "oneway": true,
+    "heading": 137.8
+   }
+  ],
+  "clearance": [
+   24.0,
+   13.1
+  ]
+ },
+ {
+  "id": 5008518144,
+  "kind": "gantry",
+  "lat": -33.9075996,
+  "lon": -70.7310618,
+  "tags": {
+   "highway": "toll_gantry",
+   "name": "Peaje Angostura"
+  },
+  "ways": [
+   {
+    "id": 987011311,
+    "class": "motorway",
+    "ref": "5",
+    "name": "Ruta 5 Sur",
+    "destination": "",
+    "oneway": true,
+    "heading": 318.1
+   }
+  ],
+  "clearance": [
+   24.0,
+   12.7
+  ]
+ },
+ {
+  "id": 5035918756,
+  "kind": "gantry",
+  "lat": -33.3881842,
+  "lon": -70.6017535,
+  "tags": {
+   "highway": "toll_gantry"
+  },
+  "ways": [
+   {
+    "id": 802365175,
+    "class": "residential",
+    "ref": "",
+    "name": "Avenida Manuel Zañartu",
+    "destination": "",
+    "oneway": false,
+    "heading": 202.8
+   },
+   {
+    "id": 1035844716,
+    "class": "residential",
+    "ref": "",
+    "name": "Avenida Manuel Zañartu",
+    "destination": "",
+    "oneway": false,
+    "heading": 202.8
+   }
+  ],
+  "clearance": [
+   24.0,
+   13.2
+  ]
+ },
+ {
+  "id": 5145133779,
+  "kind": "gantry",
+  "lat": -33.5364729,
+  "lon": -70.7076591,
+  "tags": {
+   "highway": "toll_gantry",
+   "name": "PA20 - Américo Vespucio - Ruta 5 Sur",
+   "ref": "PA20"
+  },
+  "ways": [
+   {
+    "id": 694309036,
+    "class": "motorway",
+    "ref": "",
+    "name": "General Velásquez",
+    "destination": "",
+    "oneway": true,
+    "heading": 192.5
+   }
+  ],
+  "clearance": [
+   24.0,
+   24.0
+  ]
+ },
+ {
+  "id": 5151082242,
+  "kind": "booth",
+  "lat": -36.9602635,
+  "lon": -72.7283823,
+  "tags": {
+   "barrier": "toll_booth",
+   "charge": "3600 CLP",
+   "currency:CLP": "yes",
+   "name": "Peaje Huinanco",
+   "payment:cash": "yes"
+  },
+  "ways": [
+   {
+    "id": 694946629,
+    "class": "motorway",
+    "ref": "146",
+    "name": "Autopista Concepción - Cabrero",
+    "destination": "",
+    "oneway": true,
+    "heading": 281.3
+   }
+  ],
+  "clearance": [
+   24.0,
+   12.8
+  ]
+ },
+ {
+  "id": 5151082243,
+  "kind": "booth",
+  "lat": -36.9603578,
+  "lon": -72.7284072,
+  "tags": {
+   "barrier": "toll_booth",
+   "charge": "3600 CLP",
+   "currency:CLP": "yes",
+   "name": "Peaje Huinanco",
+   "payment:cash": "yes"
+  },
+  "ways": [
+   {
+    "id": 694946626,
+    "class": "motorway",
+    "ref": "146",
+    "name": "Autopista Concepción - Cabrero",
+    "destination": "",
+    "oneway": true,
+    "heading": 101.1
+   }
+  ],
+  "clearance": [
+   18.2,
+   22.3
+  ]
+ },
+ {
+  "id": 5178799370,
+  "kind": "booth",
+  "lat": -37.1113426,
+  "lon": -72.2714105,
+  "tags": {
+   "barrier": "toll_booth",
+   "name": "Peaje Puentes Negros"
+  },
+  "ways": [
+   {
+    "id": 677573912,
+    "class": "primary",
+    "ref": "Q-97-N",
+    "name": "Ruta Q-97-N",
+    "destination": "",
+    "oneway": true,
+    "heading": 109.4
+   }
+  ],
+  "clearance": [
+   24.0,
+   24.0
+  ]
+ },
+ {
+  "id": 5463432177,
+  "kind": "booth",
+  "lat": -34.7960599,
+  "lon": -71.0484888,
+  "tags": {
+   "barrier": "toll_booth"
+  },
+  "ways": [
+   {
+    "id": 1124476320,
+    "class": "motorway",
+    "ref": "5",
+    "name": "Ruta 5 Sur",
+    "destination": "",
+    "oneway": true,
+    "heading": 195.0
+   }
+  ],
+  "clearance": [
+   8.4,
+   24.0
+  ]
+ },
+ {
+  "id": 5497597209,
+  "kind": "camera",
+  "lat": -33.0489036,
+  "lon": -71.576066,
+  "tags": {
+   "direction": "180",
+   "highway": "speed_camera"
+  },
+  "ways": []
+ },
+ {
+  "id": 5508725661,
+  "kind": "booth",
+  "lat": -33.4573556,
+  "lon": -70.8983566,
+  "tags": {
+   "barrier": "toll_booth",
+   "name": "Peaje Troncal Lo Prado"
+  },
+  "ways": [
+   {
+    "id": 549481188,
+    "class": "motorway",
+    "ref": "68",
+    "name": "Ruta 68",
+    "destination": "",
+    "oneway": true,
+    "heading": 72.1
+   },
+   {
+    "id": 1050300923,
+    "class": "footway",
+    "ref": "",
+    "name": "",
+    "destination": "",
+    "oneway": false,
+    "heading": 343.6
+   }
+  ],
+  "clearance": [
+   24.0,
+   23.5
+  ]
+ },
+ {
+  "id": 5516568781,
+  "kind": "gantry",
+  "lat": -33.6050323,
+  "lon": -70.6046629,
+  "tags": {
+   "highway": "toll_gantry",
+   "name": "Tocornal Poniente"
+  },
+  "ways": [
+   {
+    "id": 694311316,
+    "class": "motorway_link",
+    "ref": "",
+    "name": "",
+    "destination": "Puente Alto",
+    "oneway": true,
+    "heading": 173.5
+   },
+   {
+    "id": 1027224847,
+    "class": "motorway_link",
+    "ref": "",
+    "name": "",
+    "destination": "Puente Alto",
+    "oneway": true,
+    "heading": 171.9
+   }
+  ],
+  "clearance": [
+   16.5,
+   8.9
+  ]
+ },
+ {
+  "id": 5521500757,
+  "kind": "gantry",
+  "lat": -33.4828675,
+  "lon": -70.7535733,
+  "tags": {
+   "highway": "toll_gantry",
+   "name": "P17 Los Mares - Ruta 78",
+   "ref": "P17"
+  },
+  "ways": [
+   {
+    "id": 694290468,
+    "class": "motorway",
+    "ref": "70",
+    "name": "Autopista Vespucio Norte",
+    "destination": "",
+    "oneway": true,
+    "heading": 153.5
+   }
+  ],
+  "clearance": [
+   20.4,
+   8.5
+  ]
+ },
+ {
+  "id": 5532689550,
+  "kind": "gantry",
+  "lat": -33.5528306,
+  "lon": -70.8139017,
+  "tags": {
+   "highway": "toll_gantry",
+   "name": "Padre Hurtado",
+   "ref": "T3"
+  },
+  "ways": [
+   {
+    "id": 22700387,
+    "class": "motorway",
+    "ref": "78",
+    "name": "Ruta 78",
+    "destination": "",
+    "oneway": true,
+    "heading": 241.7
+   }
+  ],
+  "clearance": [
+   24.0,
+   24.0
+  ]
+ },
+ {
+  "id": 5568374798,
+  "kind": "gantry",
+  "lat": -33.3259183,
+  "lon": -70.6242867,
+  "tags": {
+   "highway": "toll_gantry",
+   "name": "Pórtico 61 Lateral",
+   "ref": "P61"
+  },
+  "ways": [
+   {
+    "id": 582156394,
+    "class": "motorway_link",
+    "ref": "",
+    "name": "",
+    "destination": "Chamisero",
+    "oneway": true,
+    "heading": 359.5
+   }
+  ],
+  "clearance": [
+   7.1,
+   24.0
+  ]
+ },
+ {
+  "id": 5568374819,
+  "kind": "gantry",
+  "lat": -33.3246935,
+  "lon": -70.6248043,
+  "tags": {
+   "highway": "toll_gantry",
+   "name": "Pórtico 60 Lateral",
+   "ref": "P60"
+  },
+  "ways": [
+   {
+    "id": 582156396,
+    "class": "motorway_link",
+    "ref": "",
+    "name": "",
+    "destination": "Vitacura",
+    "oneway": true,
+    "heading": 175.8
+   }
+  ],
+  "clearance": [
+   6.8,
+   24.0
+  ]
+ },
+ {
+  "id": 5572951836,
+  "kind": "gantry",
+  "lat": -33.426442,
+  "lon": -70.6701402,
+  "tags": {
+   "highway": "toll_gantry",
+   "name": "P05 Carrascal - Vivaceta",
+   "ref": "P05"
+  },
+  "ways": [
+   {
+    "id": 979445154,
+    "class": "motorway",
+    "ref": "",
+    "name": "Autopista Costanera Norte",
+    "destination": "",
+    "oneway": true,
+    "heading": 114.8
+   }
+  ],
+  "clearance": [
+   14.9,
+   24.0
+  ]
+ },
+ {
+  "id": 5579887517,
+  "kind": "gantry",
+  "lat": -33.4080729,
+  "lon": -70.599764,
+  "tags": {
+   "highway": "toll_gantry",
+   "name": "P8.0 Las Tranqueras - Costanera Norte",
+   "ref": "P8.0"
+  },
+  "ways": [
+   {
+    "id": 693347740,
+    "class": "motorway_link",
+    "ref": "",
+    "name": "",
+    "destination": "Providencia",
+    "oneway": true,
+    "heading": 268.1
+   }
+  ],
+  "clearance": [
+   3.8,
+   7.9
+  ]
+ },
+ {
+  "id": 5649019408,
+  "kind": "booth",
+  "lat": -33.4152825,
+  "lon": -70.7929644,
+  "tags": {
+   "barrier": "toll_booth"
+  },
+  "ways": [
+   {
+    "id": 289488974,
+    "class": "service",
+    "ref": "",
+    "name": "",
+    "destination": "",
+    "oneway": true,
+    "heading": 178.6
+   },
+   {
+    "id": 1087256375,
+    "class": "service",
+    "ref": "",
+    "name": "",
+    "destination": "",
+    "oneway": true,
+    "heading": 179.8
+   }
+  ],
+  "clearance": [
+   7.8,
+   24.0
+  ]
+ },
+ {
+  "id": 5768578088,
+  "kind": "booth",
+  "lat": -30.3303571,
+  "lon": -71.2442561,
+  "tags": {
+   "barrier": "toll_booth",
+   "currency:CLP": "yes",
+   "payment:cash": "yes"
+  },
+  "ways": [
+   {
+    "id": 1109717553,
+    "class": "motorway",
+    "ref": "43",
+    "name": "Ruta 43",
+    "destination": "",
+    "oneway": true,
+    "heading": 171.6
+   }
+  ],
+  "clearance": [
+   24.0,
+   24.0
+  ]
+ },
+ {
+  "id": 5778402057,
+  "kind": "camera",
+  "lat": -32.6264097,
+  "lon": -70.7164528,
+  "tags": {
+   "highway": "speed_camera"
+  },
+  "ways": []
+ },
+ {
+  "id": 5788252112,
+  "kind": "gantry",
+  "lat": -33.40909,
+  "lon": -70.6043271,
+  "tags": {
+   "highway": "toll_gantry",
+   "name": "P8.0 Costanera Norte - Las Tranqueras",
+   "ref": "P8.0"
+  },
+  "ways": [
+   {
+    "id": 333276151,
+    "class": "motorway",
+    "ref": "",
+    "name": "Avenida Presidente Kennedy",
+    "destination": "",
+    "oneway": true,
+    "heading": 67.4
+   }
+  ],
+  "clearance": [
+   5.6,
+   8.2
+  ]
+ },
+ {
+  "id": 5788252531,
+  "kind": "gantry",
+  "lat": -33.4090708,
+  "lon": -70.6038986,
+  "tags": {
+   "highway": "toll_gantry",
+   "name": "P8.1 Costanera Norte - Las Tranqueras",
+   "ref": "P8.1"
+  },
+  "ways": [
+   {
+    "id": 693347746,
+    "class": "motorway_link",
+    "ref": "",
+    "name": "",
+    "destination": "",
+    "oneway": true,
+    "heading": 62.5
+   }
+  ],
+  "clearance": [
+   6.3,
+   24.0
+  ]
+ },
+ {
+  "id": 5891871618,
+  "kind": "booth",
+  "lat": -37.853471,
+  "lon": -72.3965159,
+  "tags": {
+   "barrier": "toll_booth"
+  },
+  "ways": [
+   {
+    "id": 1155154028,
+    "class": "motorway_link",
+    "ref": "",
+    "name": "",
+    "destination": "Mininco",
+    "oneway": true,
+    "heading": 56.2
+   }
+  ],
+  "clearance": [
+   24.0,
+   24.0
+  ]
+ },
+ {
+  "id": 6114084131,
+  "kind": "booth",
+  "lat": -33.2089527,
+  "lon": -70.6680452,
+  "tags": {
+   "barrier": "toll_booth"
+  },
+  "ways": [
+   {
+    "id": 1516694622,
+    "class": "motorway_link",
+    "ref": "",
+    "name": "",
+    "destination": "Colina",
+    "oneway": true,
+    "heading": 34.3
+   }
+  ],
+  "clearance": [
+   24.0,
+   24.0
+  ]
+ },
+ {
+  "id": 6114084134,
+  "kind": "gantry",
+  "lat": -33.468848,
+  "lon": -70.6565584,
+  "tags": {
+   "highway": "toll_gantry",
+   "name": "PA12 - Alameda - Carlos Valdovinos",
+   "ref": "PA12"
+  },
+  "ways": [
+   {
+    "id": 39874509,
+    "class": "motorway",
+    "ref": "5",
+    "name": "Autopista Central",
+    "destination": "",
+    "oneway": true,
+    "heading": 179.2
+   }
+  ],
+  "clearance": [
+   24.0,
+   7.5
+  ]
+ },
+ {
+  "id": 6114084135,
+  "kind": "gantry",
+  "lat": -33.4489228,
+  "lon": -70.6595919,
+  "tags": {
+   "highway": "toll_gantry",
+   "name": "PA13 - Alameda - Río Mapocho",
+   "ref": "PA13"
+  },
+  "ways": [
+   {
+    "id": 1036898330,
+    "class": "motorway",
+    "ref": "5",
+    "name": "Autopista Central",
+    "destination": "",
+    "oneway": true,
+    "heading": 346.2
+   }
+  ],
+  "clearance": [
+   24.0,
+   9.6
+  ]
+ },
+ {
+  "id": 6114084136,
+  "kind": "gantry",
+  "lat": -33.4483818,
+  "lon": -70.6600861,
+  "tags": {
+   "highway": "toll_gantry",
+   "name": "PA14 - Río Mapocho - Alameda",
+   "ref": "PA14"
+  },
+  "ways": [
+   {
+    "id": 1036898328,
+    "class": "motorway",
+    "ref": "5",
+    "name": "Autopista Central",
+    "destination": "",
+    "oneway": true,
+    "heading": 163.6
+   }
+  ],
+  "clearance": [
+   24.0,
+   8.2
+  ]
+ },
+ {
+  "id": 6114138859,
+  "kind": "gantry",
+  "lat": -33.3682982,
+  "lon": -70.6994258,
+  "tags": {
+   "highway": "toll_gantry",
+   "name": "PA18 - Américo Vespucio Norte - 14 de la Fama",
+   "ref": "PA18"
+  },
+  "ways": [
+   {
+    "id": 697052776,
+    "class": "motorway",
+    "ref": "5",
+    "name": "Autopista Central",
+    "destination": "",
+    "oneway": true,
+    "heading": 159.2
+   }
+  ],
+  "clearance": [
+   24.0,
+   7.0
+  ]
+ },
+ {
+  "id": 6114138863,
+  "kind": "gantry",
+  "lat": -33.5514043,
+  "lon": -70.7090613,
+  "tags": {
+   "highway": "toll_gantry",
+   "name": "PA19 - Ruta 5 Sur - Américo Vespucio",
+   "ref": "PA19"
+  },
+  "ways": [
+   {
+    "id": 694309038,
+    "class": "motorway",
+    "ref": "",
+    "name": "General Velásquez",
+    "destination": "",
+    "oneway": true,
+    "heading": 7.5
+   }
+  ],
+  "clearance": [
+   24.0,
+   24.0
+  ]
+ },
+ {
+  "id": 6114166012,
+  "kind": "gantry",
+  "lat": -33.5411533,
+  "lon": -70.6150198,
+  "tags": {
+   "highway": "toll_gantry",
+   "name": "P4.3 Coronel - Santa Julia",
+   "ref": "P4.3"
+  },
+  "ways": [
+   {
+    "id": 694273415,
+    "class": "motorway",
+    "ref": "70",
+    "name": "Autopista Vespucio Sur",
+    "destination": "",
+    "oneway": true,
+    "heading": 81.6
+   }
+  ],
+  "clearance": [
+   24.0,
+   5.6
+  ]
+ },
+ {
+  "id": 6114166014,
+  "kind": "gantry",
+  "lat": -33.5268018,
+  "lon": -70.6025742,
+  "tags": {
+   "highway": "toll_gantry",
+   "name": "P4.2 Gnmo. de Alderete - Vicuña Mackena",
+   "ref": "P4.2"
+  },
+  "ways": [
+   {
+    "id": 694273411,
+    "class": "motorway",
+    "ref": "70",
+    "name": "Autopista Vespucio Sur",
+    "destination": "",
+    "oneway": true,
+    "heading": 27.8
+   }
+  ],
+  "clearance": [
+   24.0,
+   6.8
+  ]
+ },
+ {
+  "id": 6114181656,
+  "kind": "gantry",
+  "lat": -33.5058611,
+  "lon": -70.728455,
+  "tags": {
+   "highway": "toll_gantry",
+   "name": "P1.3 2a Transversal - Camino a Melipilla",
+   "ref": "P1.3"
+  },
+  "ways": [
+   {
+    "id": 1029867947,
+    "class": "motorway",
+    "ref": "70",
+    "name": "Autopista Vespucio Sur",
+    "destination": "",
+    "oneway": true,
+    "heading": 111.3
+   }
+  ],
+  "clearance": [
+   24.0,
+   6.8
+  ]
+ },
+ {
+  "id": 6114181658,
+  "kind": "gantry",
+  "lat": -33.5165613,
+  "lon": -70.7125335,
+  "tags": {
+   "highway": "toll_gantry",
+   "name": "P1.1 General Velásquez - Ruta 78",
+   "ref": "P1.1"
+  },
+  "ways": [
+   {
+    "id": 694273429,
+    "class": "motorway",
+    "ref": "70",
+    "name": "Autopista Vespucio Sur",
+    "destination": "",
+    "oneway": true,
+    "heading": 295.7
+   }
+  ],
+  "clearance": [
+   24.0,
+   6.3
+  ]
+ },
+ {
+  "id": 6114181660,
+  "kind": "gantry",
+  "lat": -33.526262,
+  "lon": -70.6941029,
+  "tags": {
+   "highway": "toll_gantry",
+   "name": "P2.2 Gral. Velásquez - Ruta 5",
+   "ref": "P2.2"
+  },
+  "ways": [
+   {
+    "id": 694273425,
+    "class": "motorway",
+    "ref": "70",
+    "name": "Autopista Vespucio Sur",
+    "destination": "",
+    "oneway": true,
+    "heading": 118.8
+   }
+  ],
+  "clearance": [
+   24.0,
+   6.4
+  ]
+ },
+ {
+  "id": 6114181662,
+  "kind": "gantry",
+  "lat": -33.5260519,
+  "lon": -70.6940167,
+  "tags": {
+   "highway": "toll_gantry",
+   "name": "P2.1 Ruta 5 - General Velásquez",
+   "ref": "P2.1"
+  },
+  "ways": [
+   {
+    "id": 694273428,
+    "class": "motorway",
+    "ref": "70",
+    "name": "Autopista Vespucio Sur",
+    "destination": "",
+    "oneway": true,
+    "heading": 298.8
+   }
+  ],
+  "clearance": [
+   24.0,
+   24.0
+  ]
+ },
+ {
+  "id": 6114181664,
+  "kind": "gantry",
+  "lat": -33.5335852,
+  "lon": -70.6763449,
+  "tags": {
+   "highway": "toll_gantry",
+   "name": "P3.3 Gran Avenida - Ruta 5",
+   "ref": "P3.3"
+  },
+  "ways": [
+   {
+    "id": 694273424,
+    "class": "motorway",
+    "ref": "70",
+    "name": "Autopista Vespucio Sur",
+    "destination": "",
+    "oneway": true,
+    "heading": 291.0
+   }
+  ],
+  "clearance": [
+   24.0,
+   5.6
+  ]
+ },
+ {
+  "id": 6114181666,
+  "kind": "gantry",
+  "lat": -33.5338163,
+  "lon": -70.6764509,
+  "tags": {
+   "highway": "toll_gantry",
+   "name": "P3.4 Ruta 5 - Gran Avenida",
+   "ref": "P3.4"
+  },
+  "ways": [
+   {
+    "id": 694273421,
+    "class": "motorway",
+    "ref": "70",
+    "name": "Autopista Vespucio Sur",
+    "destination": "",
+    "oneway": true,
+    "heading": 112.0
+   }
+  ],
+  "clearance": [
+   24.0,
+   5.5
+  ]
+ },
+ {
+  "id": 6114181668,
+  "kind": "gantry",
+  "lat": -33.5398418,
+  "lon": -70.6529975,
+  "tags": {
+   "highway": "toll_gantry",
+   "name": "P3.2 Gran Avenida - Santa Rosa",
+   "ref": "P3.2"
+  },
+  "ways": [
+   {
+    "id": 694273417,
+    "class": "motorway",
+    "ref": "70",
+    "name": "Autopista Vespucio Sur",
+    "destination": "",
+    "oneway": true,
+    "heading": 102.5
+   }
+  ],
+  "clearance": [
+   24.0,
+   4.8
+  ]
+ },
+ {
+  "id": 6114181670,
+  "kind": "gantry",
+  "lat": -33.539608,
+  "lon": -70.6529431,
+  "tags": {
+   "highway": "toll_gantry",
+   "name": "P3.1 Santa Rosa - Gran Avenida",
+   "ref": "P3.1"
+  },
+  "ways": [
+   {
+    "id": 694273420,
+    "class": "motorway",
+    "ref": "70",
+    "name": "Autopista Vespucio Sur",
+    "destination": "",
+    "oneway": true,
+    "heading": 282.3
+   }
+  ],
+  "clearance": [
+   24.0,
+   5.4
+  ]
+ },
+ {
+  "id": 6114221889,
+  "kind": "gantry",
+  "lat": -33.3986159,
+  "lon": -70.6157247,
+  "tags": {
+   "highway": "toll_gantry",
+   "name": "P101 Salto - Kennedy",
+   "ref": "PC 101"
+  },
+  "ways": [
+   {
+    "id": 694290439,
+    "class": "motorway",
+    "ref": "",
+    "name": "Túnel San Cristóbal",
+    "destination": "",
+    "oneway": true,
+    "heading": 139.5
+   }
+  ],
+  "clearance": [
+   16.0,
+   13.4
+  ]
+ },
+ {
+  "id": 6114286295,
+  "kind": "gantry",
+  "lat": -33.6219812,
+  "lon": -70.7148676,
+  "tags": {
+   "highway": "toll_gantry",
+   "name": "PA4 - Calera de Tango - La Capilla",
+   "ref": "PA4"
+  },
+  "ways": [
+   {
+    "id": 550294626,
+    "class": "motorway",
+    "ref": "5",
+    "name": "Autopista Central",
+    "destination": "",
+    "oneway": true,
+    "heading": 173.1
+   }
+  ],
+  "clearance": [
+   24.0,
+   9.3
+  ]
+ },
+ {
+  "id": 6114286297,
+  "kind": "gantry",
+  "lat": -33.6227591,
+  "lon": -70.7145696,
+  "tags": {
+   "highway": "toll_gantry",
+   "name": "PA3 - La Capilla - Colón",
+   "ref": "PA3"
+  },
+  "ways": [
+   {
+    "id": 694309046,
+    "class": "motorway",
+    "ref": "5",
+    "name": "Autopista Central",
+    "destination": "",
+    "oneway": true,
+    "heading": 352.9
+   }
+  ],
+  "clearance": [
+   24.0,
+   16.3
+  ]
+ },
+ {
+  "id": 6114291823,
+  "kind": "gantry",
+  "lat": -33.5827543,
+  "lon": -70.7138422,
+  "tags": {
+   "highway": "toll_gantry",
+   "name": "PA5 - Colón - Las Acacias",
+   "ref": "PA5"
+  },
+  "ways": [
+   {
+    "id": 694309045,
+    "class": "motorway",
+    "ref": "5",
+    "name": "Autopista Central",
+    "destination": "",
+    "oneway": true,
+    "heading": 5.9
+   }
+  ],
+  "clearance": [
+   24.0,
+   17.7
+  ]
+ },
+ {
+  "id": 6114291826,
+  "kind": "gantry",
+  "lat": -33.5824122,
+  "lon": -70.7139749,
+  "tags": {
+   "highway": "toll_gantry",
+   "name": "PA6 - Lo Blanco - Colón",
+   "ref": "PA6"
+  },
+  "ways": [
+   {
+    "id": 15736774,
+    "class": "motorway",
+    "ref": "5",
+    "name": "Autopista Central",
+    "destination": "",
+    "oneway": true,
+    "heading": 186.0
+   },
+   {
+    "id": 608184223,
+    "class": "motorway_link",
+    "ref": "",
+    "name": "",
+    "destination": "Al Sur;Rancagua",
+    "oneway": true,
+    "heading": 172.7
+   }
+  ],
+  "clearance": [
+   24.0,
+   16.3
+  ]
+ },
+ {
+  "id": 6116236796,
+  "kind": "gantry",
+  "lat": -33.4302801,
+  "lon": -70.6572269,
+  "tags": {
+   "highway": "toll_gantry",
+   "name": "EV Entrada Vivaceta",
+   "ref": "EV"
+  },
+  "ways": [
+   {
+    "id": 290918657,
+    "class": "motorway_link",
+    "ref": "",
+    "name": "",
+    "destination": "Acceso Costanera Norte",
+    "oneway": true,
+    "heading": 281.1
+   }
+  ],
+  "clearance": [
+   7.4,
+   24.0
+  ]
+ },
+ {
+  "id": 6116236797,
+  "kind": "gantry",
+  "lat": -33.4302245,
+  "lon": -70.6579611,
+  "tags": {
+   "highway": "toll_gantry",
+   "name": "P04 Vivaceta - Torres Tajamar",
+   "ref": "P04"
+  },
+  "ways": [
+   {
+    "id": 1049077805,
+    "class": "motorway",
+    "ref": "",
+    "name": "Autopista Costanera Norte",
+    "destination": "",
+    "oneway": true,
+    "heading": 114.3
+   }
+  ],
+  "clearance": [
+   24.0,
+   10.3
+  ]
+ },
+ {
+  "id": 6116236799,
+  "kind": "gantry",
+  "lat": -33.4265149,
+  "lon": -70.6688947,
+  "tags": {
+   "highway": "toll_gantry",
+   "name": "PA15 - 14 de la Fama - Río Mapocho",
+   "ref": "PA15"
+  },
+  "ways": [
+   {
+    "id": 448368648,
+    "class": "motorway",
+    "ref": "5",
+    "name": "Autopista Central",
+    "destination": "",
+    "oneway": true,
+    "heading": 113.2
+   }
+  ],
+  "clearance": [
+   24.0,
+   19.9
+  ]
+ },
+ {
+  "id": 6116282528,
+  "kind": "gantry",
+  "lat": -33.3872062,
+  "lon": -70.5413721,
+  "tags": {
+   "highway": "toll_gantry",
+   "name": "P07 Las Tranqueras - Estoril",
+   "ref": "P07"
+  },
+  "ways": [
+   {
+    "id": 453366633,
+    "class": "motorway",
+    "ref": "",
+    "name": "Avenida Presidente Kennedy",
+    "destination": "",
+    "oneway": true,
+    "heading": 65.1
+   }
+  ],
+  "clearance": [
+   24.0,
+   7.5
+  ]
+ },
+ {
+  "id": 6116324740,
+  "kind": "gantry",
+  "lat": -33.4690606,
+  "lon": -70.6881273,
+  "tags": {
+   "highway": "toll_gantry",
+   "name": "PA23 - Carlos Valdovinos - Alameda",
+   "ref": "PA23"
+  },
+  "ways": [
+   {
+    "id": 694309029,
+    "class": "motorway",
+    "ref": "",
+    "name": "General Velásquez",
+    "destination": "",
+    "oneway": true,
+    "heading": 359.4
+   },
+   {
+    "id": 697651888,
+    "class": "motorway",
+    "ref": "",
+    "name": "General Velásquez",
+    "destination": "",
+    "oneway": true,
+    "heading": 359.9
+   }
+  ],
+  "clearance": [
+   24.0,
+   6.3
+  ]
+ },
+ {
+  "id": 6116324742,
+  "kind": "gantry",
+  "lat": -33.4698378,
+  "lon": -70.6882455,
+  "tags": {
+   "highway": "toll_gantry",
+   "name": "PA24 - Alameda - Carlos Valdovinos",
+   "ref": "PA24"
+  },
+  "ways": [
+   {
+    "id": 694309030,
+    "class": "motorway",
+    "ref": "",
+    "name": "General Velásquez",
+    "destination": "Lo Espejo",
+    "oneway": true,
+    "heading": 180.7
+   }
+  ],
+  "clearance": [
+   24.0,
+   6.0
+  ]
+ },
+ {
+  "id": 6116324745,
+  "kind": "gantry",
+  "lat": -33.5064259,
+  "lon": -70.697251,
+  "tags": {
+   "highway": "toll_gantry",
+   "name": "PA21 - Américo Vespucio - Carlos Valdovinos",
+   "ref": "PA21"
+  },
+  "ways": [
+   {
+    "id": 694309032,
+    "class": "motorway",
+    "ref": "",
+    "name": "General Velásquez",
+    "destination": "",
+    "oneway": true,
+    "heading": 22.1
+   }
+  ],
+  "clearance": [
+   23.0,
+   24.0
+  ]
+ },
+ {
+  "id": 6116324746,
+  "kind": "gantry",
+  "lat": -33.5056315,
+  "lon": -70.6970203,
+  "tags": {
+   "highway": "toll_gantry",
+   "name": "PA22 - Carlos Valdovinos - Américo Vespucio",
+   "ref": "PA22"
+  },
+  "ways": [
+   {
+    "id": 694309035,
+    "class": "motorway",
+    "ref": "",
+    "name": "General Velásquez",
+    "destination": "",
+    "oneway": true,
+    "heading": 202.1
+   }
+  ],
+  "clearance": [
+   24.0,
+   24.0
+  ]
+ },
+ {
+  "id": 6116337639,
+  "kind": "gantry",
+  "lat": -33.3819384,
+  "lon": -70.6954739,
+  "tags": {
+   "highway": "toll_gantry",
+   "name": "PA29 - Ruta 5 Norte - Río Mapocho",
+   "ref": "PA29"
+  },
+  "ways": [
+   {
+    "id": 694309022,
+    "class": "motorway",
+    "ref": "",
+    "name": "General Velásquez",
+    "destination": "",
+    "oneway": true,
+    "heading": 211.8
+   }
+  ],
+  "clearance": [
+   22.0,
+   24.0
+  ]
+ },
+ {
+  "id": 6116337640,
+  "kind": "gantry",
+  "lat": -33.4467397,
+  "lon": -70.6920804,
+  "tags": {
+   "highway": "toll_gantry",
+   "name": "PA25 - Alameda - Río Mapocho",
+   "ref": "PA25"
+  },
+  "ways": [
+   {
+    "id": 694309024,
+    "class": "motorway",
+    "ref": "",
+    "name": "General Velásquez",
+    "destination": "",
+    "oneway": true,
+    "heading": 4.2
+   }
+  ],
+  "clearance": [
+   24.0,
+   6.4
+  ]
+ },
+ {
+  "id": 6116337642,
+  "kind": "gantry",
+  "lat": -33.4474517,
+  "lon": -70.6922865,
+  "tags": {
+   "highway": "toll_gantry",
+   "name": "PA26 - Río Mapocho - Alameda",
+   "ref": "PA26"
+  },
+  "ways": [
+   {
+    "id": 694309027,
+    "class": "motorway",
+    "ref": "",
+    "name": "General Velásquez",
+    "destination": "",
+    "oneway": true,
+    "heading": 184.9
+   }
+  ],
+  "clearance": [
+   19.2,
+   6.9
+  ]
+ },
+ {
+  "id": 6116371328,
+  "kind": "gantry",
+  "lat": -33.4957722,
+  "lon": -70.6638989,
+  "tags": {
+   "highway": "toll_gantry",
+   "name": "PA10 - Departamental - Carlos Valdovinos",
+   "ref": "PA10"
+  },
+  "ways": [
+   {
+    "id": 694309001,
+    "class": "motorway",
+    "ref": "5",
+    "name": "Autopista Central",
+    "destination": "",
+    "oneway": true,
+    "heading": 21.4
+   }
+  ],
+  "clearance": [
+   24.0,
+   7.3
+  ]
+ },
+ {
+  "id": 6116371330,
+  "kind": "gantry",
+  "lat": -33.4953488,
+  "lon": -70.6638932,
+  "tags": {
+   "highway": "toll_gantry",
+   "name": "PA11 - Carlos Valdovinos - Departamental",
+   "ref": "PA11"
+  },
+  "ways": [
+   {
+    "id": 549769601,
+    "class": "motorway",
+    "ref": "5",
+    "name": "Autopista Central",
+    "destination": "",
+    "oneway": true,
+    "heading": 201.3
+   }
+  ],
+  "clearance": [
+   24.0,
+   7.2
+  ]
+ },
+ {
+  "id": 6116371333,
+  "kind": "gantry",
+  "lat": -33.5071477,
+  "lon": -70.6694242,
+  "tags": {
+   "highway": "toll_gantry",
+   "name": "PA9 - Departamental - Américo Vespucio",
+   "ref": "PA9"
+  },
+  "ways": [
+   {
+    "id": 694308999,
+    "class": "motorway",
+    "ref": "5",
+    "name": "Autopista Central",
+    "destination": "",
+    "oneway": true,
+    "heading": 201.5
+   }
+  ],
+  "clearance": [
+   24.0,
+   7.9
+  ]
+ },
+ {
+  "id": 6116371334,
+  "kind": "gantry",
+  "lat": -33.5072881,
+  "lon": -70.6693191,
+  "tags": {
+   "highway": "toll_gantry",
+   "name": "PA30 - Américo Vespucio - Departamental",
+   "ref": "PA30"
+  },
+  "ways": [
+   {
+    "id": 694308996,
+    "class": "motorway",
+    "ref": "5",
+    "name": "Autopista Central",
+    "destination": "",
+    "oneway": true,
+    "heading": 22.6
+   }
+  ],
+  "clearance": [
+   24.0,
+   8.1
+  ]
+ },
+ {
+  "id": 6116371480,
+  "kind": "gantry",
+  "lat": -33.3993533,
+  "lon": -70.7755638,
+  "tags": {
+   "highway": "toll_gantry",
+   "name": "P6 Condell - Costanera Norte",
+   "ref": "P6"
+  },
+  "ways": [
+   {
+    "id": 694290458,
+    "class": "motorway",
+    "ref": "70",
+    "name": "Autopista Vespucio Norte",
+    "destination": "",
+    "oneway": true,
+    "heading": 224.7
+   }
+  ],
+  "clearance": [
+   24.0,
+   6.8
+  ]
+ },
+ {
+  "id": 6116371481,
+  "kind": "gantry",
+  "lat": -33.3996244,
+  "lon": -70.7756381,
+  "tags": {
+   "highway": "toll_gantry",
+   "name": "P5 Costanera Norte - Condell",
+   "ref": "P5"
+  },
+  "ways": [
+   {
+    "id": 694290457,
+    "class": "motorway",
+    "ref": "70",
+    "name": "Autopista Vespucio Norte",
+    "destination": "",
+    "oneway": true,
+    "heading": 44.4
+   }
+  ],
+  "clearance": [
+   24.0,
+   6.4
+  ]
+ },
+ {
+  "id": 6116371482,
+  "kind": "gantry",
+  "lat": -33.4312884,
+  "lon": -70.7848507,
+  "tags": {
+   "highway": "toll_gantry",
+   "name": "P4 Costanera Norte - Ruta 68",
+   "ref": "P4"
+  },
+  "ways": [
+   {
+    "id": 694290460,
+    "class": "motorway",
+    "ref": "70",
+    "name": "Autopista Vespucio Norte",
+    "destination": "",
+    "oneway": true,
+    "heading": 191.0
+   }
+  ],
+  "clearance": [
+   24.0,
+   10.1
+  ]
+ },
+ {
+  "id": 6116872049,
+  "kind": "gantry",
+  "lat": -33.4960669,
+  "lon": -70.5845023,
+  "tags": {
+   "highway": "toll_gantry",
+   "name": "P5.4 Las Torres - Quilín",
+   "ref": "P5.4"
+  },
+  "ways": [
+   {
+    "id": 694273408,
+    "class": "motorway",
+    "ref": "70",
+    "name": "Autopista Vespucio Sur",
+    "destination": "",
+    "oneway": true,
+    "heading": 28.0
+   }
+  ],
+  "clearance": [
+   24.0,
+   6.3
+  ]
+ },
+ {
+  "id": 6116872050,
+  "kind": "gantry",
+  "lat": -33.4955584,
+  "lon": -70.5844562,
+  "tags": {
+   "highway": "toll_gantry",
+   "name": "P5.3 Quilín - Las Torres",
+   "ref": "P5.3"
+  },
+  "ways": [
+   {
+    "id": 694273409,
+    "class": "motorway",
+    "ref": "70",
+    "name": "Autopista Vespucio Sur",
+    "destination": "",
+    "oneway": true,
+    "heading": 207.8
+   }
+  ],
+  "clearance": [
+   24.0,
+   5.8
+  ]
+ },
+ {
+  "id": 6116872054,
+  "kind": "gantry",
+  "lat": -33.4809446,
+  "lon": -70.5790434,
+  "tags": {
+   "highway": "toll_gantry",
+   "name": "P5.1 Grecia - Quilín",
+   "ref": "P5.1"
+  },
+  "ways": [
+   {
+    "id": 694273406,
+    "class": "motorway",
+    "ref": "70",
+    "name": "Autopista Vespucio Sur",
+    "destination": "",
+    "oneway": true,
+    "heading": 189.4
+   }
+  ],
+  "clearance": [
+   24.0,
+   5.5
+  ]
+ },
+ {
+  "id": 6116872055,
+  "kind": "gantry",
+  "lat": -33.4810039,
+  "lon": -70.5787734,
+  "tags": {
+   "highway": "toll_gantry",
+   "name": "P5.2 Quilín - Grecia",
+   "ref": "P5.2"
+  },
+  "ways": [
+   {
+    "id": 694273403,
+    "class": "motorway",
+    "ref": "70",
+    "name": "Autopista Vespucio Sur",
+    "destination": "",
+    "oneway": true,
+    "heading": 10.7
+   }
+  ],
+  "clearance": [
+   24.0,
+   5.0
+  ]
+ },
+ {
+  "id": 6117130667,
+  "kind": "gantry",
+  "lat": -33.3944093,
+  "lon": -70.6035262,
+  "tags": {
+   "highway": "toll_gantry",
+   "name": "P2.2 Centenario - Puente Lo Saldes",
+   "ref": "P2.2"
+  },
+  "ways": [
+   {
+    "id": 1046951089,
+    "class": "motorway",
+    "ref": "",
+    "name": "Autopista Costanera Norte",
+    "destination": "",
+    "oneway": true,
+    "heading": 207.1
+   },
+   {
+    "id": 1597162283,
+    "class": "motorway",
+    "ref": "",
+    "name": "Autopista Costanera Norte",
+    "destination": "",
+    "oneway": true,
+    "heading": 205.6
+   }
+  ],
+  "clearance": [
+   24.0,
+   24.0
+  ]
+ },
+ {
+  "id": 6117130668,
+  "kind": "gantry",
+  "lat": -33.3886636,
+  "lon": -70.6329673,
+  "tags": {
+   "highway": "toll_gantry",
+   "name": "P15 El Salto - Recoleta",
+   "ref": "P15"
+  },
+  "ways": [
+   {
+    "id": 694290442,
+    "class": "motorway",
+    "ref": "70",
+    "name": "Autopista Vespucio Norte",
+    "destination": "",
+    "oneway": true,
+    "heading": 311.4
+   }
+  ],
+  "clearance": [
+   24.0,
+   7.1
+  ]
+ },
+ {
+  "id": 6117130669,
+  "kind": "gantry",
+  "lat": -33.3733937,
+  "lon": -70.6649728,
+  "tags": {
+   "highway": "toll_gantry",
+   "name": "P12 Pedro Fontova - Guanaco",
+   "ref": "P12"
+  },
+  "ways": [
+   {
+    "id": 694290446,
+    "class": "motorway",
+    "ref": "70",
+    "name": "Autopista Vespucio Norte",
+    "destination": "",
+    "oneway": true,
+    "heading": 114.1
+   }
+  ],
+  "clearance": [
+   22.7,
+   6.9
+  ]
+ },
+ {
+  "id": 6117130670,
+  "kind": "gantry",
+  "lat": -33.3733644,
+  "lon": -70.6646148,
+  "tags": {
+   "highway": "toll_gantry",
+   "name": "P13 Recoleta - Pedro Fontova",
+   "ref": "P13"
+  },
+  "ways": [
+   {
+    "id": 694290445,
+    "class": "motorway",
+    "ref": "70",
+    "name": "Autopista Vespucio Norte",
+    "destination": "",
+    "oneway": true,
+    "heading": 294.4
+   }
+  ],
+  "clearance": [
+   24.0,
+   6.6
+  ]
+ },
+ {
+  "id": 6117130671,
+  "kind": "gantry",
+  "lat": -33.3658211,
+  "lon": -70.6951137,
+  "tags": {
+   "highway": "toll_gantry",
+   "name": "P11 Pedro Fontova - Ruta 5 Norte",
+   "ref": "P11"
+  },
+  "ways": [
+   {
+    "id": 697056351,
+    "class": "motorway",
+    "ref": "70",
+    "name": "Autopista Vespucio Norte",
+    "destination": "Valparaíso",
+    "oneway": true,
+    "heading": 269.6
+   }
+  ],
+  "clearance": [
+   24.0,
+   2.7
+  ]
+ },
+ {
+  "id": 6117130672,
+  "kind": "gantry",
+  "lat": -33.3659479,
+  "lon": -70.6969041,
+  "tags": {
+   "highway": "toll_gantry",
+   "name": "P10 Ruta 5 Norte - Pedro Fontova",
+   "ref": "P10"
+  },
+  "ways": [
+   {
+    "id": 697056357,
+    "class": "motorway",
+    "ref": "70",
+    "name": "Autopista Vespucio Norte",
+    "destination": "",
+    "oneway": true,
+    "heading": 89.7
+   }
+  ],
+  "clearance": [
+   24.0,
+   13.9
+  ]
+ },
+ {
+  "id": 6117130673,
+  "kind": "gantry",
+  "lat": -33.3688771,
+  "lon": -70.7043428,
+  "tags": {
+   "highway": "toll_gantry",
+   "name": "P9 Lo Echevers - Ruta 5 Norte",
+   "ref": "P9"
+  },
+  "ways": [
+   {
+    "id": 694290450,
+    "class": "motorway",
+    "ref": "70",
+    "name": "Autopista Vespucio Norte",
+    "destination": "",
+    "oneway": true,
+    "heading": 52.1
+   }
+  ],
+  "clearance": [
+   24.0,
+   7.4
+  ]
+ },
+ {
+  "id": 6117130674,
+  "kind": "gantry",
+  "lat": -33.3730357,
+  "lon": -70.7113029,
+  "tags": {
+   "highway": "toll_gantry",
+   "lit": "yes",
+   "name": "P8 Ruta 5 Norte - Condell",
+   "operator": "Sociedad Concesionaria Vespucio Norte Express S.A.",
+   "ref": "P8"
+  },
+  "ways": [
+   {
+    "id": 694290452,
+    "class": "motorway",
+    "ref": "70",
+    "name": "Autopista Vespucio Norte",
+    "destination": "",
+    "oneway": true,
+    "heading": 237.4
+   }
+  ],
+  "clearance": [
+   22.3,
+   6.9
+  ]
+ },
+ {
+  "id": 6117130675,
+  "kind": "gantry",
+  "lat": -33.38132,
+  "lon": -70.7539367,
+  "tags": {
+   "highway": "toll_gantry",
+   "name": "P7 Condell - Lo Echevers",
+   "ref": "P7"
+  },
+  "ways": [
+   {
+    "id": 694290454,
+    "class": "motorway",
+    "ref": "70",
+    "name": "Autopista Vespucio Norte",
+    "destination": "",
+    "oneway": true,
+    "heading": 44.4
+   }
+  ],
+  "clearance": [
+   24.0,
+   6.8
+  ]
+ },
+ {
+  "id": 6117141442,
+  "kind": "gantry",
+  "lat": -33.3757292,
+  "lon": -70.5430603,
+  "tags": {
+   "highway": "toll_gantry",
+   "name": "P01 Gran Vía - Puente La Dehesa",
+   "ref": "P01"
+  },
+  "ways": [
+   {
+    "id": 693347728,
+    "class": "motorway",
+    "ref": "",
+    "name": "Autopista Costanera Norte",
+    "destination": "",
+    "oneway": true,
+    "heading": 121.9
+   }
+  ],
+  "clearance": [
+   24.0,
+   24.0
+  ]
+ },
+ {
+  "id": 6119860277,
+  "kind": "booth",
+  "lat": -34.5940249,
+  "lon": -70.9730922,
+  "tags": {
+   "barrier": "toll_booth"
+  },
+  "ways": [
+   {
+    "id": 558947491,
+    "class": "motorway_link",
+    "ref": "",
+    "name": "",
+    "destination": "Sierras de Bellavista;Termas del Flaco;San Fernando",
+    "oneway": true,
+    "heading": 0.3
+   }
+  ],
+  "clearance": [
+   24.0,
+   23.4
+  ]
+ },
+ {
+  "id": 6122216578,
+  "kind": "gantry",
+  "lat": -33.3398283,
+  "lon": -70.7120052,
+  "tags": {
+   "highway": "toll_gantry",
+   "operator": "Sociedad Concesionaria Nueva Aconcagua S.A.",
+   "ref": "P3 - Enlace Buenaventura"
+  },
+  "ways": [
+   {
+    "id": 525513913,
+    "class": "motorway",
+    "ref": "5",
+    "name": "Ruta 5 Norte",
+    "destination": "",
+    "oneway": true,
+    "heading": 339.5
+   },
+   {
+    "id": 653248642,
+    "class": "motorway_link",
+    "ref": "",
+    "name": "",
+    "destination": "",
+    "oneway": true,
+    "heading": 322.7
+   },
+   {
+    "id": 697267485,
+    "class": "motorway",
+    "ref": "5",
+    "name": "Ruta 5 Norte",
+    "destination": "",
+    "oneway": true,
+    "heading": 339.5
+   }
+  ],
+  "clearance": [
+   24.0,
+   24.0
+  ]
+ },
+ {
+  "id": 6223443638,
+  "kind": "gantry",
+  "lat": -33.2355983,
+  "lon": -70.7590362,
+  "tags": {
+   "charge": "200CLP motorcycle;700CLP motocar;1400CLP hgv",
+   "check_date": "2024-04-25",
+   "highway": "toll_gantry",
+   "name": "Peaje Lampa",
+   "operator": "Sociedad Concesionaria Nueva Aconcagua S.A."
+  },
+  "ways": [
+   {
+    "id": 664889507,
+    "class": "motorway",
+    "ref": "5",
+    "name": "Ruta 5 Norte",
+    "destination": "",
+    "oneway": true,
+    "heading": 159.2
+   }
+  ],
+  "clearance": [
+   24.0,
+   10.6
+  ]
+ },
+ {
+  "id": 6277890252,
+  "kind": "gantry",
+  "lat": -33.2356286,
+  "lon": -70.7588357,
+  "tags": {
+   "charge": "200CLP motorcycle;700CLP motocar;1400CLP hgv",
+   "check_date": "2024-04-25",
+   "highway": "toll_gantry",
+   "name": "Peaje Lampa",
+   "operator": "Sociedad Concesionaria Nueva Aconcagua S.A."
+  },
+  "ways": [
+   {
+    "id": 664889506,
+    "class": "motorway",
+    "ref": "5",
+    "name": "Ruta 5 Norte",
+    "destination": "",
+    "oneway": true,
+    "heading": 338.5
+   }
+  ],
+  "clearance": [
+   24.0,
+   11.3
+  ]
+ },
+ {
+  "id": 6316909495,
+  "kind": "gantry",
+  "lat": -33.4165959,
+  "lon": -70.7927267,
+  "tags": {
+   "highway": "toll_gantry",
+   "name": "Peaje Acceso Vial AMB"
+  },
+  "ways": [
+   {
+    "id": 1087256374,
+    "class": "motorway",
+    "ref": "72",
+    "name": "Avenida Armando Cortínez",
+    "destination": "",
+    "oneway": true,
+    "heading": 177.4
+   }
+  ],
+  "clearance": [
+   24.0,
+   24.0
+  ]
+ },
+ {
+  "id": 6326595641,
+  "kind": "booth",
+  "lat": -32.7602093,
+  "lon": -70.8283516,
+  "tags": {
+   "barrier": "toll_booth",
+   "name": "Peaje Panquehue"
+  },
+  "ways": [
+   {
+    "id": 675570940,
+    "class": "trunk",
+    "ref": "60",
+    "name": "Autopista Los Andes",
+    "destination": "",
+    "oneway": true,
+    "heading": 234.3
+   }
+  ],
+  "clearance": [
+   24.0,
+   24.0
+  ]
+ },
+ {
+  "id": 6326595642,
+  "kind": "booth",
+  "lat": -32.7602786,
+  "lon": -70.8282874,
+  "tags": {
+   "barrier": "toll_booth",
+   "name": "Peaje Panquehue"
+  },
+  "ways": [
+   {
+    "id": 675570943,
+    "class": "trunk",
+    "ref": "60",
+    "name": "Autopista Los Andes",
+    "destination": "",
+    "oneway": true,
+    "heading": 54.3
+   }
+  ],
+  "clearance": [
+   24.0,
+   24.0
+  ]
+ },
+ {
+  "id": 6344317505,
+  "kind": "booth",
+  "lat": -37.1112131,
+  "lon": -72.2713516,
+  "tags": {
+   "barrier": "toll_booth",
+   "name": "Peaje Puentes Negros"
+  },
+  "ways": [
+   {
+    "id": 677573913,
+    "class": "primary",
+    "ref": "Q-97-N",
+    "name": "Ruta Q-97-N",
+    "destination": "",
+    "oneway": true,
+    "heading": 289.7
+   }
+  ],
+  "clearance": [
+   24.0,
+   22.0
+  ]
+ },
+ {
+  "id": 6479098231,
+  "kind": "gantry",
+  "lat": -33.5819958,
+  "lon": -70.6112359,
+  "tags": {
+   "highway": "toll_gantry",
+   "name": "Peaje Gabriela Poniente"
+  },
+  "ways": [
+   {
+    "id": 690564861,
+    "class": "motorway_link",
+    "ref": "",
+    "name": "",
+    "destination": "La Pintana",
+    "oneway": true,
+    "heading": 177.6
+   },
+   {
+    "id": 1027213327,
+    "class": "motorway_link",
+    "ref": "",
+    "name": "",
+    "destination": "La Pintana",
+    "oneway": true,
+    "heading": 176.5
+   }
+  ],
+  "clearance": [
+   11.5,
+   5.3
+  ]
+ },
+ {
+  "id": 6479098244,
+  "kind": "gantry",
+  "lat": -33.5816991,
+  "lon": -70.6102952,
+  "tags": {
+   "highway": "toll_gantry",
+   "name": "Peaje Gabriela Oriente"
+  },
+  "ways": [
+   {
+    "id": 690564864,
+    "class": "motorway_link",
+    "ref": "",
+    "name": "",
+    "destination": "",
+    "oneway": true,
+    "heading": 332.5
+   },
+   {
+    "id": 1027209976,
+    "class": "motorway_link",
+    "ref": "",
+    "name": "",
+    "destination": "",
+    "oneway": true,
+    "heading": 331.6
+   }
+  ],
+  "clearance": [
+   24.0,
+   9.6
+  ]
+ },
+ {
+  "id": 6508970705,
+  "kind": "gantry",
+  "lat": -33.418078,
+  "lon": -70.7910033,
+  "tags": {
+   "highway": "toll_gantry",
+   "name": "P09 Ruta 68 - Américo Vespucio Poniente",
+   "ref": "P09"
+  },
+  "ways": [
+   {
+    "id": 693329886,
+    "class": "motorway",
+    "ref": "",
+    "name": "Autopista Costanera Norte",
+    "destination": "",
+    "oneway": true,
+    "heading": 54.1
+   }
+  ],
+  "clearance": [
+   24.0,
+   24.0
+  ]
+ },
+ {
+  "id": 6508970707,
+  "kind": "gantry",
+  "lat": -33.4178581,
+  "lon": -70.7908552,
+  "tags": {
+   "highway": "toll_gantry",
+   "name": "P09 Américo Vespucio Poniente - Ruta 68",
+   "ref": "P09"
+  },
+  "ways": [
+   {
+    "id": 208113776,
+    "class": "motorway",
+    "ref": "",
+    "name": "Autopista Costanera Norte",
+    "destination": "",
+    "oneway": true,
+    "heading": 233.7
+   },
+   {
+    "id": 693329888,
+    "class": "motorway",
+    "ref": "",
+    "name": "Autopista Costanera Norte",
+    "destination": "",
+    "oneway": true,
+    "heading": 232.9
+   }
+  ],
+  "clearance": [
+   24.0,
+   12.1
+  ]
+ },
+ {
+  "id": 6509152132,
+  "kind": "gantry",
+  "lat": -33.4130639,
+  "lon": -70.7667427,
+  "tags": {
+   "highway": "toll_gantry",
+   "name": "P6.2 Américo Vespucio Poniente - Petersen",
+   "ref": "P6.2"
+  },
+  "ways": [
+   {
+    "id": 208113779,
+    "class": "motorway",
+    "ref": "",
+    "name": "Autopista Costanera Norte",
+    "destination": "",
+    "oneway": true,
+    "heading": 93.5
+   }
+  ],
+  "clearance": [
+   24.0,
+   24.0
+  ]
+ },
+ {
+  "id": 6509152133,
+  "kind": "gantry",
+  "lat": -33.4129722,
+  "lon": -70.7664565,
+  "tags": {
+   "highway": "toll_gantry",
+   "name": "P6.2 Petersen - Américo Vespucio Poniente",
+   "ref": "P6.2"
+  },
+  "ways": [
+   {
+    "id": 38950986,
+    "class": "motorway",
+    "ref": "",
+    "name": "Autopista Costanera Norte",
+    "destination": "",
+    "oneway": true,
+    "heading": 273.4
+   }
+  ],
+  "clearance": [
+   24.0,
+   18.4
+  ]
+ },
+ {
+  "id": 6518635362,
+  "kind": "gantry",
+  "lat": -33.6047726,
+  "lon": -70.6038751,
+  "tags": {
+   "highway": "toll_gantry",
+   "name": "Tocornal Oriente"
+  },
+  "ways": [
+   {
+    "id": 42310958,
+    "class": "motorway_link",
+    "ref": "",
+    "name": "",
+    "destination": "",
+    "oneway": true,
+    "heading": 339.0
+   },
+   {
+    "id": 694311320,
+    "class": "motorway_link",
+    "ref": "",
+    "name": "",
+    "destination": "",
+    "oneway": true,
+    "heading": 339.6
+   }
+  ],
+  "clearance": [
+   15.5,
+   7.8
+  ]
+ },
+ {
+  "id": 6548809057,
+  "kind": "gantry",
+  "lat": -33.3398151,
+  "lon": -70.7122122,
+  "tags": {
+   "highway": "toll_gantry",
+   "operator": "Sociedad Concesionaria Nueva Aconcagua S.A.",
+   "ref": "P4 - Enlace Buenaventura"
+  },
+  "ways": [
+   {
+    "id": 697267487,
+    "class": "motorway",
+    "ref": "5",
+    "name": "Ruta 5 Norte",
+    "destination": "",
+    "oneway": true,
+    "heading": 159.5
+   }
+  ],
+  "clearance": [
+   24.0,
+   12.0
+  ]
+ },
+ {
+  "id": 6548823501,
+  "kind": "gantry",
+  "lat": -33.357992,
+  "lon": -70.7040905,
+  "tags": {
+   "highway": "toll_gantry",
+   "operator": "Sociedad Concesionaria Nueva Aconcagua S.A.",
+   "ref": "P2 - Paso Superior Lo Marcoleta"
+  },
+  "ways": [
+   {
+    "id": 1062356582,
+    "class": "motorway",
+    "ref": "5",
+    "name": "Ruta 5 Norte",
+    "destination": "",
+    "oneway": true,
+    "heading": 159.3
+   }
+  ],
+  "clearance": [
+   24.0,
+   16.6
+  ]
+ },
+ {
+  "id": 6548823505,
+  "kind": "gantry",
+  "lat": -33.3580071,
+  "lon": -70.7038343,
+  "tags": {
+   "highway": "toll_gantry",
+   "operator": "Sociedad Concesionaria Nueva Aconcagua S.A.",
+   "ref": "P1 - Paso Superior Lo Marcoleta"
+  },
+  "ways": [
+   {
+    "id": 30679885,
+    "class": "motorway",
+    "ref": "5",
+    "name": "Ruta 5 Norte",
+    "destination": "",
+    "oneway": true,
+    "heading": 339.5
+   }
+  ],
+  "clearance": [
+   24.0,
+   16.2
+  ]
+ },
+ {
+  "id": 6613063427,
+  "kind": "booth",
+  "lat": -33.3715517,
+  "lon": -71.3000625,
+  "tags": {
+   "barrier": "toll_booth",
+   "fee": "2300",
+   "name": "Peaje Zapata Rutas del Pacífico",
+   "phone": "+5626800002"
+  },
+  "ways": [
+   {
+    "id": 704303252,
+    "class": "motorway",
+    "ref": "68",
+    "name": "Ruta 68",
+    "destination": "",
+    "oneway": true,
+    "heading": 118.0
+   }
+  ],
+  "clearance": [
+   24.0,
+   24.0
+  ]
+ },
+ {
+  "id": 6613063432,
+  "kind": "booth",
+  "lat": -33.3706472,
+  "lon": -71.2994676,
+  "tags": {
+   "barrier": "toll_booth",
+   "fee": "2300",
+   "name": "Peaje Zapata Rutas del Pacífico",
+   "phone": "+5626800002"
+  },
+  "ways": [
+   {
+    "id": 704303254,
+    "class": "motorway",
+    "ref": "68",
+    "name": "Ruta 68",
+    "destination": "",
+    "oneway": true,
+    "heading": 298.7
+   }
+  ],
+  "clearance": [
+   14.9,
+   24.0
+  ]
+ },
+ {
+  "id": 6615396115,
+  "kind": "gantry",
+  "lat": -33.2799197,
+  "lon": -70.7390951,
+  "tags": {
+   "highway": "toll_gantry",
+   "name": "Pórtico 8 - Enlace Lo Pinto",
+   "operator": "Sociedad Concesionaria Nueva Aconcagua S.A.",
+   "ref": "P8"
+  },
+  "ways": [
+   {
+    "id": 704417519,
+    "class": "motorway",
+    "ref": "5",
+    "name": "Ruta 5 Norte",
+    "destination": "",
+    "oneway": true,
+    "heading": 159.4
+   }
+  ],
+  "clearance": [
+   24.0,
+   14.6
+  ]
+ },
+ {
+  "id": 6615396116,
+  "kind": "gantry",
+  "lat": -33.2799505,
+  "lon": -70.7388797,
+  "tags": {
+   "highway": "toll_gantry",
+   "name": "Pórtico 7 - Enlace Lo Pinto",
+   "operator": "Sociedad Concesionaria Nueva Aconcagua S.A.",
+   "ref": "P7"
+  },
+  "ways": [
+   {
+    "id": 930147276,
+    "class": "motorway",
+    "ref": "5",
+    "name": "Ruta 5 Norte",
+    "destination": "",
+    "oneway": true,
+    "heading": 339.4
+   }
+  ],
+  "clearance": [
+   24.0,
+   14.8
+  ]
+ },
+ {
+  "id": 6615396126,
+  "kind": "gantry",
+  "lat": -33.3170776,
+  "lon": -70.7224191,
+  "tags": {
+   "highway": "toll_gantry",
+   "name": "Pórtico 6 - Paso Superior La Montaña",
+   "operator": "Sociedad Concesionaria Nueva Aconcagua S.A.",
+   "ref": "P6"
+  },
+  "ways": [
+   {
+    "id": 704417532,
+    "class": "motorway",
+    "ref": "5",
+    "name": "Ruta 5 Norte",
+    "destination": "",
+    "oneway": true,
+    "heading": 159.5
+   }
+  ],
+  "clearance": [
+   24.0,
+   11.2
+  ]
+ },
+ {
+  "id": 6615396127,
+  "kind": "gantry",
+  "lat": -33.31711,
+  "lon": -70.7222014,
+  "tags": {
+   "highway": "toll_gantry",
+   "name": "Pórtico 5 - Paso Superior La Montaña",
+   "operator": "Sociedad Concesionaria Nueva Aconcagua S.A.",
+   "ref": "P5"
+  },
+  "ways": [
+   {
+    "id": 704417533,
+    "class": "motorway",
+    "ref": "5",
+    "name": "Ruta 5 Norte",
+    "destination": "",
+    "oneway": true,
+    "heading": 339.4
+   }
+  ],
+  "clearance": [
+   24.0,
+   17.1
+  ]
+ },
+ {
+  "id": 6630779555,
+  "kind": "booth",
+  "lat": -20.21606,
+  "lon": -69.9034424,
+  "tags": {
+   "barrier": "toll_booth"
+  },
+  "ways": [
+   {
+    "id": 1098672930,
+    "class": "motorway",
+    "ref": "16",
+    "name": "Ruta 16",
+    "destination": "",
+    "oneway": true,
+    "heading": 256.6
+   }
+  ],
+  "clearance": [
+   24.0,
+   8.7
+  ]
+ },
+ {
+  "id": 6630779556,
+  "kind": "booth",
+  "lat": -20.2161726,
+  "lon": -69.9034143,
+  "tags": {
+   "barrier": "toll_booth"
+  },
+  "ways": [
+   {
+    "id": 705693417,
+    "class": "motorway",
+    "ref": "16",
+    "name": "Ruta 16",
+    "destination": "",
+    "oneway": true,
+    "heading": 76.6
+   }
+  ],
+  "clearance": [
+   15.1,
+   16.0
+  ]
+ },
+ {
+  "id": 6781610121,
+  "kind": "booth",
+  "lat": -36.7579304,
+  "lon": -73.0113164,
+  "tags": {
+   "barrier": "toll_booth",
+   "name": "Peaje Penco"
+  },
+  "ways": [
+   {
+    "id": 713587760,
+    "class": "trunk",
+    "ref": "",
+    "name": "Ruta Interportuaria",
+    "destination": "",
+    "oneway": true,
+    "heading": 66.1
+   }
+  ],
+  "clearance": [
+   24.0,
+   24.0
+  ]
+ },
+ {
+  "id": 6810111577,
+  "kind": "camera",
+  "lat": -33.4235764,
+  "lon": -70.6324078,
+  "tags": {
+   "highway": "speed_camera"
+  },
+  "ways": []
+ },
+ {
+  "id": 6876949435,
+  "kind": "gantry",
+  "lat": -33.3961477,
+  "lon": -70.6041337,
+  "tags": {
+   "highway": "toll_gantry",
+   "ref": "P203"
+  },
+  "ways": [
+   {
+    "id": 734347339,
+    "class": "motorway_link",
+    "ref": "",
+    "name": "",
+    "destination": "",
+    "oneway": true,
+    "heading": 11.2
+   },
+   {
+    "id": 955153785,
+    "class": "motorway_link",
+    "ref": "",
+    "name": "",
+    "destination": "",
+    "oneway": true,
+    "heading": 16.4
+   }
+  ],
+  "clearance": [
+   5.4,
+   24.0
+  ]
+ },
+ {
+  "id": 6876949475,
+  "kind": "gantry",
+  "lat": -33.3916344,
+  "lon": -70.5970934,
+  "tags": {
+   "highway": "toll_gantry",
+   "ref": "P212"
+  },
+  "ways": [
+   {
+    "id": 734347336,
+    "class": "motorway_link",
+    "ref": "",
+    "name": "",
+    "destination": "",
+    "oneway": true,
+    "heading": 240.3
+   },
+   {
+    "id": 734347341,
+    "class": "motorway_link",
+    "ref": "",
+    "name": "",
+    "destination": "",
+    "oneway": true,
+    "heading": 230.0
+   }
+  ],
+  "clearance": [
+   5.8,
+   24.0
+  ]
+ },
+ {
+  "id": 6876949534,
+  "kind": "gantry",
+  "lat": -33.3964481,
+  "lon": -70.6198001,
+  "tags": {
+   "highway": "toll_gantry",
+   "ref": "P201"
+  },
+  "ways": [
+   {
+    "id": 734347334,
+    "class": "motorway_link",
+    "ref": "",
+    "name": "",
+    "destination": "",
+    "oneway": true,
+    "heading": 108.8
+   },
+   {
+    "id": 734347335,
+    "class": "motorway",
+    "ref": "70",
+    "name": "Autopista Vespucio Oriente",
+    "destination": "",
+    "oneway": true,
+    "heading": 121.5
+   },
+   {
+    "id": 914244740,
+    "class": "motorway",
+    "ref": "70",
+    "name": "Autopista Vespucio Oriente",
+    "destination": "",
+    "oneway": true,
+    "heading": 116.3
+   }
+  ],
+  "clearance": [
+   24.0,
+   5.8
+  ]
+ },
+ {
+  "id": 6876949652,
+  "kind": "gantry",
+  "lat": -33.3952496,
+  "lon": -70.6101099,
+  "tags": {
+   "fixme": "approx location",
+   "highway": "toll_gantry",
+   "ref": "P110"
+  },
+  "ways": [
+   {
+    "id": 734347338,
+    "class": "motorway",
+    "ref": "70",
+    "name": "Autopista Vespucio Oriente",
+    "destination": "",
+    "oneway": true,
+    "heading": 227.1
+   },
+   {
+    "id": 1014654434,
+    "class": "service",
+    "ref": "",
+    "name": "",
+    "destination": "",
+    "oneway": true,
+    "heading": 194.7
+   }
+  ],
+  "clearance": [
+   24.0,
+   24.0
+  ]
+ },
+ {
+  "id": 7027451707,
+  "kind": "booth",
+  "lat": -36.9322259,
+  "lon": -71.562298,
+  "tags": {
+   "barrier": "toll_booth"
+  },
+  "ways": [
+   {
+    "id": 28009471,
+    "class": "track",
+    "ref": "",
+    "name": "Accesso Fundo Los Cipreses",
+    "destination": "",
+    "oneway": false,
+    "heading": 87.9
+   }
+  ],
+  "clearance": [
+   24.0,
+   24.0
+  ]
+ },
+ {
+  "id": 7246690339,
+  "kind": "camera",
+  "lat": -39.8190458,
+  "lon": -73.2477408,
+  "tags": {
+   "highway": "speed_camera"
+  },
+  "ways": []
+ },
+ {
+  "id": 7571612557,
+  "kind": "camera",
+  "lat": -33.657407,
+  "lon": -70.923751,
+  "tags": {
+   "highway": "speed_camera"
+  },
+  "ways": []
+ },
+ {
+  "id": 7857987358,
+  "kind": "gantry",
+  "lat": -33.4301386,
+  "lon": -70.5747034,
+  "tags": {
+   "highway": "toll_gantry",
+   "ref": "P101"
+  },
+  "ways": [
+   {
+    "id": 842298169,
+    "class": "motorway_link",
+    "ref": "",
+    "name": "",
+    "destination": "",
+    "oneway": true,
+    "heading": 352.7
+   }
+  ],
+  "clearance": [
+   3.4,
+   5.6
+  ]
+ },
+ {
+  "id": 7857987360,
+  "kind": "gantry",
+  "lat": -33.4259696,
+  "lon": -70.5756851,
+  "tags": {
+   "highway": "toll_gantry",
+   "ref": "P210"
+  },
+  "ways": [
+   {
+    "id": 842298171,
+    "class": "motorway_link",
+    "ref": "",
+    "name": "",
+    "destination": "",
+    "oneway": true,
+    "heading": 95.4
+   },
+   {
+    "id": 842298172,
+    "class": "motorway_link",
+    "ref": "",
+    "name": "",
+    "destination": "",
+    "oneway": true,
+    "heading": 97.2
+   }
+  ],
+  "clearance": [
+   2.9,
+   2.9
+  ]
+ },
+ {
+  "id": 7857987369,
+  "kind": "gantry",
+  "lat": -33.4204151,
+  "lon": -70.5814201,
+  "tags": {
+   "highway": "toll_gantry"
+  },
+  "ways": [
+   {
+    "id": 842298173,
+    "class": "motorway_link",
+    "ref": "",
+    "name": "",
+    "destination": "",
+    "oneway": true,
+    "heading": 327.7
+   },
+   {
+    "id": 842298174,
+    "class": "motorway_link",
+    "ref": "",
+    "name": "",
+    "destination": "",
+    "oneway": true,
+    "heading": 329.0
+   }
+  ],
+  "clearance": [
+   4.2,
+   6.9
+  ]
+ },
+ {
+  "id": 7857987371,
+  "kind": "gantry",
+  "lat": -33.3966044,
+  "lon": -70.5887555,
+  "tags": {
+   "highway": "toll_gantry",
+   "ref": "P108"
+  },
+  "ways": [
+   {
+    "id": 1292564522,
+    "class": "motorway_link",
+    "ref": "",
+    "name": "",
+    "destination": "",
+    "oneway": true,
+    "heading": 334.6
+   }
+  ],
+  "clearance": [
+   4.5,
+   7.2
+  ]
+ },
+ {
+  "id": 7857987375,
+  "kind": "gantry",
+  "lat": -33.3927556,
+  "lon": -70.5924714,
+  "tags": {
+   "highway": "toll_gantry"
+  },
+  "ways": [
+   {
+    "id": 842298177,
+    "class": "motorway_link",
+    "ref": "",
+    "name": "",
+    "destination": "",
+    "oneway": true,
+    "heading": 129.0
+   },
+   {
+    "id": 842298178,
+    "class": "motorway_link",
+    "ref": "",
+    "name": "",
+    "destination": "",
+    "oneway": true,
+    "heading": 132.5
+   }
+  ],
+  "clearance": [
+   2.3,
+   6.4
+  ]
+ },
+ {
+  "id": 7857987382,
+  "kind": "gantry",
+  "lat": -33.4002342,
+  "lon": -70.5875491,
+  "tags": {
+   "highway": "toll_gantry",
+   "ref": "P205"
+  },
+  "ways": [
+   {
+    "id": 1292564521,
+    "class": "motorway_link",
+    "ref": "",
+    "name": "",
+    "destination": "",
+    "oneway": true,
+    "heading": 167.5
+   }
+  ],
+  "clearance": [
+   3.8,
+   5.0
+  ]
+ },
+ {
+  "id": 7858008986,
+  "kind": "gantry",
+  "lat": -33.4094018,
+  "lon": -70.5869709,
+  "tags": {
+   "highway": "toll_gantry",
+   "ref": "P104"
+  },
+  "ways": [
+   {
+    "id": 842298181,
+    "class": "motorway_link",
+    "ref": "",
+    "name": "",
+    "destination": "",
+    "oneway": true,
+    "heading": 339.1
+   },
+   {
+    "id": 842298182,
+    "class": "motorway_link",
+    "ref": "",
+    "name": "",
+    "destination": "",
+    "oneway": true,
+    "heading": 340.3
+   }
+  ],
+  "clearance": [
+   2.0,
+   3.2
+  ]
+ },
+ {
+  "id": 7858008992,
+  "kind": "gantry",
+  "lat": -33.4244301,
+  "lon": -70.5784158,
+  "tags": {
+   "highway": "toll_gantry",
+   "ref": "P209"
+  },
+  "ways": [
+   {
+    "id": 842298183,
+    "class": "motorway_link",
+    "ref": "",
+    "name": "",
+    "destination": "",
+    "oneway": true,
+    "heading": 138.1
+   },
+   {
+    "id": 842298184,
+    "class": "motorway_link",
+    "ref": "",
+    "name": "",
+    "destination": "",
+    "oneway": true,
+    "heading": 139.0
+   }
+  ],
+  "clearance": [
+   4.3,
+   5.2
+  ]
+ },
+ {
+  "id": 8115272314,
+  "kind": "camera",
+  "lat": -23.6024373,
+  "lon": -70.3848263,
+  "tags": {
+   "highway": "speed_camera"
+  },
+  "ways": []
+ },
+ {
+  "id": 8235341176,
+  "kind": "camera",
+  "lat": -39.8238385,
+  "lon": -73.2275251,
+  "tags": {
+   "highway": "speed_camera"
+  },
+  "ways": []
+ },
+ {
+  "id": 8395691034,
+  "kind": "camera",
+  "lat": -33.6162999,
+  "lon": -70.5747378,
+  "tags": {
+   "highway": "speed_camera"
+  },
+  "ways": []
+ },
+ {
+  "id": 8416924649,
+  "kind": "camera",
+  "lat": -33.0476678,
+  "lon": -71.6314289,
+  "tags": {
+   "highway": "speed_camera"
+  },
+  "ways": []
+ },
+ {
+  "id": 8425612492,
+  "kind": "camera",
+  "lat": -27.3673723,
+  "lon": -70.3321329,
+  "tags": {
+   "highway": "speed_camera"
+  },
+  "ways": []
+ },
+ {
+  "id": 8425641319,
+  "kind": "camera",
+  "lat": -27.3665572,
+  "lon": -70.3313355,
+  "tags": {
+   "highway": "speed_camera"
+  },
+  "ways": []
+ },
+ {
+  "id": 8490582534,
+  "kind": "camera",
+  "lat": -33.4399995,
+  "lon": -70.6650147,
+  "tags": {
+   "highway": "speed_camera"
+  },
+  "ways": []
+ },
+ {
+  "id": 8528775518,
+  "kind": "camera",
+  "lat": -33.4416483,
+  "lon": -70.6812696,
+  "tags": {
+   "highway": "speed_camera"
+  },
+  "ways": []
+ },
+ {
+  "id": 8604906240,
+  "kind": "camera",
+  "lat": -34.4383696,
+  "lon": -71.0780212,
+  "tags": {
+   "highway": "speed_camera"
+  },
+  "ways": []
+ },
+ {
+  "id": 8828228140,
+  "kind": "camera",
+  "lat": -33.6078889,
+  "lon": -70.5754513,
+  "tags": {
+   "direction": "90",
+   "highway": "speed_camera"
+  },
+  "ways": []
+ },
+ {
+  "id": 8954761153,
+  "kind": "booth",
+  "lat": -41.7234459,
+  "lon": -73.3740032,
+  "tags": {
+   "barrier": "toll_booth"
+  },
+  "ways": [
+   {
+    "id": 286180109,
+    "class": "motorway_link",
+    "ref": "",
+    "name": "",
+    "destination": "Chiloé",
+    "oneway": true,
+    "heading": 202.0
+   }
+  ],
+  "clearance": [
+   5.3,
+   24.0
+  ]
+ },
+ {
+  "id": 9008699779,
+  "kind": "gantry",
+  "lat": -33.6693012,
+  "lon": -71.1507237,
+  "tags": {
+   "highway": "toll_gantry",
+   "name": "Pomaire",
+   "ref": "T8"
+  },
+  "ways": [
+   {
+    "id": 731105454,
+    "class": "motorway",
+    "ref": "78",
+    "name": "Ruta 78",
+    "destination": "",
+    "oneway": true,
+    "heading": 266.3
+   }
+  ],
+  "clearance": [
+   23.4,
+   24.0
+  ]
+ },
+ {
+  "id": 9193098855,
+  "kind": "gantry",
+  "lat": -33.3896504,
+  "lon": -70.6000072,
+  "tags": {
+   "highway": "toll_gantry"
+  },
+  "ways": [
+   {
+    "id": 995551005,
+    "class": "motorway_link",
+    "ref": "",
+    "name": "",
+    "destination": "",
+    "oneway": true,
+    "heading": 276.7
+   }
+  ],
+  "clearance": [
+   1.9,
+   3.5
+  ]
+ },
+ {
+  "id": 9193205577,
+  "kind": "gantry",
+  "lat": -33.4325433,
+  "lon": -70.5744918,
+  "tags": {
+   "highway": "toll_gantry",
+   "ref": "P211"
+  },
+  "ways": [
+   {
+    "id": 995561257,
+    "class": "motorway_link",
+    "ref": "",
+    "name": "",
+    "destination": "",
+    "oneway": true,
+    "heading": 172.6
+   },
+   {
+    "id": 995561258,
+    "class": "motorway_link",
+    "ref": "",
+    "name": "",
+    "destination": "",
+    "oneway": true,
+    "heading": 172.8
+   }
+  ],
+  "clearance": [
+   3.7,
+   6.0
+  ]
+ },
+ {
+  "id": 9193322368,
+  "kind": "gantry",
+  "lat": -33.4124572,
+  "lon": -70.5820353,
+  "tags": {
+   "highway": "toll_gantry",
+   "ref": "P103"
+  },
+  "ways": [
+   {
+    "id": 995573746,
+    "class": "motorway_link",
+    "ref": "",
+    "name": "",
+    "destination": "",
+    "oneway": true,
+    "heading": 58.3
+   },
+   {
+    "id": 995573748,
+    "class": "motorway_link",
+    "ref": "",
+    "name": "",
+    "destination": "",
+    "oneway": true,
+    "heading": 58.5
+   }
+  ],
+  "clearance": [
+   9.1,
+   3.2
+  ]
+ },
+ {
+  "id": 9193389137,
+  "kind": "gantry",
+  "lat": -33.401491,
+  "lon": -70.5804876,
+  "tags": {
+   "highway": "toll_gantry"
+  },
+  "ways": [
+   {
+    "id": 995581646,
+    "class": "motorway_link",
+    "ref": "",
+    "name": "",
+    "destination": "",
+    "oneway": true,
+    "heading": 243.5
+   },
+   {
+    "id": 995581647,
+    "class": "motorway_link",
+    "ref": "",
+    "name": "",
+    "destination": "",
+    "oneway": true,
+    "heading": 243.4
+   }
+  ],
+  "clearance": [
+   4.1,
+   4.5
+  ]
+ },
+ {
+  "id": 9193389152,
+  "kind": "gantry",
+  "lat": -33.4050356,
+  "lon": -70.5863334,
+  "tags": {
+   "highway": "toll_gantry"
+  },
+  "ways": [
+   {
+    "id": 995581650,
+    "class": "motorway_link",
+    "ref": "",
+    "name": "",
+    "destination": "",
+    "oneway": true,
+    "heading": 175.8
+   }
+  ],
+  "clearance": [
+   2.7,
+   1.7
+  ]
+ },
+ {
+  "id": 9438229387,
+  "kind": "booth",
+  "lat": -34.7962248,
+  "lon": -71.0479353,
+  "tags": {
+   "barrier": "toll_booth"
+  },
+  "ways": [
+   {
+    "id": 1124476323,
+    "class": "motorway",
+    "ref": "5",
+    "name": "Ruta 5 Sur",
+    "destination": "",
+    "oneway": true,
+    "heading": 12.5
+   }
+  ],
+  "clearance": [
+   11.8,
+   24.0
+  ]
+ },
+ {
+  "id": 9493843494,
+  "kind": "booth",
+  "lat": -34.5951184,
+  "lon": -70.9732407,
+  "tags": {
+   "barrier": "toll_booth"
+  },
+  "ways": [
+   {
+    "id": 1030068081,
+    "class": "motorway_link",
+    "ref": "",
+    "name": "",
+    "destination": "Sierras de Bellavista;Termas del Flaco;San Fernando",
+    "oneway": true,
+    "heading": 43.6
+   }
+  ],
+  "clearance": [
+   2.8,
+   24.0
+  ]
+ },
+ {
+  "id": 9515305316,
+  "kind": "gantry",
+  "lat": -33.4099885,
+  "lon": -70.6022244,
+  "tags": {
+   "bicycle": "no",
+   "foot": "no",
+   "highway": "toll_gantry",
+   "horse": "no",
+   "maxheight": "4.3",
+   "motor_vehicle": "yes",
+   "name": "P8.3 Costanera Norte - Las Tranqueras",
+   "opening_hours": "24/7",
+   "ref": "P8.3"
+  },
+  "ways": [
+   {
+    "id": 607761620,
+    "class": "motorway_link",
+    "ref": "",
+    "name": "",
+    "destination": "",
+    "oneway": true,
+    "heading": 17.1
+   }
+  ],
+  "clearance": [
+   4.4,
+   2.8
+  ]
+ },
+ {
+  "id": 9515321517,
+  "kind": "gantry",
+  "lat": -33.4084907,
+  "lon": -70.6019447,
+  "tags": {
+   "highway": "toll_gantry",
+   "name": "P8.2 Costanera Norte - Las Tranqueras",
+   "ref": "P8.2"
+  },
+  "ways": [
+   {
+    "id": 693347744,
+    "class": "motorway_link",
+    "ref": "",
+    "name": "",
+    "destination": "",
+    "oneway": true,
+    "heading": 82.4
+   }
+  ],
+  "clearance": [
+   4.6,
+   4.6
+  ]
+ },
+ {
+  "id": 9516346638,
+  "kind": "gantry",
+  "lat": -33.4221473,
+  "lon": -70.6198252,
+  "tags": {
+   "highway": "toll_gantry",
+   "name": "SB Salida Bellavista",
+   "ref": "SB"
+  },
+  "ways": [
+   {
+    "id": 693347749,
+    "class": "motorway_link",
+    "ref": "",
+    "name": "",
+    "destination": "",
+    "oneway": true,
+    "heading": 239.2
+   }
+  ],
+  "clearance": [
+   6.5,
+   4.3
+  ]
+ },
+ {
+  "id": 9566814796,
+  "kind": "gantry",
+  "lat": -33.596894,
+  "lon": -70.7157922,
+  "tags": {
+   "highway": "toll_gantry",
+   "name": "PA37 - Colón - Calera de Tango",
+   "ref": "PA37"
+  },
+  "ways": [
+   {
+    "id": 974550150,
+    "class": "motorway",
+    "ref": "5",
+    "name": "Autopista Central",
+    "destination": "",
+    "oneway": true,
+    "heading": 185.9
+   }
+  ],
+  "clearance": [
+   24.0,
+   13.6
+  ]
+ },
+ {
+  "id": 9611695677,
+  "kind": "gantry",
+  "lat": -33.4563798,
+  "lon": -70.7671522,
+  "tags": {
+   "highway": "toll_gantry",
+   "name": "P2 Ruta 68 - Los Mares",
+   "ref": "P2"
+  },
+  "ways": [
+   {
+    "id": 694290466,
+    "class": "motorway",
+    "ref": "70",
+    "name": "Autopista Vespucio Norte",
+    "destination": "",
+    "oneway": true,
+    "heading": 136.0
+   }
+  ],
+  "clearance": [
+   24.0,
+   7.8
+  ]
+ },
+ {
+  "id": 9611695678,
+  "kind": "gantry",
+  "lat": -33.4512133,
+  "lon": -70.772985,
+  "tags": {
+   "highway": "toll_gantry",
+   "name": "P16 Santa Elena - Ruta 68",
+   "ref": "P16"
+  },
+  "ways": [
+   {
+    "id": 1501541502,
+    "class": "motorway",
+    "ref": "70",
+    "name": "Autopista Vespucio Norte",
+    "destination": "",
+    "oneway": true,
+    "heading": 315.4
+   }
+  ],
+  "clearance": [
+   24.0,
+   8.3
+  ]
+ },
+ {
+  "id": 9624207147,
+  "kind": "gantry",
+  "lat": -33.5297901,
+  "lon": -70.6048452,
+  "tags": {
+   "highway": "toll_gantry",
+   "name": "P4.1 Gnmo. de Alderete - Santa Julia",
+   "ref": "P4.1"
+  },
+  "ways": [
+   {
+    "id": 694273414,
+    "class": "motorway",
+    "ref": "70",
+    "name": "Autopista Vespucio Sur",
+    "destination": "",
+    "oneway": true,
+    "heading": 209.8
+   }
+  ],
+  "clearance": [
+   24.0,
+   4.6
+  ]
+ },
+ {
+  "id": 9626675441,
+  "kind": "gantry",
+  "lat": -33.3712087,
+  "lon": -70.5229107,
+  "tags": {
+   "highway": "toll_gantry",
+   "name": "P00 Puente San Francisco - Puente Padre Arteaga",
+   "ref": "P00"
+  },
+  "ways": [
+   {
+    "id": 453537175,
+    "class": "motorway",
+    "ref": "",
+    "name": "Autopista Costanera Norte",
+    "destination": "",
+    "oneway": true,
+    "heading": 73.8
+   }
+  ],
+  "clearance": [
+   24.0,
+   24.0
+  ]
+ },
+ {
+  "id": 9627393148,
+  "kind": "gantry",
+  "lat": -33.3846042,
+  "lon": -70.5926964,
+  "tags": {
+   "highway": "toll_gantry",
+   "ref": "P2.1 Gran Vía - Centenario"
+  },
+  "ways": [
+   {
+    "id": 693347732,
+    "class": "motorway",
+    "ref": "",
+    "name": "Autopista Costanera Norte",
+    "destination": "",
+    "oneway": true,
+    "heading": 225.8
+   }
+  ],
+  "clearance": [
+   24.0,
+   16.2
+  ]
+ },
+ {
+  "id": 9627393149,
+  "kind": "gantry",
+  "lat": -33.3846827,
+  "lon": -70.5926045,
+  "tags": {
+   "highway": "toll_gantry",
+   "ref": "P2.1 Puente Centenario - Gran Vía"
+  },
+  "ways": [
+   {
+    "id": 693347729,
+    "class": "motorway",
+    "ref": "",
+    "name": "Autopista Costanera Norte",
+    "destination": "",
+    "oneway": true,
+    "heading": 45.8
+   }
+  ],
+  "clearance": [
+   16.1,
+   24.0
+  ]
+ },
+ {
+  "id": 9638303963,
+  "kind": "gantry",
+  "lat": -33.4241131,
+  "lon": -70.6218108,
+  "tags": {
+   "highway": "toll_gantry",
+   "name": "P03 Torres Tajamar - Puente Lo Saldes",
+   "ref": "P03"
+  },
+  "ways": [
+   {
+    "id": 693347752,
+    "class": "motorway",
+    "ref": "",
+    "name": "Autopista Costanera Norte",
+    "destination": "",
+    "oneway": true,
+    "heading": 39.8
+   }
+  ],
+  "clearance": [
+   16.9,
+   24.0
+  ]
+ },
+ {
+  "id": 9638303965,
+  "kind": "gantry",
+  "lat": -33.4239919,
+  "lon": -70.6219547,
+  "tags": {
+   "highway": "toll_gantry",
+   "name": "P03 Puente Lo Saldes - Vivaceta",
+   "ref": "P03"
+  },
+  "ways": [
+   {
+    "id": 693347750,
+    "class": "motorway",
+    "ref": "",
+    "name": "Autopista Costanera Norte",
+    "destination": "",
+    "oneway": true,
+    "heading": 221.3
+   }
+  ],
+  "clearance": [
+   24.0,
+   21.7
+  ]
+ },
+ {
+  "id": 9641637788,
+  "kind": "gantry",
+  "lat": -33.411826,
+  "lon": -70.7395828,
+  "tags": {
+   "highway": "toll_gantry",
+   "name": "P6.1 Petersen - Carrascal",
+   "ref": "P6.1"
+  },
+  "ways": [
+   {
+    "id": 693347765,
+    "class": "motorway",
+    "ref": "",
+    "name": "Autopista Costanera Norte",
+    "destination": "",
+    "oneway": true,
+    "heading": 88.8
+   }
+  ],
+  "clearance": [
+   24.0,
+   24.0
+  ]
+ },
+ {
+  "id": 9641637789,
+  "kind": "gantry",
+  "lat": -33.4117097,
+  "lon": -70.7395811,
+  "tags": {
+   "highway": "toll_gantry",
+   "name": "P6.1 Carrascal - Petersen",
+   "ref": "P6.1"
+  },
+  "ways": [
+   {
+    "id": 208112165,
+    "class": "motorway",
+    "ref": "",
+    "name": "Autopista Costanera Norte",
+    "destination": "",
+    "oneway": true,
+    "heading": 269.1
+   }
+  ],
+  "clearance": [
+   24.0,
+   19.2
+  ]
+ },
+ {
+  "id": 9645902676,
+  "kind": "gantry",
+  "lat": -33.3099829,
+  "lon": -70.7018568,
+  "tags": {
+   "highway": "toll_gantry",
+   "name": "Peaje Las Canteras"
+  },
+  "ways": [
+   {
+    "id": 703501732,
+    "class": "motorway",
+    "ref": "57",
+    "name": "Autopista Los Libertadores",
+    "destination": "",
+    "oneway": true,
+    "heading": 207.4
+   }
+  ],
+  "clearance": [
+   13.0,
+   3.9
+  ]
+ },
+ {
+  "id": 9645902677,
+  "kind": "gantry",
+  "lat": -33.310002,
+  "lon": -70.7017482,
+  "tags": {
+   "highway": "toll_gantry",
+   "name": "Peaje Las Canteras"
+  },
+  "ways": [
+   {
+    "id": 703501731,
+    "class": "motorway",
+    "ref": "57",
+    "name": "Autopista Los Libertadores",
+    "destination": "",
+    "oneway": true,
+    "heading": 27.8
+   }
+  ],
+  "clearance": [
+   16.5,
+   4.0
+  ]
+ },
+ {
+  "id": 9651968599,
+  "kind": "gantry",
+  "lat": -33.4555165,
+  "lon": -70.8948554,
+  "tags": {
+   "highway": "toll_gantry"
+  },
+  "ways": [
+   {
+    "id": 703466364,
+    "class": "motorway",
+    "ref": "68",
+    "name": "Ruta 68",
+    "destination": "",
+    "oneway": true,
+    "heading": 68.0
+   }
+  ],
+  "clearance": [
+   17.6,
+   3.8
+  ]
+ },
+ {
+  "id": 9651968600,
+  "kind": "gantry",
+  "lat": -33.455434,
+  "lon": -70.8948976,
+  "tags": {
+   "highway": "toll_gantry"
+  },
+  "ways": [
+   {
+    "id": 1050305279,
+    "class": "motorway",
+    "ref": "68",
+    "name": "Ruta 68",
+    "destination": "",
+    "oneway": true,
+    "heading": 247.7
+   }
+  ],
+  "clearance": [
+   14.6,
+   3.9
+  ]
+ },
+ {
+  "id": 9668288305,
+  "kind": "gantry",
+  "lat": -33.3690452,
+  "lon": -71.303257,
+  "tags": {
+   "highway": "toll_gantry"
+  },
+  "ways": [
+   {
+    "id": 229220441,
+    "class": "motorway",
+    "ref": "68",
+    "name": "Ruta 68",
+    "destination": "",
+    "oneway": true,
+    "heading": 124.3
+   }
+  ],
+  "clearance": [
+   24.0,
+   3.6
+  ]
+ },
+ {
+  "id": 9668288306,
+  "kind": "gantry",
+  "lat": -33.3689679,
+  "lon": -71.3032001,
+  "tags": {
+   "highway": "toll_gantry"
+  },
+  "ways": [
+   {
+    "id": 549787953,
+    "class": "motorway",
+    "ref": "68",
+    "name": "Ruta 68",
+    "destination": "",
+    "oneway": true,
+    "heading": 304.7
+   }
+  ],
+  "clearance": [
+   24.0,
+   4.9
+  ]
+ },
+ {
+  "id": 9695367765,
+  "kind": "gantry",
+  "lat": -33.4024008,
+  "lon": -70.5816916,
+  "tags": {
+   "highway": "toll_gantry",
+   "name": "P8.3 Costanera Norte - Las Tranqueras",
+   "ref": "P8.3"
+  },
+  "ways": [
+   {
+    "id": 995581645,
+    "class": "motorway_link",
+    "ref": "",
+    "name": "",
+    "destination": "",
+    "oneway": true,
+    "heading": 63.1
+   },
+   {
+    "id": 1055112323,
+    "class": "motorway_link",
+    "ref": "",
+    "name": "",
+    "destination": "",
+    "oneway": true,
+    "heading": 63.4
+   }
+  ],
+  "clearance": [
+   5.4,
+   3.5
+  ]
+ },
+ {
+  "id": 9714023298,
+  "kind": "booth",
+  "lat": -32.9273809,
+  "lon": -71.2864869,
+  "tags": {
+   "barrier": "toll_booth"
+  },
+  "ways": [
+   {
+    "id": 499378024,
+    "class": "primary",
+    "ref": "64",
+    "name": "Ruta 64",
+    "destination": "",
+    "oneway": false,
+    "heading": 251.4
+   }
+  ],
+  "clearance": [
+   24.0,
+   24.0
+  ]
+ },
+ {
+  "id": 9721386231,
+  "kind": "gantry",
+  "lat": -33.0635215,
+  "lon": -71.4316713,
+  "tags": {
+   "highway": "toll_gantry"
+  },
+  "ways": [
+   {
+    "id": 704175209,
+    "class": "motorway",
+    "ref": "60",
+    "name": "Autopista Troncal Sur",
+    "destination": "",
+    "oneway": true,
+    "heading": 97.7
+   }
+  ],
+  "clearance": [
+   24.0,
+   2.3
+  ]
+ },
+ {
+  "id": 9721386232,
+  "kind": "gantry",
+  "lat": -33.063407,
+  "lon": -71.4316552,
+  "tags": {
+   "highway": "toll_gantry"
+  },
+  "ways": [
+   {
+    "id": 704175210,
+    "class": "motorway",
+    "ref": "60",
+    "name": "Autopista Troncal Sur",
+    "destination": "",
+    "oneway": true,
+    "heading": 278.0
+   }
+  ],
+  "clearance": [
+   20.8,
+   4.4
+  ]
+ },
+ {
+  "id": 9844306687,
+  "kind": "gantry",
+  "lat": -33.6954354,
+  "lon": -70.7236723,
+  "tags": {
+   "highway": "toll_gantry",
+   "name": "PA1 - La Capilla - Los Guindos",
+   "ref": "PA1"
+  },
+  "ways": [
+   {
+    "id": 933685773,
+    "class": "motorway",
+    "ref": "5",
+    "name": "Autopista Central",
+    "destination": "",
+    "oneway": true,
+    "heading": 165.7
+   }
+  ],
+  "clearance": [
+   24.0,
+   16.7
+  ]
+ },
+ {
+  "id": 9922542378,
+  "kind": "gantry",
+  "lat": -32.6296637,
+  "lon": -71.2307943,
+  "tags": {
+   "highway": "toll_gantry"
+  },
+  "ways": [
+   {
+    "id": 1082695481,
+    "class": "motorway",
+    "ref": "5",
+    "name": "Ruta 5 Norte",
+    "destination": "",
+    "oneway": true,
+    "heading": 188.6
+   }
+  ],
+  "clearance": [
+   24.0,
+   3.4
+  ]
+ },
+ {
+  "id": 9922542380,
+  "kind": "gantry",
+  "lat": -32.6296866,
+  "lon": -71.2306715,
+  "tags": {
+   "highway": "toll_gantry"
+  },
+  "ways": [
+   {
+    "id": 1082695480,
+    "class": "motorway",
+    "ref": "5",
+    "name": "Ruta 5 Norte",
+    "destination": "",
+    "oneway": true,
+    "heading": 8.9
+   }
+  ],
+  "clearance": [
+   24.0,
+   4.5
+  ]
+ },
+ {
+  "id": 9938078827,
+  "kind": "gantry",
+  "lat": -33.409307,
+  "lon": -70.5869372,
+  "tags": {
+   "highway": "toll_gantry"
+  },
+  "ways": [
+   {
+    "id": 1084507633,
+    "class": "motorway_link",
+    "ref": "",
+    "name": "",
+    "destination": "",
+    "oneway": true,
+    "heading": 341.4
+   },
+   {
+    "id": 1084507634,
+    "class": "motorway_link",
+    "ref": "",
+    "name": "",
+    "destination": "",
+    "oneway": true,
+    "heading": 340.3
+   }
+  ],
+  "clearance": [
+   3.2,
+   4.6
+  ]
+ },
+ {
+  "id": 10052503573,
+  "kind": "gantry",
+  "lat": -33.3656061,
+  "lon": -70.8016813,
+  "tags": {
+   "highway": "toll_gantry"
+  },
+  "ways": [
+   {
+    "id": 1097836282,
+    "class": "unclassified",
+    "ref": "",
+    "name": "Diego Barros Ortíz",
+    "destination": "",
+    "oneway": true,
+    "heading": 305.5
+   }
+  ],
+  "clearance": [
+   24.0,
+   24.0
+  ]
+ },
+ {
+  "id": 10052503576,
+  "kind": "gantry",
+  "lat": -33.3656392,
+  "lon": -70.8017134,
+  "tags": {
+   "highway": "toll_gantry"
+  },
+  "ways": [
+   {
+    "id": 53256651,
+    "class": "unclassified",
+    "ref": "",
+    "name": "Diego Barros Ortíz",
+    "destination": "",
+    "oneway": true,
+    "heading": 130.7
+   }
+  ],
+  "clearance": [
+   24.0,
+   24.0
+  ]
+ },
+ {
+  "id": 10282781463,
+  "kind": "gantry",
+  "lat": -34.7960831,
+  "lon": -71.048305,
+  "tags": {
+   "access": "no",
+   "fixme": "No puesto en marcha aún",
+   "highway": "toll_gantry"
+  },
+  "ways": [
+   {
+    "id": 1124476319,
+    "class": "motorway",
+    "ref": "5",
+    "name": "Ruta 5 Sur",
+    "destination": "",
+    "oneway": true,
+    "heading": 195.0
+   }
+  ],
+  "clearance": [
+   24.0,
+   8.4
+  ]
+ },
+ {
+  "id": 10282827208,
+  "kind": "booth",
+  "lat": -35.2096021,
+  "lon": -71.4115132,
+  "tags": {
+   "barrier": "toll_booth"
+  },
+  "ways": [
+   {
+    "id": 1124481428,
+    "class": "motorway",
+    "ref": "5",
+    "name": "Ruta 5 Sur",
+    "destination": "",
+    "oneway": true,
+    "heading": 217.0
+   }
+  ],
+  "clearance": [
+   8.5,
+   24.0
+  ]
+ },
+ {
+  "id": 10282827909,
+  "kind": "booth",
+  "lat": -35.2098527,
+  "lon": -71.4110924,
+  "tags": {
+   "barrier": "toll_booth"
+  },
+  "ways": [
+   {
+    "id": 1124481426,
+    "class": "motorway",
+    "ref": "5",
+    "name": "Ruta 5 Sur",
+    "destination": "",
+    "oneway": true,
+    "heading": 36.4
+   }
+  ],
+  "clearance": [
+   8.1,
+   24.0
+  ]
+ },
+ {
+  "id": 10282922112,
+  "kind": "gantry",
+  "lat": -36.009234,
+  "lon": -71.7323551,
+  "tags": {
+   "highway": "toll_gantry"
+  },
+  "ways": [
+   {
+    "id": 1003015682,
+    "class": "motorway",
+    "ref": "5",
+    "name": "Ruta 5 Sur",
+    "destination": "",
+    "oneway": true,
+    "heading": 35.2
+   }
+  ],
+  "clearance": [
+   24.0,
+   7.8
+  ]
+ },
+ {
+  "id": 10282922113,
+  "kind": "gantry",
+  "lat": -36.0091521,
+  "lon": -71.7325039,
+  "tags": {
+   "highway": "toll_gantry"
+  },
+  "ways": [
+   {
+    "id": 1003015680,
+    "class": "motorway",
+    "ref": "5",
+    "name": "Ruta 5 Sur",
+    "destination": "",
+    "oneway": true,
+    "heading": 214.8
+   }
+  ],
+  "clearance": [
+   24.0,
+   8.9
+  ]
+ },
+ {
+  "id": 10282922114,
+  "kind": "booth",
+  "lat": -36.0093252,
+  "lon": -71.7322211,
+  "tags": {
+   "barrier": "toll_booth"
+  },
+  "ways": [
+   {
+    "id": 1124494222,
+    "class": "motorway",
+    "ref": "5",
+    "name": "Ruta 5 Sur",
+    "destination": "",
+    "oneway": true,
+    "heading": 35.2
+   }
+  ],
+  "clearance": [
+   7.8,
+   24.0
+  ]
+ },
+ {
+  "id": 10282922115,
+  "kind": "booth",
+  "lat": -36.0090542,
+  "lon": -71.7326618,
+  "tags": {
+   "barrier": "toll_booth"
+  },
+  "ways": [
+   {
+    "id": 1124494221,
+    "class": "motorway",
+    "ref": "5",
+    "name": "Ruta 5 Sur",
+    "destination": "",
+    "oneway": true,
+    "heading": 213.7
+   }
+  ],
+  "clearance": [
+   8.9,
+   16.9
+  ]
+ },
+ {
+  "id": 10847869518,
+  "kind": "gantry",
+  "lat": -32.7533645,
+  "lon": -71.2532996,
+  "tags": {
+   "highway": "toll_gantry"
+  },
+  "ways": [
+   {
+    "id": 1166281058,
+    "class": "motorway",
+    "ref": "F-20",
+    "name": "Ruta F-20",
+    "destination": "",
+    "oneway": true,
+    "heading": 54.7
+   }
+  ],
+  "clearance": [
+   24.0,
+   6.2
+  ]
+ },
+ {
+  "id": 10848061260,
+  "kind": "booth",
+  "lat": -32.7533012,
+  "lon": -71.2529591,
+  "tags": {
+   "barrier": "toll_booth"
+  },
+  "ways": [
+   {
+    "id": 1166281051,
+    "class": "motorway",
+    "ref": "F-20",
+    "name": "Ruta F-20",
+    "destination": "",
+    "oneway": true,
+    "heading": 54.9
+   }
+  ],
+  "clearance": [
+   6.3,
+   24.0
+  ]
+ },
+ {
+  "id": 10848061311,
+  "kind": "gantry",
+  "lat": -32.7530126,
+  "lon": -71.252912,
+  "tags": {
+   "highway": "toll_gantry"
+  },
+  "ways": [
+   {
+    "id": 1166281062,
+    "class": "motorway",
+    "ref": "F-20",
+    "name": "Ruta F-20",
+    "destination": "",
+    "oneway": true,
+    "heading": 234.2
+   }
+  ],
+  "clearance": [
+   24.0,
+   6.4
+  ]
+ },
+ {
+  "id": 10855512915,
+  "kind": "camera",
+  "lat": -33.496108,
+  "lon": -70.6162155,
+  "tags": {
+   "highway": "speed_camera"
+  },
+  "ways": []
+ },
+ {
+  "id": 11079771062,
+  "kind": "camera",
+  "lat": -33.4583253,
+  "lon": -70.6605179,
+  "tags": {
+   "highway": "speed_camera"
+  },
+  "ways": []
+ },
+ {
+  "id": 11390818239,
+  "kind": "camera",
+  "lat": -38.7616183,
+  "lon": -72.6791075,
+  "tags": {
+   "highway": "speed_camera",
+   "maxspeed": "50"
+  },
+  "ways": []
+ },
+ {
+  "id": 11390818240,
+  "kind": "camera",
+  "lat": -38.7621647,
+  "lon": -72.6875551,
+  "tags": {
+   "highway": "speed_camera",
+   "maxspeed": "50"
+  },
+  "ways": []
+ },
+ {
+  "id": 11620105900,
+  "kind": "gantry",
+  "lat": -37.806601,
+  "lon": -72.3308643,
+  "tags": {
+   "highway": "toll_gantry",
+   "name": "Peaje Las Maicas"
+  },
+  "ways": [
+   {
+    "id": 977550901,
+    "class": "motorway",
+    "ref": "5",
+    "name": "Ruta 5 Sur",
+    "destination": "",
+    "oneway": true,
+    "heading": 47.8
+   }
+  ],
+  "clearance": [
+   24.0,
+   4.7
+  ]
+ },
+ {
+  "id": 11620105901,
+  "kind": "gantry",
+  "lat": -37.8065128,
+  "lon": -72.3309399,
+  "tags": {
+   "highway": "toll_gantry",
+   "name": "Peaje Las Maicas"
+  },
+  "ways": [
+   {
+    "id": 1250080832,
+    "class": "motorway",
+    "ref": "5",
+    "name": "Ruta 5 Sur",
+    "destination": "",
+    "oneway": true,
+    "heading": 227.7
+   }
+  ],
+  "clearance": [
+   24.0,
+   6.2
+  ]
+ },
+ {
+  "id": 11620106553,
+  "kind": "gantry",
+  "lat": -36.9094897,
+  "lon": -72.3421115,
+  "tags": {
+   "highway": "toll_gantry"
+  },
+  "ways": [
+   {
+    "id": 1250075781,
+    "class": "motorway",
+    "ref": "5",
+    "name": "Ruta 5 Sur",
+    "destination": "",
+    "oneway": true,
+    "heading": 9.2
+   }
+  ],
+  "clearance": [
+   24.0,
+   6.9
+  ]
+ },
+ {
+  "id": 11620106554,
+  "kind": "gantry",
+  "lat": -36.909469,
+  "lon": -72.3422529,
+  "tags": {
+   "highway": "toll_gantry"
+  },
+  "ways": [
+   {
+    "id": 980618837,
+    "class": "motorway",
+    "ref": "5",
+    "name": "Ruta 5 Sur",
+    "destination": "",
+    "oneway": true,
+    "heading": 189.7
+   }
+  ],
+  "clearance": [
+   24.0,
+   6.7
+  ]
+ },
+ {
+  "id": 11735587432,
+  "kind": "camera",
+  "lat": -38.7608626,
+  "lon": -72.7061734,
+  "tags": {
+   "highway": "speed_camera",
+   "maxspeed": "80"
+  },
+  "ways": []
+ },
+ {
+  "id": 11938982338,
+  "kind": "camera",
+  "lat": -35.4342574,
+  "lon": -71.6294047,
+  "tags": {
+   "highway": "speed_camera"
+  },
+  "ways": []
+ },
+ {
+  "id": 12050978848,
+  "kind": "booth",
+  "lat": -22.6957453,
+  "lon": -69.1885342,
+  "tags": {
+   "barrier": "toll_booth",
+   "name": "Plaza de Peaje Cerritos Bayos"
+  },
+  "ways": [
+   {
+    "id": 1320007781,
+    "class": "motorway",
+    "ref": "25",
+    "name": "Ruta 25",
+    "destination": "",
+    "oneway": true,
+    "heading": 202.8
+   }
+  ],
+  "clearance": [
+   24.0,
+   24.0
+  ]
+ },
+ {
+  "id": 12050978852,
+  "kind": "booth",
+  "lat": -22.6958138,
+  "lon": -69.1883644,
+  "tags": {
+   "barrier": "toll_booth",
+   "name": "Plaza de Peaje Cerritos Bayos"
+  },
+  "ways": [
+   {
+    "id": 1320007779,
+    "class": "motorway",
+    "ref": "25",
+    "name": "Ruta 25",
+    "destination": "",
+    "oneway": true,
+    "heading": 22.9
+   }
+  ],
+  "clearance": [
+   24.0,
+   24.0
+  ]
+ },
+ {
+  "id": 12152931945,
+  "kind": "booth",
+  "lat": -37.674673,
+  "lon": -72.5952143,
+  "tags": {
+   "barrier": "toll_booth",
+   "name": "Peaje Troncal Renaico"
+  },
+  "ways": [
+   {
+    "id": 1312942288,
+    "class": "motorway",
+    "ref": "180",
+    "name": "Ruta Nahuelbuta",
+    "destination": "",
+    "oneway": true,
+    "heading": 176.6
+   }
+  ],
+  "clearance": [
+   24.0,
+   24.0
+  ]
+ },
+ {
+  "id": 12152931946,
+  "kind": "booth",
+  "lat": -37.674665,
+  "lon": -72.5950682,
+  "tags": {
+   "barrier": "toll_booth",
+   "name": "Peaje Troncal Renaico"
+  },
+  "ways": [
+   {
+    "id": 1312942287,
+    "class": "motorway",
+    "ref": "180",
+    "name": "Ruta Nahuelbuta",
+    "destination": "",
+    "oneway": true,
+    "heading": 356.6
+   }
+  ],
+  "clearance": [
+   24.0,
+   24.0
+  ]
+ },
+ {
+  "id": 12159040363,
+  "kind": "booth",
+  "lat": -37.5574752,
+  "lon": -72.579961,
+  "tags": {
+   "barrier": "toll_booth",
+   "name": "Peaje Troncal Coihue"
+  },
+  "ways": [
+   {
+    "id": 1313627528,
+    "class": "motorway",
+    "ref": "180",
+    "name": "Ruta Nahuelbuta",
+    "destination": "",
+    "oneway": true,
+    "heading": 71.8
+   }
+  ],
+  "clearance": [
+   24.0,
+   24.0
+  ]
+ },
+ {
+  "id": 12159040364,
+  "kind": "booth",
+  "lat": -37.5573609,
+  "lon": -72.5800084,
+  "tags": {
+   "barrier": "toll_booth",
+   "name": "Peaje Troncal Coihue"
+  },
+  "ways": [
+   {
+    "id": 1313627450,
+    "class": "motorway",
+    "ref": "180",
+    "name": "Ruta Nahuelbuta",
+    "destination": "",
+    "oneway": true,
+    "heading": 251.8
+   }
+  ],
+  "clearance": [
+   24.0,
+   24.0
+  ]
+ },
+ {
+  "id": 12413749923,
+  "kind": "booth",
+  "lat": -23.4515111,
+  "lon": -70.4312083,
+  "tags": {
+   "barrier": "toll_booth",
+   "name": "Peaje Lateral Acceso Ruta 1 Sector Aeropuerto"
+  },
+  "ways": [
+   {
+    "id": 1341929936,
+    "class": "tertiary",
+    "ref": "",
+    "name": "Aeropuerto Andrés Sabella Gálvez",
+    "destination": "",
+    "oneway": true,
+    "heading": 96.0
+   }
+  ],
+  "clearance": [
+   17.9,
+   2.9
+  ]
+ },
+ {
+  "id": 12511401244,
+  "kind": "gantry",
+  "lat": -33.6429011,
+  "lon": -70.8756342,
+  "tags": {
+   "highway": "toll_gantry",
+   "name": "Talagante",
+   "ref": "T6"
+  },
+  "ways": [
+   {
+    "id": 1073432691,
+    "class": "motorway",
+    "ref": "78",
+    "name": "Ruta 78",
+    "destination": "",
+    "oneway": true,
+    "heading": 211.7
+   }
+  ],
+  "clearance": [
+   24.0,
+   7.7
+  ]
+ },
+ {
+  "id": 12511401245,
+  "kind": "gantry",
+  "lat": -33.6429391,
+  "lon": -70.8754904,
+  "tags": {
+   "highway": "toll_gantry",
+   "name": "Talagante",
+   "ref": "T6"
+  },
+  "ways": [
+   {
+    "id": 1073432692,
+    "class": "motorway",
+    "ref": "78",
+    "name": "Ruta 78",
+    "destination": "",
+    "oneway": true,
+    "heading": 31.5
+   }
+  ],
+  "clearance": [
+   14.4,
+   24.0
+  ]
+ },
+ {
+  "id": 12511401260,
+  "kind": "gantry",
+  "lat": -33.4956473,
+  "lon": -70.7771624,
+  "tags": {
+   "highway": "toll_gantry",
+   "name": "Rinconada",
+   "ref": "T2"
+  },
+  "ways": [
+   {
+    "id": 576988077,
+    "class": "motorway",
+    "ref": "78",
+    "name": "Ruta 78",
+    "destination": "",
+    "oneway": true,
+    "heading": 75.3
+   }
+  ],
+  "clearance": [
+   24.0,
+   24.0
+  ]
+ },
+ {
+  "id": 12511401261,
+  "kind": "gantry",
+  "lat": -33.4955303,
+  "lon": -70.777166,
+  "tags": {
+   "highway": "toll_gantry",
+   "name": "Rinconada",
+   "ref": "T2"
+  },
+  "ways": [
+   {
+    "id": 576988081,
+    "class": "motorway",
+    "ref": "78",
+    "name": "Ruta 78",
+    "destination": "",
+    "oneway": true,
+    "heading": 255.6
+   }
+  ],
+  "clearance": [
+   24.0,
+   24.0
+  ]
+ },
+ {
+  "id": 12511401267,
+  "kind": "gantry",
+  "lat": -33.5529192,
+  "lon": -70.8137842,
+  "tags": {
+   "highway": "toll_gantry",
+   "name": "Padre Hurtado",
+   "ref": "T3"
+  },
+  "ways": [
+   {
+    "id": 22700558,
+    "class": "motorway",
+    "ref": "78",
+    "name": "Ruta 78",
+    "destination": "",
+    "oneway": true,
+    "heading": 61.6
+   }
+  ],
+  "clearance": [
+   24.0,
+   24.0
+  ]
+ },
+ {
+  "id": 12511401272,
+  "kind": "gantry",
+  "lat": -33.5878075,
+  "lon": -70.8450495,
+  "tags": {
+   "highway": "toll_gantry",
+   "name": "Malloco",
+   "ref": "T4"
+  },
+  "ways": [
+   {
+    "id": 22700556,
+    "class": "motorway",
+    "ref": "78",
+    "name": "Ruta 78",
+    "destination": "",
+    "oneway": true,
+    "heading": 174.4
+   }
+  ],
+  "clearance": [
+   24.0,
+   24.0
+  ]
+ },
+ {
+  "id": 12511401277,
+  "kind": "gantry",
+  "lat": -33.6012541,
+  "lon": -70.8471047,
+  "tags": {
+   "highway": "toll_gantry",
+   "name": "Malloco",
+   "ref": "T4"
+  },
+  "ways": [
+   {
+    "id": 1073432678,
+    "class": "motorway",
+    "ref": "78",
+    "name": "Ruta 78",
+    "destination": "",
+    "oneway": true,
+    "heading": 25.5
+   }
+  ],
+  "clearance": [
+   14.7,
+   8.5
+  ]
+ },
+ {
+  "id": 12511401282,
+  "kind": "gantry",
+  "lat": -33.6848212,
+  "lon": -70.943167,
+  "tags": {
+   "highway": "toll_gantry",
+   "name": "El Paico",
+   "ref": "T7"
+  },
+  "ways": [
+   {
+    "id": 704437088,
+    "class": "motorway",
+    "ref": "78",
+    "name": "Ruta 78",
+    "destination": "",
+    "oneway": true,
+    "heading": 56.2
+   }
+  ],
+  "clearance": [
+   17.2,
+   24.0
+  ]
+ },
+ {
+  "id": 12511401283,
+  "kind": "gantry",
+  "lat": -33.6846963,
+  "lon": -70.943213,
+  "tags": {
+   "highway": "toll_gantry",
+   "name": "El Paico",
+   "ref": "T7"
+  },
+  "ways": [
+   {
+    "id": 704437082,
+    "class": "motorway",
+    "ref": "78",
+    "name": "Ruta 78",
+    "destination": "",
+    "oneway": true,
+    "heading": 236.2
+   }
+  ],
+  "clearance": [
+   24.0,
+   10.2
+  ]
+ },
+ {
+  "id": 12511401284,
+  "kind": "gantry",
+  "lat": -33.6694249,
+  "lon": -71.1507469,
+  "tags": {
+   "highway": "toll_gantry",
+   "name": "Pomaire",
+   "ref": "T8"
+  },
+  "ways": [
+   {
+    "id": 704426618,
+    "class": "motorway",
+    "ref": "78",
+    "name": "Ruta 78",
+    "destination": "",
+    "oneway": true,
+    "heading": 86.2
+   }
+  ],
+  "clearance": [
+   24.0,
+   16.7
+  ]
+ },
+ {
+  "id": 12511410970,
+  "kind": "gantry",
+  "lat": -33.6474761,
+  "lon": -71.3601781,
+  "tags": {
+   "highway": "toll_gantry",
+   "name": "Puangue",
+   "ref": "T10"
+  },
+  "ways": [
+   {
+    "id": 671167799,
+    "class": "motorway",
+    "ref": "78",
+    "name": "Ruta 78",
+    "destination": "",
+    "oneway": true,
+    "heading": 312.4
+   }
+  ],
+  "clearance": [
+   12.7,
+   7.9
+  ]
+ },
+ {
+  "id": 12511410971,
+  "kind": "gantry",
+  "lat": -33.647546,
+  "lon": -71.3602912,
+  "tags": {
+   "highway": "toll_gantry",
+   "name": "Puangue",
+   "ref": "T10"
+  },
+  "ways": [
+   {
+    "id": 1262028519,
+    "class": "motorway",
+    "ref": "78",
+    "name": "Ruta 78",
+    "destination": "",
+    "oneway": true,
+    "heading": 132.7
+   }
+  ],
+  "clearance": [
+   14.3,
+   6.3
+  ]
+ },
+ {
+  "id": 12816390867,
+  "kind": "gantry",
+  "lat": -34.0781162,
+  "lon": -71.3708903,
+  "tags": {
+   "highway": "toll_gantry",
+   "name": "Peaje Troncal Las Arañas"
+  },
+  "ways": [
+   {
+    "id": 575409868,
+    "class": "trunk",
+    "ref": "66",
+    "name": "Ruta de la Fruta",
+    "destination": "",
+    "oneway": false,
+    "heading": 9.8
+   }
+  ],
+  "clearance": [
+   24.0,
+   24.0
+  ]
+ },
+ {
+  "id": 13056902351,
+  "kind": "booth",
+  "lat": -37.4798775,
+  "lon": -72.4629428,
+  "tags": {
+   "barrier": "toll_booth",
+   "name": "Peaje Lateral Santa Fe"
+  },
+  "ways": [
+   {
+    "id": 1536966831,
+    "class": "primary",
+    "ref": "Q-34",
+    "name": "Ruta Q-34",
+    "destination": "",
+    "oneway": false,
+    "heading": 291.6
+   }
+  ],
+  "clearance": [
+   24.0,
+   24.0
+  ]
+ },
+ {
+  "id": 13073491026,
+  "kind": "gantry",
+  "lat": -36.8043464,
+  "lon": -73.127941,
+  "tags": {
+   "highway": "toll_gantry"
+  },
+  "ways": [
+   {
+    "id": 1068066865,
+    "class": "motorway",
+    "ref": "",
+    "name": "Puente Industrial",
+    "destination": "",
+    "oneway": true,
+    "heading": 199.2
+   }
+  ],
+  "clearance": [
+   24.0,
+   24.0
+  ]
+ },
+ {
+  "id": 13073491027,
+  "kind": "gantry",
+  "lat": -36.8041248,
+  "lon": -73.1277334,
+  "tags": {
+   "highway": "toll_gantry"
+  },
+  "ways": [
+   {
+    "id": 1068066864,
+    "class": "motorway",
+    "ref": "",
+    "name": "Puente Industrial",
+    "destination": "",
+    "oneway": true,
+    "heading": 19.0
+   }
+  ],
+  "clearance": [
+   24.0,
+   24.0
+  ]
+ },
+ {
+  "id": 13122129279,
+  "kind": "gantry",
+  "lat": -33.3657718,
+  "lon": -70.6951146,
+  "tags": {
+   "highway": "toll_gantry",
+   "name": "P11 Pedro Fontova - Ruta 5 Norte",
+   "ref": "P11"
+  },
+  "ways": [
+   {
+    "id": 35079194,
+    "class": "motorway_link",
+    "ref": "",
+    "name": "",
+    "destination": "Quilicura",
+    "oneway": true,
+    "heading": 281.5
+   }
+  ],
+  "clearance": [
+   2.8,
+   6.5
+  ]
+ },
+ {
+  "id": 13382272800,
+  "kind": "gantry",
+  "lat": -32.7141322,
+  "lon": -71.4398663,
+  "tags": {
+   "highway": "toll_gantry"
+  },
+  "ways": [
+   {
+    "id": 1561128317,
+    "class": "motorway",
+    "ref": "",
+    "name": "Bypass Puchuncaví",
+    "destination": "",
+    "oneway": true,
+    "heading": 196.6
+   }
+  ],
+  "clearance": [
+   24.0,
+   5.5
+  ]
+ },
+ {
+  "id": 13382276201,
+  "kind": "gantry",
+  "lat": -32.7144061,
+  "lon": -71.4398228,
+  "tags": {
+   "highway": "toll_gantry"
+  },
+  "ways": [
+   {
+    "id": 1561128319,
+    "class": "motorway",
+    "ref": "",
+    "name": "Bypass Puchuncaví",
+    "destination": "",
+    "oneway": true,
+    "heading": 16.7
+   }
+  ],
+  "clearance": [
+   24.0,
+   7.9
+  ]
+ },
+ {
+  "id": 13382276202,
+  "kind": "booth",
+  "lat": -32.7143292,
+  "lon": -71.4400555,
+  "tags": {
+   "barrier": "toll_booth"
+  },
+  "ways": [
+   {
+    "id": 1459153748,
+    "class": "motorway",
+    "ref": "",
+    "name": "Bypass Puchuncaví",
+    "destination": "",
+    "oneway": true,
+    "heading": 195.8
+   }
+  ],
+  "clearance": [
+   5.4,
+   24.0
+  ]
+ },
+ {
+  "id": 13382276203,
+  "kind": "booth",
+  "lat": -32.7144371,
+  "lon": -71.439658,
+  "tags": {
+   "barrier": "toll_booth"
+  },
+  "ways": [
+   {
+    "id": 1459153749,
+    "class": "motorway",
+    "ref": "",
+    "name": "Bypass Puchuncaví",
+    "destination": "",
+    "oneway": true,
+    "heading": 16.7
+   }
+  ],
+  "clearance": [
+   7.9,
+   24.0
+  ]
+ },
+ {
+  "id": 13743054369,
+  "kind": "gantry",
+  "lat": -33.6625108,
+  "lon": -70.6678914,
+  "tags": {
+   "fee": "600",
+   "highway": "toll_gantry",
+   "name": "Troncal Río Maipo"
+  },
+  "ways": [
+   {
+    "id": 563408508,
+    "class": "motorway",
+    "ref": "79",
+    "name": "Autopista Acceso Sur",
+    "destination": "",
+    "oneway": true,
+    "heading": 235.8
+   }
+  ],
+  "clearance": [
+   24.0,
+   24.0
+  ]
+ },
+ {
+  "id": 13743054399,
+  "kind": "gantry",
+  "lat": -33.6627807,
+  "lon": -70.6680037,
+  "tags": {
+   "fee": "600",
+   "highway": "toll_gantry",
+   "name": "Troncal Río Maipo"
+  },
+  "ways": [
+   {
+    "id": 949922452,
+    "class": "motorway",
+    "ref": "79",
+    "name": "Autopista Acceso Sur",
+    "destination": "",
+    "oneway": true,
+    "heading": 54.7
+   }
+  ],
+  "clearance": [
+   24.0,
+   21.6
+  ]
+ },
+ {
+  "id": 13952900168,
+  "kind": "booth",
+  "lat": -23.7673237,
+  "lon": -70.2880901,
+  "tags": {
+   "barrier": "toll_booth",
+   "name": "Peaje Ruta Minera",
+   "operator": "Sociedad Concesionaria del Norte S.A."
+  },
+  "ways": [
+   {
+    "id": 1530915718,
+    "class": "tertiary",
+    "ref": "",
+    "name": "Ruta Minera",
+    "destination": "",
+    "oneway": true,
+    "heading": 70.1
+   }
+  ],
+  "clearance": [
+   24.0,
+   24.0
+  ]
+ },
+ {
+  "id": 14005248469,
+  "kind": "booth",
+  "lat": -38.739643,
+  "lon": -72.5919743,
+  "tags": {
+   "barrier": "toll_booth"
+  },
+  "ways": [
+   {
+    "id": 1537557419,
+    "class": "service",
+    "ref": "",
+    "name": "",
+    "destination": "",
+    "oneway": false,
+    "heading": 100.1
+   }
+  ],
+  "clearance": [
+   24.0,
+   8.7
+  ]
+ },
+ {
+  "id": 14115251521,
+  "kind": "gantry",
+  "lat": -32.8406333,
+  "lon": -71.0294662,
+  "tags": {
+   "highway": "toll_gantry"
+  },
+  "ways": [
+   {
+    "id": 1080949539,
+    "class": "motorway",
+    "ref": "5",
+    "name": "Ruta 5 Norte",
+    "destination": "",
+    "oneway": true,
+    "heading": 103.6
+   }
+  ],
+  "clearance": [
+   24.0,
+   24.0
+  ]
+ },
+ {
+  "id": 14115251522,
+  "kind": "gantry",
+  "lat": -32.8404828,
+  "lon": -71.0294322,
+  "tags": {
+   "highway": "toll_gantry"
+  },
+  "ways": [
+   {
+    "id": 1080649582,
+    "class": "motorway",
+    "ref": "5",
+    "name": "Ruta 5 Norte",
+    "destination": "",
+    "oneway": true,
+    "heading": 284.0
+   }
+  ],
+  "clearance": [
+   24.0,
+   24.0
+  ]
+ },
+ {
+  "id": 14115251545,
+  "kind": "booth",
+  "lat": -32.8440162,
+  "lon": -70.9892769,
+  "tags": {
+   "barrier": "toll_booth",
+   "name": "Peaje Llay Llay"
+  },
+  "ways": [
+   {
+    "id": 1551739416,
+    "class": "motorway",
+    "ref": "5",
+    "name": "Ruta 5 Norte",
+    "destination": "",
+    "oneway": true,
+    "heading": 99.4
+   }
+  ],
+  "clearance": [
+   9.9,
+   24.0
+  ]
+ },
+ {
+  "id": 14115251546,
+  "kind": "booth",
+  "lat": -32.8435595,
+  "lon": -70.9891789,
+  "tags": {
+   "barrier": "toll_booth",
+   "name": "Peaje Llay Llay"
+  },
+  "ways": [
+   {
+    "id": 1551739419,
+    "class": "motorway",
+    "ref": "5",
+    "name": "Ruta 5 Norte",
+    "destination": "",
+    "oneway": true,
+    "heading": 279.8
+   }
+  ],
+  "clearance": [
+   11.2,
+   7.7
+  ]
+ },
+ {
+  "id": 14115636731,
+  "kind": "gantry",
+  "lat": -32.1753465,
+  "lon": -71.5209353,
+  "tags": {
+   "highway": "toll_gantry"
+  },
+  "ways": [
+   {
+    "id": 1551759672,
+    "class": "motorway",
+    "ref": "5",
+    "name": "Ruta 5 Norte",
+    "destination": "",
+    "oneway": true,
+    "heading": 11.6
+   }
+  ],
+  "clearance": [
+   24.0,
+   6.7
+  ]
+ },
+ {
+  "id": 14115636738,
+  "kind": "gantry",
+  "lat": -32.1753197,
+  "lon": -71.5210406,
+  "tags": {
+   "highway": "toll_gantry"
+  },
+  "ways": [
+   {
+    "id": 1083587142,
+    "class": "motorway",
+    "ref": "5",
+    "name": "Ruta 5 Norte",
+    "destination": "",
+    "oneway": true,
+    "heading": 193.0
+   }
+  ],
+  "clearance": [
+   24.0,
+   6.2
+  ]
+ }
+]

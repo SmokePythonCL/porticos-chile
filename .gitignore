@@ -1,0 +1,22 @@
+# Entornos y builds
+.venv/
+__pycache__/
+build/
+.build/
+.gradle/
+.kotlin/
+.idea/
+*.iml
+local.properties
+.DS_Store
+
+# Firma y secretos
+*.jks
+*.keystore
+keystore.properties
+.env*
+
+# Fuentes descargables
+data/mop_pdfs/
+data/pdf/
+vsur.xml

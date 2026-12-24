@@ -1,0 +1,14 @@
+# Clave de firma privada
+*.jks
+*.keystore
+
+# Build y caches de Gradle
+.gradle/
+build/
+app/build/
+
+# Archivos locales de Android Studio
+.idea/
+*.iml
+local.properties
+.DS_Store
