@@ -15,7 +15,6 @@ import android.os.IBinder
 import android.os.VibrationEffect
 import android.os.Vibrator
 import android.provider.Settings
-import android.speech.tts.TextToSpeech
 import android.util.Log
 import androidx.core.app.NotificationCompat
 import androidx.core.app.ServiceCompat
@@ -47,7 +46,6 @@ import kotlinx.coroutines.cancel
 import kotlinx.coroutines.delay
 import kotlinx.coroutines.flow.update
 import kotlinx.coroutines.launch
-import java.util.Locale
 import kotlin.math.roundToInt
 
 /** Sigue el GPS en primer plano, detecta pórticos y mantiene la burbuja sobre la app de mapas. */
@@ -57,7 +55,7 @@ class TollOverlayService : Service() {
     private val tracker by lazy { TripTracker(TollCatalog.get(this)) }
     private val gps by lazy { GpsTracker(this, ::onLocation) }
     private val window by lazy { OverlayWindow(this) }
-    private var tts: TextToSpeech? = null
+    private var voice: TripVoice? = null
     private var tone: ToneGenerator? = null
     private var clearJob: Job? = null
     private var lastAnnounced: Long? = null
@@ -94,7 +92,7 @@ class TollOverlayService : Service() {
         TripMonitor.state.value = TripState(running = true)
         // El audio es un extra: si el equipo no lo tiene, la detección sigue igual
         tone = runCatching { ToneGenerator(AudioManager.STREAM_NOTIFICATION, 85) }.getOrNull()
-        tts = TextToSpeech(this) { if (it == TextToSpeech.SUCCESS) tts?.language = Locale.forLanguageTag("es-CL") }
+        voice = TripVoice(this)
         gps.start()
         if (Settings.canDrawOverlays(this)) window.show {
             PorticosTheme { TripBubble(onReset = ::reset, onClose = ::stopSelf) }
@@ -109,7 +107,7 @@ class TollOverlayService : Service() {
         }
         TripMonitor.state.value = TripState()
         tone?.release()
-        tts?.shutdown()
+        voice?.close()
         scope.cancel()
         super.onDestroy()
     }
@@ -130,7 +128,7 @@ class TollOverlayService : Service() {
         update.ahead?.camera?.let { cam ->
             if (cam.id != lastAnnounced) {
                 lastAnnounced = cam.id
-                say("Radar" + (cam.maxSpeed?.let { ", máximo $it" } ?: ""))
+                voice?.say("Radar" + (cam.maxSpeed?.let { ", máximo $it" } ?: ""))
             }
         }
     }
@@ -153,13 +151,9 @@ class TollOverlayService : Service() {
         tone?.startTone(ToneGenerator.TONE_PROP_BEEP2, 180)
         ContextCompat.getSystemService(this, Vibrator::class.java)
             ?.vibrate(VibrationEffect.createOneShot(160, VibrationEffect.DEFAULT_AMPLITUDE))
-        say(if (last.covered) "Peaje ${last.label().lowercase()}" else last.quote.amount?.let { "${it.roundToInt()} pesos" } ?: "Peaje sin tarifa confirmada")
+        voice?.say(if (last.covered) "Peaje ${last.label().lowercase()}" else last.quote.amount?.let { "${it.roundToInt()} pesos" } ?: "Peaje sin tarifa confirmada")
         notifyTrip()
         notifyCar(last)
-    }
-
-    private fun say(text: String) {
-        tts?.speak(text, TextToSpeech.QUEUE_ADD, null, "trip")
     }
 
     private fun notifyTrip() = getSystemService(NotificationManager::class.java).notify(NOTIFICATION_TRIP, tripNotification())

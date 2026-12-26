@@ -78,6 +78,14 @@
             </intent-filter>
         </activity>
 
+        <!-- Inicia el viaje sobre la pantalla de bloqueo, sin desbloquear el teléfono -->
+        <activity
+            android:name=".capture.LockedStartActivity"
+            android:excludeFromRecents="true"
+            android:exported="false"
+            android:taskAffinity=""
+            android:theme="@style/Theme.Porticos.Translucent" />
+
         <!-- Servicio de Copiloto Flotante (Burbuja sobre Google Maps) -->
         <service
             android:name=".overlay.TollOverlayService"

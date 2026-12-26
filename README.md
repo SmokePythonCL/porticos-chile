@@ -19,6 +19,8 @@ Las tarifas salen de los tarifarios oficiales. Cuando falta una o un horario no 
 
 Abrir la burbuja desde Google Maps usa acceso a notificaciones (al iniciar un viaje) o accesibilidad (al pedir indicaciones). En apps instaladas fuera de Play, Android puede bloquearlos: abre la información de la app, menú de tres puntos, **Permitir ajustes restringidos**.
 
+Con el teléfono bloqueado, por ejemplo en Android Auto, la pantalla se enciende un instante al empezar el viaje: Android exige algo a la vista para usar el GPS. No se desbloquea.
+
 Con la **Protección avanzada** de Android no se puede instalar ni actualizar un APK de fuera de Play, y en Android 17 tampoco usar el permiso de accesibilidad.
 
 ## Privacidad
