@@ -28,15 +28,28 @@ class NavigationListener : NotificationListenerService() {
     private var trip: String? = null
     private var opened = false
 
+    /** Falló con el teléfono bloqueado: se intenta otra vez con la primera actualización de Maps que llegue desbloqueado. */
+    private var retry = false
+
     override fun onListenerConnected() {
         activeNotifications?.firstOrNull { it.isNavigation() }?.let(::onNotificationPosted)
     }
 
     override fun onNotificationPosted(sbn: StatusBarNotification) {
-        if (!sbn.isNavigation() || sbn.key == trip) return
+        if (!sbn.isNavigation()) return
+        if (sbn.key == trip && !(retry && !LockedStartActivity.isNeeded(this))) return
         trip = sbn.key
         closeJob?.cancel()
-        scope.launch { opened = openBubble(this@NavigationListener, "Contando peajes") || opened }
+        open()
+    }
+
+    private fun open() {
+        val locked = LockedStartActivity.isNeeded(this)
+        retry = false
+        scope.launch {
+            opened = openBubble(this@NavigationListener, "Contando peajes") || opened
+            retry = locked && !TripMonitor.current.value.running
+        }
     }
 
     override fun onNotificationRemoved(sbn: StatusBarNotification) {

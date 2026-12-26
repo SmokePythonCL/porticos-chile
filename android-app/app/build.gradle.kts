@@ -13,7 +13,7 @@ android {
         minSdk = 26
         targetSdk = 36
         // La publicación pasa la versión desde la etiqueta: v2.1.0 -> 2.1.0 y 20100
-        versionName = providers.gradleProperty("version_name").getOrElse("2.1.1")
+        versionName = providers.gradleProperty("version_name").getOrElse("2.1.2")
         versionCode = versionName!!.split(".").map(String::toInt).let { (a, b, c) -> a * 10_000 + b * 100 + c }
 
     }
