@@ -4,7 +4,7 @@ Cuánto vas a pagar de TAG y peajes antes de salir, y cuánto llevas mientras ma
 
 <img src="docs/img/ruta.png" width="260" alt="Ruta de Santiago a Valparaíso con 5.400 pesos en peajes, el costo según la hora de salida y el detalle de cada cobro"> <img src="docs/img/mapa.png" width="260" alt="Mapa con la ruta y sus dos peajes marcados">
 
-- **Antes de salir:** busca un destino o comparte un lugar desde Google Maps. Ves el total, cada pórtico con su hora y tarifa, el costo según la hora de salida y una alternativa que evita peajes.
+- **Antes de salir:** busca un destino o comparte un lugar o una ruta desde Google Maps, con su inicio y sus paradas. Elige el día y la hora de salida. Ves el total, cada pórtico con su hora y tarifa, el costo según la hora de salida y una alternativa que evita peajes.
 - **Mientras manejas:** una burbuja sobre tu app de mapas suma cada pórtico al cruzarlo.
 - **Desde Google Maps (opcional):** la burbuja se abre sola al iniciar un viaje, o con el precio al pedir indicaciones en auto.
 - **Después:** los cobros quedan por mes y se exportan a CSV.

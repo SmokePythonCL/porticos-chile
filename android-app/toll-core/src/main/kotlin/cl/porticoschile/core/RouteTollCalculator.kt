@@ -36,13 +36,14 @@ class RouteTollCalculator(private val catalog: Catalog) {
     private fun byNode(route: RouteTrack, departure: LocalDateTime): List<Pass> {
         var seconds = 0.0
         var meters = 0.0
+        val aligned = route.path.size == route.nodes.size
         return buildList {
             route.nodes.forEachIndexed { i, node ->
                 if (i > 0) {
                     seconds += route.seconds.getOrElse(i - 1) { 0.0 }
                     meters += route.meters.getOrElse(i - 1) { 0.0 }
                 }
-                gantryAt(node, route.path.getOrNull(i))?.let { g ->
+                gantryAt(node, route.path.getOrNull(i), aligned)?.let { g ->
                     val here = route.path.getOrNull(i)
                     val from = route.path.getOrNull(i - 1)
                     val facing = if (from != null && here != null && from != here) g.facing(headingDegrees(from, here)) else g
@@ -56,8 +57,10 @@ class RouteTollCalculator(private val catalog: Catalog) {
      * OSRM entrega los ID como número con 10 dígitos significativos: desde 10^10 llegan redondeados y no
      * identifican al nodo. Ahí decide la posición, porque [RouteTrack.path] trae un punto por nodo.
      */
-    private fun gantryAt(node: Long, point: LatLon?): Gantry? {
+    private fun gantryAt(node: Long, point: LatLon?, aligned: Boolean): Gantry? {
         if (node < ROUNDED_IDS_FROM) return catalog.gantryByNode[node]
+            // Al partir o llegar a mitad de una calle, OSRM nombra el nodo siguiente aunque no se alcance a pasar por él
+            ?.takeIf { point == null || !aligned || distanceMeters(it, point) < REACHED_METERS }
         if (point == null) return null
         return recent.filter { abs(it.id - node) <= 10 && distanceMeters(it, point) < 1.0 }.minByOrNull { distanceMeters(it, point) }
     }
@@ -87,6 +90,7 @@ class RouteTollCalculator(private val catalog: Catalog) {
 
     private companion object {
         const val ON_ROAD_METERS = 6.0
+        const val REACHED_METERS = 50.0
         const val ROUNDED_IDS_FROM = 10_000_000_000L
     }
 }

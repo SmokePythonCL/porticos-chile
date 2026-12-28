@@ -12,6 +12,7 @@ import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.LazyRow
 import androidx.compose.foundation.lazy.items
 import androidx.compose.foundation.lazy.itemsIndexed
+import androidx.compose.foundation.lazy.rememberLazyListState
 import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.MoreVert
@@ -29,6 +30,7 @@ import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Text
 import androidx.compose.material3.TextButton
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
@@ -45,6 +47,7 @@ import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import cl.porticoschile.core.Catalog
 import cl.porticoschile.core.NoTagPayment
 import cl.porticoschile.data.Favorite
+import cl.porticoschile.data.Place
 import cl.porticoschile.data.clp
 import cl.porticoschile.ui.ChargeRow
 import cl.porticoschile.ui.HOUR
@@ -54,6 +57,7 @@ import cl.porticoschile.ui.RouteOption
 import cl.porticoschile.ui.SearchTarget
 import cl.porticoschile.ui.Warnings
 import cl.porticoschile.ui.googleMapsLinks
+import kotlin.math.roundToInt
 
 @Composable
 fun RouteSheet(vm: MainViewModel, state: MapState, onStart: (List<String>) -> Unit) {
@@ -81,19 +85,15 @@ fun RouteSheet(vm: MainViewModel, state: MapState, onStart: (List<String>) -> Un
                     TotalCost(option, Modifier.weight(1f))
                     FavoriteMenu(vm)
                 }
+                if (state.options.size > 1) RouteChips(state.options, state.selected, vm::select)
                 Row(Modifier.padding(top = 12.dp), horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-                    Button({ onStart(googleMapsLinks(destination, option.avoidsTolls)) }, Modifier.weight(1f)) { Text("Ir con Google Maps", textAlign = TextAlign.Center) }
+                    Button({ onStart(googleMapsLinks(destination, option.avoidsTolls, state.stops)) }, Modifier.weight(1f)) { Text("Ir con Google Maps", textAlign = TextAlign.Center) }
                 }
+                DepartureChip(state.departure, vm::setDeparture)
                 TextButton({ vm.openSearch(SearchTarget.ORIGIN) }, contentPadding = PaddingValues(horizontal = 0.dp)) {
                     Text("Desde ${state.origin?.name ?: "mi ubicación"}", maxLines = 1, overflow = TextOverflow.Ellipsis)
                 }
-            }
-            if (state.options.size > 1) item {
-                LazyRow(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-                    itemsIndexed(state.options) { i, o ->
-                        FilterChip(i == state.selected, { vm.select(i) }, { Text((if (o.avoidsTolls) "Evita peajes · " else "") + "${duration(o.minutes)} · ${clp(o.cost.total)}") })
-                    }
-                }
+                StopsLine(state.stops)
             }
             if (option.avoidsTolls) item {
                 Text(
@@ -109,7 +109,7 @@ fun RouteSheet(vm: MainViewModel, state: MapState, onStart: (List<String>) -> Un
                     )
                 }
             }
-            item { HourChart(option.byHour, Modifier.padding(vertical = 8.dp)) }
+            item { HourChart(option.byHour, state.departure == null, Modifier.padding(vertical = 8.dp)) }
             item { Warnings(option.cost, Modifier.padding(vertical = 8.dp)) }
             if (option.cost.charges.isEmpty()) item { Text("Esta ruta no pasa por peajes ni pórticos.", Modifier.padding(vertical = 16.dp)) }
             items(option.cost.charges) { c ->
@@ -137,11 +137,33 @@ private fun NoTagRow(name: String, payment: NoTagPayment) {
     )
 }
 
+/** Rutas para elegir. El nombre y los km sirven para reconocer la que muestra Google Maps. */
+@Composable
+fun RouteChips(options: List<RouteOption>, selected: Int, onSelect: (Int) -> Unit) {
+    val row = rememberLazyListState()
+    LaunchedEffect(selected) { if (selected >= 0) row.animateScrollToItem(selected) }
+    LazyRow(state = row, horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+        itemsIndexed(options) { i, o ->
+            FilterChip(i == selected, { onSelect(i) }, { Text("${o.name} · ${o.km.roundToInt()} km · ${clp(o.cost.total)}") })
+        }
+    }
+}
+
+/** Paradas con nombre: las que solo fijan el camino no dicen nada a quien lee. */
+@Composable
+fun StopsLine(stops: List<Place>) {
+    val names = stops.map { it.name }.filter { it.isNotEmpty() }
+    if (names.isNotEmpty()) Text(
+        "Pasando por ${names.joinToString(", ")}", Modifier.padding(bottom = 8.dp),
+        style = MaterialTheme.typography.bodyMedium, color = MaterialTheme.colorScheme.onSurfaceVariant,
+    )
+}
+
 @Composable
 fun TotalCost(option: RouteOption, modifier: Modifier = Modifier) = Column(modifier) {
     Text("${clp(option.cost.total)} en peajes", style = MaterialTheme.typography.headlineMedium)
     Text(
-        "${duration(option.minutes)} · ${option.km.toInt()} km · ${clp(option.fuel)} en combustible",
+        "${duration(option.minutes)} · ${option.km.roundToInt()} km · ${clp(option.fuel)} en combustible",
         style = MaterialTheme.typography.bodyMedium, color = MaterialTheme.colorScheme.onSurfaceVariant,
     )
     Text("${clp(option.total)} en total", style = MaterialTheme.typography.bodyMedium, color = MaterialTheme.colorScheme.onSurfaceVariant)

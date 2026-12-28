@@ -3,6 +3,7 @@ package cl.porticoschile.data
 import android.content.Context
 import android.util.Log
 import androidx.core.content.edit
+import cl.porticoschile.core.LatLon
 import cl.porticoschile.core.Payer
 import cl.porticoschile.core.VehicleClass
 import kotlinx.coroutines.flow.MutableStateFlow
@@ -25,7 +26,9 @@ data class VehicleConfig(
     val payer get() = Payer(vehicle, hasTag)
 }
 
-data class Place(val name: String, val details: String, val lat: Double, val lon: Double)
+data class Place(val name: String, val details: String, val lat: Double, val lon: Double) {
+    val point get() = LatLon(lat, lon)
+}
 
 /** Aspecto del mapa, aparte del resto de la app. */
 enum class MapTheme(val label: String) { SYSTEM("Como el teléfono"), LIGHT("Claro"), DARK("Oscuro") }

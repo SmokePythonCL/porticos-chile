@@ -495,4 +495,15 @@ class TollCoreTest {
 
     @Test fun `el troncal sur se paga y tambien da un lateral`() =
         assertEquals(listOf(2700.0, 1100.0, 0.0), amounts(car, Triple("ruta-68", "troncal", 0), Triple("ruta-68", "troncal-sur", 40), Triple("ruta-68", "lateral", 50)))
+
+    @Test
+    fun `no cobra el portico que queda despues del destino`() {
+        val g = catalog.gantries.first { it.id < 10_000_000_000L && it.concession != null && !it.twoWay }
+        fun charges(metersBefore: Double): Int {
+            val end = LatLon(g.lat - metersBefore / 111_320, g.lon)
+            return calculator.calculate(RouteTrack(listOf(LatLon(g.lat - 0.02, g.lon), end), listOf(1, g.id), listOf(60.0), listOf(2000.0), 60.0), quietTuesday, car).charges.size
+        }
+        assertEquals(1, charges(0.0))
+        assertEquals(0, charges(300.0))
+    }
 }
