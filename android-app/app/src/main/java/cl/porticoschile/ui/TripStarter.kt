@@ -85,9 +85,11 @@ fun rememberTripStarter(): (LongArray?, List<String>) -> Unit {
     }
 }
 
-fun googleMapsLinks(to: Place, avoidTolls: Boolean = false) = listOf(
-    "google.navigation:q=${to.lat},${to.lon}" + if (avoidTolls) "&avoid=t" else "",
-    "https://www.google.com/maps/dir/?api=1&destination=${to.lat},${to.lon}" + if (avoidTolls) "&avoid=tolls" else "",
+fun googleMapsLinks(to: Place, avoidTolls: Boolean = false, stops: List<Place> = emptyList()) = listOfNotNull(
+    // Este enlace parte navegando, pero no admite paradas
+    if (stops.isEmpty()) "google.navigation:q=${to.lat},${to.lon}" + (if (avoidTolls) "&avoid=t" else "") else null,
+    "https://www.google.com/maps/dir/?api=1&travelmode=driving&destination=${to.lat},${to.lon}" + (if (avoidTolls) "&avoid=tolls" else "") +
+        if (stops.isEmpty()) "" else "&waypoints=" + stops.joinToString("%7C") { "${it.lat},${it.lon}" },
 )
 
 private fun Context.open(uris: List<String>) {

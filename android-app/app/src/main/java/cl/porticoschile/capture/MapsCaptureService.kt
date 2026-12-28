@@ -146,7 +146,7 @@ class MapsCaptureService : AccessibilityService() {
             .filter { distanceMeters(origin, LatLon(it.latitude, it.longitude)) in d.meters * 0.25..d.meters * 1.02 + 300 }
             .take(3)
             .firstNotNullOfOrNull { place ->
-                val routes = RoutingService.fetchRoutes(from.latitude, from.longitude, place.latitude, place.longitude)
+                val routes = RoutingService.fetchRoutes(listOf(origin, LatLon(place.latitude, place.longitude)))
                 Found(d.destination, routes).takeIf { closestRoute(routes.map(Route::meters), d.meters) != null }
             }
     }

@@ -5,6 +5,7 @@ import androidx.lifecycle.AndroidViewModel
 import androidx.lifecycle.viewModelScope
 import cl.porticoschile.core.Catalog
 import cl.porticoschile.core.Gantry
+import cl.porticoschile.core.LatLon
 import cl.porticoschile.data.Favorite
 import cl.porticoschile.data.Place
 import cl.porticoschile.data.TollCatalog
@@ -12,8 +13,10 @@ import cl.porticoschile.data.UserPreferences
 import cl.porticoschile.data.VehicleConfig
 import cl.porticoschile.location.currentLocation
 import cl.porticoschile.location.lastLocation
+import cl.porticoschile.network.Route
 import cl.porticoschile.network.RoutingException
 import cl.porticoschile.network.RoutingService
+import cl.porticoschile.sharing.SharedTrip
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.Job
 import kotlinx.coroutines.delay
@@ -22,6 +25,8 @@ import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.update
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext
+import java.time.LocalDateTime
+import kotlin.math.abs
 
 enum class SearchTarget { DESTINATION, ORIGIN }
 
@@ -38,6 +43,9 @@ data class MapState(
     /** null: la ubicación del teléfono. */
     val origin: Place? = null,
     val destination: Place? = null,
+    val stops: List<Place> = emptyList(),
+    /** null: ahora. */
+    val departure: LocalDateTime? = null,
     val loading: Boolean = false,
     val error: String? = null,
     val options: List<RouteOption> = emptyList(),
@@ -95,55 +103,81 @@ class MainViewModel(app: Application) : AndroidViewModel(app) {
     fun pick(place: Place?) {
         val target = _search.value.target
         closeSearch()
-        if (target == SearchTarget.ORIGIN) _map.update { it.copy(origin = place) } else _map.update { it.copy(destination = place) }
+        if (target == SearchTarget.ORIGIN) _map.update { it.copy(origin = place) } else _map.update { it.copy(destination = place, stops = emptyList()) }
         calculate()
     }
 
     fun goTo(place: Place) {
-        _map.update { it.copy(destination = place, gantry = null) }
+        _map.update { it.copy(destination = place, stops = emptyList(), gantry = null) }
         calculate()
     }
 
-    fun calculate() {
+    /** Abre un viaje completo, como el que llega desde Google Maps. */
+    fun open(trip: SharedTrip, routeMeters: Double, departure: LocalDateTime?) {
+        _map.value = MapState(origin = trip.origin, destination = trip.destination, stops = trip.stops, departure = departure)
+        calculate(routeMeters)
+    }
+
+    fun setDeparture(at: LocalDateTime?) {
+        _map.update { it.copy(departure = at) }
+        reprice()
+    }
+
+    fun calculate() = calculate(chosen = null)
+
+    /** [chosen]: largo de la ruta ya elegida, que se vuelve a marcar cuando aparezca. */
+    private fun calculate(chosen: Double?) {
         val app = getApplication<Application>()
         val state = _map.value
         val to = state.destination ?: return
         routeJob?.cancel()
+        priceJob?.cancel()
         _map.update { it.copy(loading = true, error = null, options = emptyList(), selected = 0) }
         routeJob = viewModelScope.launch {
-            val from = state.origin ?: app.currentLocation()?.let { Place("Mi ubicación", "", it.latitude, it.longitude) }
+            val from = state.origin?.point ?: app.currentLocation()?.let { LatLon(it.latitude, it.longitude) }
             if (from == null) {
                 _map.update { it.copy(loading = false, error = "No tengo tu ubicación. Activa el GPS o elige un punto de partida.") }
                 return@launch
             }
-            val used = prefs.vehicle.value
+            val points = listOf(from) + state.stops.map { it.point } + to.point
             try {
-                val options = TripCalculator.routes(app, from.lat, from.lon, to.lat, to.lon, used)
-                // El vehículo pudo cambiar mientras respondía el servidor
-                val vehicle = prefs.vehicle.value
-                val current = if (vehicle == used) options else withContext(Dispatchers.Default) { options.map { TripCalculator.price(app, it.route, vehicle) } }
-                _map.update { it.copy(loading = false, options = current) }
-                if (current.any { it.cost.charges.isNotEmpty() }) addTollFree(app, from, to)
+                val options = priced(RoutingService.fetchRoutes(points).map { it to false })
+                _map.update { it.copy(loading = false, options = options, selected = options.indexOfRoute(chosen).coerceAtLeast(0)) }
+                val missing = chosen.takeIf { options.indexOfRoute(chosen) < 0 }
+                if (missing != null || options.any { it.cost.charges.isNotEmpty() }) addMore(points, missing)
             } catch (e: RoutingException) {
                 _map.update { it.copy(loading = false, error = e.message) }
             }
         }
     }
 
-    /** Se agrega al final para no mover la opción que la persona ya está mirando. */
-    private suspend fun addTollFree(app: Application, from: Place, to: Place) {
-        val used = prefs.vehicle.value
-        var free = TripCalculator.tollFree(app, from.lat, from.lon, to.lat, to.lon, used) ?: return
-        val vehicle = prefs.vehicle.value
-        if (vehicle != used) free = withContext(Dispatchers.Default) { TripCalculator.price(app, free.route, vehicle, avoidsTolls = true) }
-        _map.update { s -> if (free.cost.total < s.options.minOf { it.cost.total }) s.copy(options = s.options + free) else s }
+    /** Se agregan al final para no mover la opción que la persona ya está mirando, salvo que sea la que había elegido. */
+    private suspend fun addMore(points: List<LatLon>, chosen: Double?) {
+        val more = priced(TripCalculator.more(points))
+        _map.update { s ->
+            val options = s.options.plusDistinct(more)
+            s.copy(options = options, selected = options.indexOfRoute(chosen).takeIf { it >= 0 } ?: s.selected)
+        }
+    }
+
+    private fun List<RouteOption>.indexOfRoute(meters: Double?) = if (meters == null) -1 else indexOfFirst { abs(it.route.meters - meters) < 50 }
+
+    /** Precios con el vehículo y la salida vigentes: ambos pueden cambiar mientras se calcula. El segundo valor: evita peajes. */
+    private suspend fun priced(routes: List<Pair<Route, Boolean>>): List<RouteOption> {
+        while (true) {
+            val vehicle = prefs.vehicle.value
+            val departure = _map.value.departure
+            val options = withContext(Dispatchers.Default) { routes.map { (r, free) -> TripCalculator.price(getApplication(), r, vehicle, free, departure) } }
+            if (vehicle == prefs.vehicle.value && departure == _map.value.departure) return options
+        }
     }
 
     fun select(index: Int) = _map.update { it.copy(selected = index) }
 
     fun clearRoute() {
         routeJob?.cancel()
-        _map.update { MapState(origin = it.origin) }
+        priceJob?.cancel()
+        _map.value = MapState()
     }
 
     fun showGantry(id: Long?) = _map.update { it.copy(gantry = id?.let { i -> _catalog.value?.gantryByNode?.get(i) }) }
@@ -154,14 +188,17 @@ class MainViewModel(app: Application) : AndroidViewModel(app) {
 
     fun saveVehicle(config: VehicleConfig) {
         prefs.saveVehicle(config)
-        val app = getApplication<Application>()
+        reprice()
+    }
+
+    private fun reprice() {
         priceJob?.cancel()
         priceJob = viewModelScope.launch {
             do { // la ruta sin peajes puede llegar mientras se recalcula
                 val shown = _map.value.options
-                val priced = withContext(Dispatchers.Default) { shown.map { TripCalculator.price(app, it.route, config, it.avoidsTolls) } }
+                val options = priced(shown.map { it.route to it.avoidsTolls })
                 val done = _map.value.options === shown
-                if (done) _map.update { it.copy(options = priced) }
+                if (done) _map.update { it.copy(options = options) }
             } while (!done)
         }
     }

@@ -18,6 +18,7 @@ import androidx.car.app.model.Row
 import androidx.car.app.model.Template
 import androidx.car.app.validation.HostValidator
 import androidx.lifecycle.lifecycleScope
+import cl.porticoschile.core.LatLon
 import cl.porticoschile.data.CHILE
 import cl.porticoschile.data.Favorite
 import cl.porticoschile.data.Place
@@ -97,7 +98,7 @@ private class RouteScreen(carContext: CarContext, private val to: Place) : Scree
             val from = carContext.currentLocation()
             if (from == null) error = "No tengo tu ubicación"
             else try {
-                option = TripCalculator.routes(carContext, from.latitude, from.longitude, to.lat, to.lon, UserPreferences.get(carContext).vehicle.value).first()
+                option = TripCalculator.routes(carContext, listOf(LatLon(from.latitude, from.longitude), to.point), UserPreferences.get(carContext).vehicle.value).first()
             } catch (e: RoutingException) {
                 error = e.message
             }

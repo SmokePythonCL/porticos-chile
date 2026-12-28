@@ -1,21 +1,32 @@
 package cl.porticoschile.sharing
 
+import cl.porticoschile.data.Place
+import cl.porticoschile.network.RoutingException
 import cl.porticoschile.network.RoutingService
 import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.delay
 import kotlinx.coroutines.withContext
 import java.io.IOException
 import java.net.HttpURLConnection
 import java.net.URI
 import java.net.URL
 import java.net.URLDecoder
-import java.util.regex.Pattern
+import kotlin.math.abs
 
-data class ParsedDestination(
-    val title: String,
-    val latitude: Double,
-    val longitude: Double,
-    val sourceUrl: String? = null
-)
+/** Viaje compartido desde un mapa. [origin] null: parte desde donde está el teléfono. Una parada sin nombre solo fija el camino. */
+data class SharedTrip(
+    val destination: Place,
+    val origin: Place? = null,
+    val stops: List<Place> = emptyList(),
+    val avoidTolls: Boolean = false,
+    /** Viene de unas indicaciones, que ya tenían un camino. El enlace no dice cuál: hay que preguntarlo. */
+    val directions: Boolean = false,
+) {
+    companion object {
+        /** Más que los que admite Google Maps, contando los que solo fijan el camino. */
+        const val MAX_PLACES = 30
+    }
+}
 
 object GoogleMapsUrlParser {
 
@@ -24,24 +35,24 @@ object GoogleMapsUrlParser {
     private val AT_COORDS_REGEX = Regex("@(-?\\d+\\.\\d+),(-?\\d+\\.\\d+)")
     private val DATA_COORDS_REGEX = Regex("!3d(-?\\d+\\.\\d+)!4d(-?\\d+\\.\\d+)")
     private val QUERY_COORDS_REGEX = Regex("[?&](?:q|destination|daddr|ll)=(-?\\d+\\.\\d+),(-?\\d+\\.\\d+)")
-    private val DIR_COORDS_REGEX = Regex("(?:/dir/.*?/|/dir/)(-?\\d+\\.\\d+),(-?\\d+\\.\\d+)")
     private val RAW_COORDS_REGEX = Regex("(-?\\d{1,2}\\.\\d{3,8})[\\s,]+(-?\\d{1,3}\\.\\d{3,8})")
 
     /**
-     * Extrae y resuelve las coordenadas de destino a partir de cualquier texto compartido
-     * desde Google Maps, un navegador o un URI geo.
+     * Viaje descrito por cualquier texto compartido desde Google Maps, un navegador o un URI geo. Null si no se
+     * reconoce, o si no se pudo ubicar alguno de los puntos de la ruta.
+     * @throws RoutingException si no se pudo abrir el enlace.
      */
     suspend fun parseSharedText(
         sharedText: String,
         userLat: Double? = null,
         userLon: Double? = null
-    ): ParsedDestination? = withContext(Dispatchers.IO) {
+    ): SharedTrip? = withContext(Dispatchers.IO) {
         val trimmed = sharedText.trim()
         if (trimmed.isEmpty()) return@withContext null
 
         // 1. Manejo de geo: URI
         if (trimmed.startsWith("geo:", ignoreCase = true)) {
-            return@withContext parseGeoUri(trimmed, userLat, userLon)
+            return@withContext parseGeoUri(trimmed)?.let(::SharedTrip)
         }
 
         // 2. Extraer posible URL del texto
@@ -57,7 +68,12 @@ object GoogleMapsUrlParser {
 
         if (extractedUrl != null) {
             // Resolver redirecciones (por ejemplo maps.app.goo.gl -> google.com/maps/...)
-            val expandedUrl = if (isMapsHost(extractedUrl)) followRedirects(extractedUrl.replaceFirst("http://", "https://")) else extractedUrl
+            val expandedUrl = if (isMapsHost(extractedUrl)) expand(extractedUrl.replaceFirst("http://", "https://")) else extractedUrl
+
+            // Con indicaciones, buscar coordenadas sueltas confundiría el inicio con el destino
+            if (isMapsHost(expandedUrl)) {
+                DirectionsLink.parse(expandedUrl)?.let { return@withContext resolve(it, userLat, userLon) }
+            }
 
             // A) Buscar en !3dLat!4dLon (formato protobuf de Google Maps)
             val dataMatch = DATA_COORDS_REGEX.find(expandedUrl)
@@ -66,7 +82,7 @@ object GoogleMapsUrlParser {
                 val lon = dataMatch.groupValues[2].toDoubleOrNull()
                 if (lat != null && lon != null) {
                     val placeName = extractPlaceName(expandedUrl, textWithoutUrl)
-                    return@withContext ParsedDestination(placeName, lat, lon, expandedUrl)
+                    return@withContext SharedTrip(Place(placeName, "", lat, lon))
                 }
             }
 
@@ -77,39 +93,28 @@ object GoogleMapsUrlParser {
                 val lon = queryMatch.groupValues[2].toDoubleOrNull()
                 if (lat != null && lon != null) {
                     val placeName = extractPlaceName(expandedUrl, textWithoutUrl)
-                    return@withContext ParsedDestination(placeName, lat, lon, expandedUrl)
+                    return@withContext SharedTrip(Place(placeName, "", lat, lon))
                 }
             }
 
-            // C) Buscar en rutas de navegación /dir/
-            val dirMatch = DIR_COORDS_REGEX.find(expandedUrl)
-            if (dirMatch != null) {
-                val lat = dirMatch.groupValues[1].toDoubleOrNull()
-                val lon = dirMatch.groupValues[2].toDoubleOrNull()
-                if (lat != null && lon != null) {
-                    val placeName = extractPlaceName(expandedUrl, textWithoutUrl)
-                    return@withContext ParsedDestination(placeName, lat, lon, expandedUrl)
-                }
-            }
-
-            // D) Último recurso: @lat,lon es el centro de la vista, no necesariamente el lugar
+            // C) Último recurso: @lat,lon es el centro de la vista, no necesariamente el lugar
             val atMatch = AT_COORDS_REGEX.find(expandedUrl)
             if (atMatch != null) {
                 val lat = atMatch.groupValues[1].toDoubleOrNull()
                 val lon = atMatch.groupValues[2].toDoubleOrNull()
                 if (lat != null && lon != null) {
                     val placeName = extractPlaceName(expandedUrl, textWithoutUrl)
-                    return@withContext ParsedDestination(placeName, lat, lon, expandedUrl)
+                    return@withContext SharedTrip(Place(placeName, "", lat, lon))
                 }
             }
 
-            // E) Si no hay coordenadas numéricas en la URL, extraer el nombre del lugar de /place/ o q=
+            // D) Si no hay coordenadas numéricas en la URL, extraer el nombre del lugar de /place/ o q=
             val fallbackPlace = extractPlaceName(expandedUrl, textWithoutUrl)
             if (fallbackPlace.isNotBlank() && fallbackPlace != "Destino") {
                 val searchResults = RoutingService.searchAddress(fallbackPlace, userLat, userLon)
                 if (searchResults.isNotEmpty()) {
                     val first = searchResults.first()
-                    return@withContext ParsedDestination(first.name, first.latitude, first.longitude, expandedUrl)
+                    return@withContext SharedTrip(Place(first.name, "", first.latitude, first.longitude))
                 }
             }
         }
@@ -121,7 +126,7 @@ object GoogleMapsUrlParser {
             val lon = rawMatch.groupValues[2].toDoubleOrNull()
             if (lat != null && lon != null && lat in -90.0..90.0 && lon in -180.0..180.0) {
                 val label = if (textWithoutUrl.isNotBlank()) textWithoutUrl else "Punto de Destino"
-                return@withContext ParsedDestination(label, lat, lon)
+                return@withContext SharedTrip(Place(label, "", lat, lon))
             }
         }
 
@@ -130,14 +135,34 @@ object GoogleMapsUrlParser {
             val searchResults = RoutingService.searchAddress(textWithoutUrl, userLat, userLon)
             if (searchResults.isNotEmpty()) {
                 val first = searchResults.first()
-                return@withContext ParsedDestination(first.name, first.latitude, first.longitude)
+                return@withContext SharedTrip(Place(first.name, "", first.latitude, first.longitude))
             }
         }
 
         null
     }
 
-    private fun parseGeoUri(geoUri: String, userLat: Double?, userLon: Double?): ParsedDestination? {
+    private suspend fun resolve(link: DirectionsLink, userLat: Double?, userLon: Double?): SharedTrip? {
+        if (link.points.size > SharedTrip.MAX_PLACES || link.points.any { abs(it.lat ?: 0.0) > 90 || abs(it.lon ?: 0.0) > 180 }) return null
+        val places = link.points.mapIndexed { i, p ->
+            when {
+                p.lat != null && p.lon != null -> Place(
+                    when {
+                        p.here -> "la ubicación compartida"
+                        i == 0 || i == link.points.lastIndex -> p.name.ifEmpty { "punto en el mapa" }
+                        else -> p.name
+                    },
+                    "", p.lat, p.lon,
+                )
+                i == 0 && (p.here || p.name.isEmpty()) -> null
+                else -> RoutingService.searchAddress(p.name, userLat, userLon).firstOrNull()?.let { Place(it.name, it.details, it.latitude, it.longitude) }
+                    ?: return null
+            }
+        }
+        return SharedTrip(places.last() ?: return null, places.first(), places.subList(1, places.lastIndex).filterNotNull(), link.avoidTolls, directions = true)
+    }
+
+    private fun parseGeoUri(geoUri: String): Place? {
         try {
             // Formato: geo:lat,lon?q=lat,lon(label) o geo:0,0?q=Avenida...
             val clean = geoUri.substringAfter("geo:")
@@ -159,7 +184,7 @@ object GoogleMapsUrlParser {
                         val qVal = it.substringAfter("q=").substringBefore("&")
                         if (!qVal.matches(RAW_COORDS_REGEX)) URLDecoder.decode(qVal, "UTF-8").replace('+', ' ') else null
                     } ?: "Destino"
-                    return ParsedDestination(label, lat, lon)
+                    return Place(label, "", lat, lon)
                 }
             }
 
@@ -172,7 +197,7 @@ object GoogleMapsUrlParser {
                     val lon = coordMatch.groupValues[2].toDoubleOrNull()
                     val label = customLabel ?: "Destino"
                     if (lat != null && lon != null) {
-                        return ParsedDestination(label, lat, lon)
+                        return Place(label, "", lat, lon)
                     }
                 }
             }
@@ -211,30 +236,48 @@ object GoogleMapsUrlParser {
         return MAPS_HOSTS.any { host == it || host.endsWith(".$it") }
     }
 
-    private suspend fun followRedirects(urlString: String): String = withContext(Dispatchers.IO) {
-        var currentUrl = urlString
-        try {
-            for (i in 0 until 6) {
-                val url = URL(currentUrl)
-                val conn = (url.openConnection() as HttpURLConnection).apply {
-                    instanceFollowRedirects = false
-                    connectTimeout = 6000
-                    readTimeout = 6000
-                    requestMethod = "HEAD"
-                    setRequestProperty("User-Agent", "Mozilla/5.0 (Linux; Android 14; Mobile)")
-                }
-                val code = conn.responseCode
-                if (code in 300..399) {
-                    val loc = conn.getHeaderField("Location") ?: break
-                    currentUrl = if (loc.startsWith("http")) loc else URL(url, loc).toString()
-                    if (!isMapsHost(currentUrl)) break
-                } else {
-                    break
-                }
-            }
-        } catch (_: IOException) {
-            // Sin red: se intenta con lo que ya trae el enlace
+    /** Los enlaces cortos no traen ningún dato: si no se abren, no hay nada que leer. */
+    private fun isShort(url: String) = runCatching { URI(url).host }.getOrNull()?.lowercase().let { it == "goo.gl" || it?.endsWith(".goo.gl") == true }
+
+    /**
+     * Dirección completa de un enlace. [redirect] da el siguiente salto, o null si no hay. Un corte de red pasajero se
+     * reintenta, y si persiste se dice: antes parecía que la ruta no se reconocía.
+     */
+    internal suspend fun expand(link: String, redirect: (String) -> String? = ::nextHop): String {
+        var url = link
+        var failures = 0
+        var hops = 0
+        while (hops < 6) {
+            val next = try {
+                redirect(url)
+            } catch (e: IOException) {
+                if (!isShort(url)) return url // ya trae los datos
+                if (++failures == 3) throw RoutingException("No pude abrir el enlace de Google Maps. Revisa tu internet e intenta de nuevo.", e)
+                delay(1_000)
+                continue
+            } ?: return url
+            hops++
+            if (!isMapsHost(next)) return url
+            url = next
+            if ("/maps/dir/" in url || "/maps/place/" in url) return url
         }
-        currentUrl
+        return url
+    }
+
+    private fun nextHop(from: String): String? {
+        val url = URL(from)
+        val conn = url.openConnection() as HttpURLConnection
+        try {
+            conn.instanceFollowRedirects = false
+            conn.connectTimeout = 6000
+            conn.readTimeout = 6000
+            conn.requestMethod = "HEAD"
+            conn.setRequestProperty("User-Agent", "Mozilla/5.0 (Linux; Android 14; Mobile)")
+            val code = conn.responseCode
+            if (code == 429 || code >= 500) throw IOException("Respuesta $code")
+            return if (code in 300..399) conn.getHeaderField("Location")?.let { URL(url, it).toString() } else null
+        } finally {
+            conn.disconnect()
+        }
     }
 }

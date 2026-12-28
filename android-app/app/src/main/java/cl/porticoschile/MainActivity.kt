@@ -6,7 +6,7 @@ import androidx.activity.ComponentActivity
 import androidx.activity.compose.setContent
 import androidx.activity.enableEdgeToEdge
 import androidx.activity.viewModels
-import cl.porticoschile.data.Place
+import cl.porticoschile.sharing.SharedTripIntent
 import cl.porticoschile.ui.MainViewModel
 import cl.porticoschile.ui.PorticosApp
 import cl.porticoschile.ui.theme.PorticosTheme
@@ -17,17 +17,16 @@ class MainActivity : ComponentActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         enableEdgeToEdge()
         super.onCreate(savedInstanceState)
-        if (savedInstanceState == null) openDestination(intent)
+        if (savedInstanceState == null) openTrip(intent)
         setContent { PorticosTheme { PorticosApp(vm) } }
     }
 
     override fun onNewIntent(intent: Intent) {
         super.onNewIntent(intent)
-        openDestination(intent)
+        openTrip(intent)
     }
 
-    private fun openDestination(intent: Intent) {
-        if (!intent.hasExtra("dest_lat") || !intent.hasExtra("dest_lon")) return
-        vm.goTo(Place(intent.getStringExtra("dest_name") ?: "Destino", "", intent.getDoubleExtra("dest_lat", 0.0), intent.getDoubleExtra("dest_lon", 0.0)))
+    private fun openTrip(intent: Intent) {
+        SharedTripIntent.read(intent)?.let { vm.open(it.trip, it.routeMeters, it.departure) }
     }
 }

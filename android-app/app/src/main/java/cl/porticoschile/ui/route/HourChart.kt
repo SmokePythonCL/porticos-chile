@@ -29,22 +29,24 @@ import cl.porticoschile.data.clp
 import cl.porticoschile.ui.HOUR
 import cl.porticoschile.ui.HourCost
 
-/** Peajes según la hora de salida; la primera barra es salir ahora. Parten de cero para no exagerar la diferencia. */
+/** Peajes según la hora de salida; la primera barra es la salida elegida, o ahora si [now]. Parten de cero para no exagerar la diferencia. */
 @Composable
-fun HourChart(hours: List<HourCost>, modifier: Modifier = Modifier) {
+fun HourChart(hours: List<HourCost>, now: Boolean, modifier: Modifier = Modifier) {
     val max = hours.maxOf { it.tolls }
     val min = hours.minOf { it.tolls }
     if (max - min < 1) return // cuesta lo mismo todo el día
     var picked by remember(hours) { mutableIntStateOf(0) }
     val cheapest = hours.indexOfFirst { it.tolls == min }
     val colors = MaterialTheme.colorScheme
-    fun name(i: Int) = if (i == 0) "Ahora" else hours[i].at.format(HOUR)
+    fun hour(i: Int) = if (i == 0 && now) "Ahora" else hours[i].at.format(HOUR)
+    // Las 24 horas cruzan la medianoche: sin el día, la misma hora podría ser hoy o mañana
+    fun name(i: Int) = hours[i].at.toLocalDate().let { if (it == hours[0].at.toLocalDate()) hour(i) else "${dayName(it)}, ${hour(i)}" }
     Column(modifier.fillMaxWidth(), verticalArrangement = Arrangement.spacedBy(8.dp)) {
         Text("Peajes según la hora de salida", style = MaterialTheme.typography.titleSmall)
         Column {
             Text("${name(picked)}: ${clp(hours[picked].tolls)}", style = MaterialTheme.typography.bodyLarge)
             Text(
-                if (hours[picked].tolls == min) "Es lo más barato de las próximas 24 horas" else "Lo más barato: ${name(cheapest)}, ${clp(min)}",
+                if (hours[picked].tolls == min) (if (now) "Es lo más barato de las próximas 24 horas" else "Es lo más barato de las 24 horas siguientes") else "Lo más barato: ${name(cheapest)}, ${clp(min)}",
                 style = MaterialTheme.typography.bodyMedium, color = colors.onSurfaceVariant,
             )
         }
@@ -54,7 +56,7 @@ fun HourChart(hours: List<HourCost>, modifier: Modifier = Modifier) {
                     Modifier.weight(1f).fillMaxHeight()
                         .clickable(role = Role.Button) { picked = i }
                         .semantics {
-                            contentDescription = (if (i == 0) "Salir ahora" else "Salir a las ${name(i)}") + ", ${clp(hour.tolls)}"
+                            contentDescription = (if (i == 0 && now) "Salir ahora" else "Salir: ${name(i)}") + ", ${clp(hour.tolls)}"
                             selected = i == picked
                         }
                         .padding(horizontal = 1.dp),
@@ -75,7 +77,7 @@ fun HourChart(hours: List<HourCost>, modifier: Modifier = Modifier) {
         // Cuatro tramos de seis barras: cada rótulo queda bajo el inicio del suyo
         Row(Modifier.fillMaxWidth()) {
             (hours.indices step 6).filter { it + 6 <= hours.size }.forEach { i ->
-                Text(name(i), Modifier.weight(6f), style = MaterialTheme.typography.labelSmall, color = colors.onSurfaceVariant)
+                Text(hour(i), Modifier.weight(6f), style = MaterialTheme.typography.labelSmall, color = colors.onSurfaceVariant)
             }
             Spacer(Modifier.weight((hours.size % 6).coerceAtLeast(1).toFloat()))
         }

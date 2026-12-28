@@ -83,7 +83,11 @@ fun MapScreen(vm: MainViewModel, onSettings: () -> Unit) {
 
     val hasSheet = state.destination != null
     BackHandler(hasSheet) { vm.clearRoute() }
-    val peek = if (hasSheet) 264.dp else 0.dp
+    val peek = when {
+        !hasSheet -> 0.dp
+        state.options.size > 1 -> 324.dp // con las rutas para elegir a la vista
+        else -> 272.dp
+    }
 
     BottomSheetScaffold(
         sheetPeekHeight = peek,
@@ -96,11 +100,13 @@ fun MapScreen(vm: MainViewModel, onSettings: () -> Unit) {
                 gantries = catalog?.gantries.orEmpty(),
                 dark = mapDark,
                 option = state.option,
+                others = remember(state.options, state.selected) { state.options - setOfNotNull(state.option) },
                 locationGranted = granted,
                 recenter = recenter,
                 bottomInset = peek,
                 onLongPress = { lat, lon -> vm.goTo(Place("Punto en el mapa", "%.4f, %.4f".format(java.util.Locale.US, lat, lon), lat, lon)) },
                 onGantry = vm::showGantry,
+                onRoute = { vm.select(state.options.indexOf(it)) },
                 modifier = Modifier.fillMaxSize(),
             )
             PlaceSearch(vm, onSettings, Modifier.align(Alignment.TopCenter).fillMaxWidth().statusBarsPadding())

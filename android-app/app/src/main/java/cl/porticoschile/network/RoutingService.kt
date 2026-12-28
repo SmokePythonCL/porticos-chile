@@ -20,7 +20,8 @@ data class SearchResult(
     val longitude: Double
 )
 
-data class Route(val track: RouteTrack, val meters: Double, val seconds: Double)
+/** [name]: vías principales, como "Vespucio Sur, Ruta 68". Vacío si el servidor no las da. */
+data class Route(val track: RouteTrack, val meters: Double, val seconds: Double, val name: String = "")
 
 /** El servidor de rutas no respondió o no encontró camino. [message] se muestra al usuario. */
 class RoutingException(message: String, cause: Throwable? = null) : Exception(message, cause)
@@ -216,11 +217,14 @@ object RoutingService {
         return results
     }
 
-    /** Rutas de OSRM con los nodos OSM recorridos, que permiten saber exactamente qué pórticos se cruzan. */
-    suspend fun fetchRoutes(startLat: Double, startLon: Double, destLat: Double, destLon: Double): List<Route> =
+    /**
+     * Rutas de OSRM que pasan por [points], con los nodos OSM recorridos, que permiten saber exactamente qué pórticos se
+     * cruzan. Con paradas intermedias el servidor entrega una sola.
+     */
+    suspend fun fetchRoutes(points: List<LatLon>): List<Route> =
         withContext(Dispatchers.IO) {
-            val url = "https://router.project-osrm.org/route/v1/driving/$startLon,$startLat;$destLon,$destLat" +
-                "?overview=full&geometries=geojson&alternatives=true&annotations=nodes,duration,distance"
+            val url = "https://router.project-osrm.org/route/v1/driving/${points.joinToString(";") { "${it.lon},${it.lat}" }}" +
+                "?overview=full&geometries=geojson&alternatives=true&annotations=nodes,duration,distance&steps=true"
             val conn = URL(url).openConnection() as HttpURLConnection
             try {
                 conn.setRequestProperty("User-Agent", USER_AGENT)
@@ -243,40 +247,60 @@ object RoutingService {
             }
         }
 
-    /**
-     * Ruta sin peajes de Valhalla (OSRM público no permite excluirlos). Sin nodos OSM, así que los pórticos se
-     * revisan por geometría. Null si no hay ruta o el servidor falla.
-     */
-    suspend fun fetchTollFree(startLat: Double, startLon: Double, destLat: Double, destLon: Double): Route? = withContext(Dispatchers.IO) {
+    /** Ruta sin peajes (OSRM público no permite excluirlos). Null si no hay o el servidor falla. */
+    suspend fun fetchTollFree(points: List<LatLon>): Route? = fetchValhalla(points, tollFree = true).firstOrNull()
+
+    /** Otros caminos posibles, que OSRM no propone. Vacío si no hay o el servidor falla: es un complemento. */
+    suspend fun fetchAlternatives(points: List<LatLon>): List<Route> = fetchValhalla(points, tollFree = false)
+
+    /** Valhalla no entrega nodos OSM, así que los pórticos se revisan por geometría. */
+    private suspend fun fetchValhalla(points: List<LatLon>, tollFree: Boolean): List<Route> = withContext(Dispatchers.IO) {
         val query = JSONObject()
-            .put("locations", JSONArray().put(JSONObject().put("lat", startLat).put("lon", startLon)).put(JSONObject().put("lat", destLat).put("lon", destLon)))
+            .put("locations", JSONArray(points.map { JSONObject().put("lat", it.lat).put("lon", it.lon) }))
             .put("costing", "auto")
-            .put("costing_options", JSONObject().put("auto", JSONObject().put("exclude_tolls", true)))
-            .put("directions_type", "none")
+        if (tollFree) query.put("costing_options", JSONObject().put("auto", JSONObject().put("exclude_tolls", true)))
+        else if (points.size == 2) query.put("alternates", 2)
         val conn = URL("https://valhalla1.openstreetmap.de/route?json=" + URLEncoder.encode(query.toString(), "UTF-8")).openConnection() as HttpURLConnection
         try {
             conn.setRequestProperty("User-Agent", USER_AGENT)
             conn.connectTimeout = 8_000
             conn.readTimeout = 15_000
-            if (conn.responseCode != 200) null else parseValhalla(JSONObject(conn.inputStream.bufferedReader().use { it.readText() }))
+            if (conn.responseCode != 200) emptyList() else parseValhalla(JSONObject(conn.inputStream.bufferedReader().use { it.readText() }))
         } catch (e: IOException) {
-            Log.w("RoutingService", "Sin ruta sin peajes", e)
-            null
+            Log.w("RoutingService", "Valhalla no respondió", e)
+            emptyList()
         } catch (e: JSONException) {
             Log.w("RoutingService", "Respuesta inesperada de Valhalla", e)
-            null
+            emptyList()
         } finally {
             conn.disconnect()
         }
     }
 
-    internal fun parseValhalla(root: JSONObject): Route {
-        val trip = root.getJSONObject("trip")
+    internal fun parseValhalla(root: JSONObject): List<Route> {
+        val others = root.optJSONArray("alternates")
+        return (listOf(root) + List(others?.length() ?: 0) { others!!.getJSONObject(it) }).map { parseTrip(it.getJSONObject("trip")) }
+    }
+
+    private fun parseTrip(trip: JSONObject): Route {
         val summary = trip.getJSONObject("summary")
         val seconds = summary.getDouble("time")
-        val path = decodePolyline(trip.getJSONArray("legs").getJSONObject(0).getString("shape"))
-        return Route(RouteTrack(path, emptyList(), emptyList(), emptyList(), seconds), summary.getDouble("length") * 1000, seconds)
+        val legs = trip.getJSONArray("legs").let { a -> List(a.length()) { a.getJSONObject(it) } }
+        val path = legs.flatMap { decodePolyline(it.getString("shape")) }
+        val roads = LinkedHashMap<String, Double>()
+        for (m in legs.flatMap { leg -> leg.optJSONArray("maneuvers")?.let { a -> List(a.length()) { a.getJSONObject(it) } }.orEmpty() }) {
+            val names = m.optJSONArray("street_names") ?: continue
+            // Trae juntos el nombre y el número de ruta: "70" solo no le dice nada a nadie
+            val named = (0 until names.length()).map(names::getString).filter { n -> n.count(Char::isLetter) > 3 && ':' !in n }
+            val name = named.firstOrNull { it.startsWith("Autopista") } ?: named.firstOrNull() ?: continue
+            roads[name] = (roads[name] ?: 0.0) + m.optDouble("length", 0.0)
+        }
+        return Route(RouteTrack(path, emptyList(), emptyList(), emptyList(), seconds), summary.getDouble("length") * 1000, seconds, roadNames(roads.entries.sortedByDescending { it.value }.take(2).map { it.key }))
     }
+
+    /** Como se las nombra al hablar: sin "Autopista" ni "Avenida". */
+    internal fun roadNames(names: List<String>) = names.map { it.trim().removePrefix("Autopista ").removePrefix("Avenida ") }
+        .filter { it.isNotEmpty() }.distinct().take(3).joinToString(", ")
 
     /** Polilínea codificada de Google con 6 decimales, la que usa Valhalla. */
     internal fun decodePolyline(text: String): List<LatLon> = buildList {
@@ -302,19 +326,21 @@ object RoutingService {
 
     internal fun parseRoute(route: JSONObject): Route {
         val points = route.getJSONObject("geometry").getJSONArray("coordinates")
-        val note = route.getJSONArray("legs").getJSONObject(0).optJSONObject("annotation")
-        fun numbers(key: String) = note?.optJSONArray(key)?.let { a -> List(a.length()) { a.getDouble(it) } }.orEmpty()
+        val legs = route.getJSONArray("legs").let { a -> List(a.length()) { a.getJSONObject(it).optJSONObject("annotation") } }
+        fun numbers(key: String) = legs.map { note -> note?.optJSONArray(key)?.let { a -> List(a.length()) { a.getDouble(it) } }.orEmpty() }
         val seconds = route.getDouble("duration")
         return Route(
             track = RouteTrack(
                 path = List(points.length()) { points.getJSONArray(it).run { LatLon(getDouble(1), getDouble(0)) } },
-                nodes = numbers("nodes").map { it.toLong() },
-                seconds = numbers("duration"),
-                meters = numbers("distance"),
+                // La parada cierra un tramo y abre el siguiente, pero el trazado la trae una vez: así cada nodo calza con su punto
+                nodes = numbers("nodes").flatMapIndexed { i, nodes -> nodes.drop(if (i == 0) 0 else 1) }.map { it.toLong() },
+                seconds = numbers("duration").flatten(),
+                meters = numbers("distance").flatten(),
                 totalSeconds = seconds,
             ),
             meters = route.getDouble("distance"),
             seconds = seconds,
+            name = roadNames(route.getJSONArray("legs").let { a -> List(a.length()) { a.getJSONObject(it).optString("summary") } }.flatMap { it.split(",") }),
         )
     }
 }
